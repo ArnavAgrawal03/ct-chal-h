@@ -17,7 +17,7 @@
 - **Mastered applications at Turn 1 (late-awakened rookie):**
   - Basic CE reinforcement with electrified contact shock (idle leakage steadied after morning containment drills; still rough under heavy combat strain).
   - Natural electrical resistance.
-  - **Experimental / early progress:** Triggered a clumsy, hand's-width (roughly 10 cm) static arc onto a stationary dummy after repeated strikes and still concentration in dojo testing; early proof of polarity cling only, nowhere near a combat weapon or sure-hit lightning.
+  - **Experimental / early progress:** After afternoon localization drills, can snap a cleaner ~30 cm (foot-long) static arc onto a heavily worked spot on a stationary dummy when standing still; early polarity control only, strictly non-combat and nowhere near sure-hit lightning.
   - **Not yet learned:** True charge separation / sure-hit lightning discharge, conductive weapon return-bolt, underwater CE leak suppression, saltwater electrolysis, Hollow Wicker Basket / Simple Domain, RCT, Domain Expansion.
 
 ## Benchmarks (hidden; anchored to `campaign/canon/power-benchmarks.md`)
@@ -26,8 +26,8 @@
 |---|---|---|
 | Physical | 36 | Strong teen athlete with seasoned MMA striking, clinch, and footwork; high rookie band |
 | Output | 30 | Raw jagged surge from electrical trait; Grade 3 rookie band |
-| Control | 27 | (+2 from 2.5h Yaga containment & charge-separation drills; idle static tamed when calm, steadier in clinch) |
-| Perception | 33 | (+1 from tracking positive charge cling on repeated contact spots; sharp STEM & MMA read) |
+| Control | 28 | (+1 from afternoon localization drills; cleaner polarity clustering and less ground-bleed into mats) |
+| Perception | 34 | (+1 from reading positive-charge density across canvas and Haibara's forearm pad) |
 | Learning Rate | 95 | Higuruma-caliber STEM intellect and explosive combat-adaptation upside |
 
 - **Pool:** `large` (working).
@@ -44,3 +44,4 @@
 - 2006-04-10: Session 0 finalized. Ren Saito enters Tokyo Jujutsu High (Class of 2006) as a late-awakened Grade 3 rookie.
 - 2006-04-10 (09:00-09:08): Five-minute light-contact spar with Yu Haibara. Contact shock consistently bit through peer guard; clinch pressure exposed rookie CE leakage/output drop. Felt first faint electrostatic cling on repeated strike points (early intuitive cue toward future charge separation).
 - 2006-04-10 (09:08-11:45): 2.5 hours of Yaga-coached containment drills and early polarity-cling testing on canvas cursed-corpse dummies. Control 25 -> 27, Perception 32 -> 33. Quieted idle cuff-static and triggered a clumsy, hand's-width (~10 cm) arc onto a stationary dummy after repeated strikes (early cue only, nowhere near sure-hit lightning).
+- 2006-04-10 (13:50-16:45): Nearly three hours of afternoon dojo localization drills refining charge clustering on the dummy and testing cling on Haibara's forearm pad. Control 27 -> 28, Perception 33 -> 34. Sharpened the stationary arc to roughly 30 cm with a clean snap, still strictly non-combat and far from sure-hit lightning.

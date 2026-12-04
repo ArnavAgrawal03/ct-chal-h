@@ -20,7 +20,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - grade: Grade 3 incoming first-year (since 2006-04-10 08:45; setup)
 - innate technique: Ratio Technique (7:3) (since 2006-04-10 08:45; setup)
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
-- location: Tokyo Jujutsu High infirmary corridor (since 2006-04-10 13:40; scene 4)
+- location: Shinagawa Railway Substation service road (since 2006-04-10 18:05; scene 6)
 
 ## Masamichi Yaga
 
@@ -45,12 +45,13 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: classmates' techniques: Kento Nanami uses a blunt cleaver with Ratio Technique (7:3 weak points on bodies, limbs, or objects); Yu Haibara fights bare-handed with heavy reinforcement and grappling; Suzu Kadowaki uses Margin Call (borrows up to 5 seconds of speed followed by an equal full-body freeze within 15 seconds) with twin steel batons and paper wards (since 2006-04-10 09:00; scene 2)
 - cursed energy pool: large (working) (since 2006-04-10 09:08; scene 3)
 - knows: electrostatic cling: felt a faint electrostatic pull clinging to Haibara's left arm after landing repeated reinforced hits (since 2006-04-10 09:08; scene 3)
-- location: Tokyo Jujutsu High infirmary (since 2006-04-10 13:45; scene 4)
 - condition: uninjured (since 2006-04-10 13:45; scene 4)
 - knows: Shoko's intake check: experienced Shoko Ieiri's outward Reverse Cursed Technique; Shoko flagged unusually sharp, clean-bordered conduction along his prefrontal ridge and asked him to return after Shinagawa for a deep scan (since 2006-04-10 13:45; scene 4)
 - knows: library binding-vow records: Suzu Kadowaki told him the school library's third-floor stacks hold old binding-vow records (since 2006-04-10 12:30; scene 4)
-- cursed energy trait: electrified cursed energy (idle static tamed when calm; triggered a clumsy hand's-width static arc onto a stationary dummy after repeated hits and still focus in dojo testing, early cue only and not yet sure-hit lightning) (since 2006-04-10 13:45; scene 4)
 - knows: Reverse Cursed Technique: observed Shoko Ieiri produce raw positive energy over her palm; learned RCT multiplies negative cursed energy by cursed energy into positive energy and that even Satoru Gojo has not mastered it yet (since 2006-04-10 13:47; scene 5)
+- location: Shinagawa Railway Substation service road (since 2006-04-10 18:05; scene 6)
+- cursed energy trait: electrified cursed energy (idle static tamed when calm; refined stationary dummy arc to roughly 30 cm after repeated focused strikes in afternoon drills, strictly non-combat and far from sure-hit lightning) (since 2006-04-10 16:45; scene 6)
+- knows: Shinagawa substation briefing: Takeshi Morimoto briefed the squad: two technicians entered around midnight after three breaker trips and their radios went dead; HQ's Grade 3 came from a 90-second Window check; standing water pools across the lower platform; Morimoto warned Ren not to step in standing water while sparking and to walk back to the car if the Curtain shudders or the room feels wrong (since 2006-04-10 18:05; scene 6)
 
 ## Rules
 
@@ -86,18 +87,18 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - grade: Grade 3 incoming first-year (since 2006-04-10 08:45; setup)
 - innate technique: Margin Call (Borrowed Time) (since 2006-04-10 08:45; setup)
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
-- location: Tokyo Jujutsu High infirmary corridor (since 2006-04-10 13:40; scene 4)
+- location: Shinagawa Railway Substation service road (since 2006-04-10 18:05; scene 6)
 
 ## Takeshi Morimoto
 
-- location: Tokyo Jujutsu High gate parking lot (since 2006-04-10 08:45; setup)
 - status: alive (since 2006-04-10 08:45; setup)
 - role: Auxiliary manager and retired Grade 2 sorcerer (since 2006-04-10 08:45; setup)
+- location: Shinagawa Railway Substation service road (since 2006-04-10 18:05; scene 6)
 
 ## Yu Haibara
 
 - status: alive (since 2006-04-10 08:45; setup)
 - grade: Grade 3 incoming first-year (since 2006-04-10 08:45; setup)
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
-- location: Tokyo Jujutsu High infirmary corridor (since 2006-04-10 13:40; scene 4)
 - condition: uninjured (since 2006-04-10 13:40; scene 4)
+- location: Shinagawa Railway Substation service road (since 2006-04-10 18:05; scene 6)
