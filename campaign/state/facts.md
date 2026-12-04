@@ -20,12 +20,14 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - grade: Grade 3 incoming first-year (since 2006-04-10 08:45; setup)
 - innate technique: Ratio Technique (7:3) (since 2006-04-10 08:45; setup)
 - location: Tokyo Jujutsu High dojo hall (since 2006-04-10 09:00; scene 2)
+- knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
 
 ## Masamichi Yaga
 
 - status: alive (since 2006-04-10 08:45; setup)
 - role: Homeroom teacher and Grade 1 sorcerer (not yet Principal) (since 2006-04-10 08:45; setup)
 - location: Tokyo Jujutsu High dojo hall (since 2006-04-10 09:00; scene 2)
+- knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
 
 ## Reiji Kujo
 
@@ -35,9 +37,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 ## Ren Saito
 
 - status: alive (since 2006-04-10 08:45; session 0)
-- condition: uninjured (since 2006-04-10 08:45; session 0)
 - grade: Grade 3 incoming first-year (late-awakened) (since 2006-04-10 08:45; session 0)
-- cursed energy pool: large (fresh) (since 2006-04-10 08:45; session 0)
 - cursed energy trait: electrified cursed energy (raw rookie control, leaks static when keyed up, charge separation not yet mastered) (since 2006-04-10 08:45; session 0)
 - innate technique: Mythic Beast Amber (never activated; intuitively known to be fatal on deactivation) (since 2006-04-10 08:45; session 0)
 - has: dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone; no weapon or cursed tool yet (since 2006-04-10 08:45; session 0)
@@ -45,6 +45,9 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Gojo's observation: Satoru Gojo told him his electrical spark reads oddly antique like something from an old storehouse (since 2006-04-10 08:50; scene 1)
 - location: Tokyo Jujutsu High dojo hall (since 2006-04-10 09:00; scene 2)
 - knows: classmates' techniques: Kento Nanami uses a blunt cleaver with Ratio Technique (7:3 weak points on bodies, limbs, or objects); Yu Haibara fights bare-handed with heavy reinforcement and grappling; Suzu Kadowaki uses Margin Call (borrows up to 5 seconds of speed followed by an equal full-body freeze within 15 seconds) with twin steel batons and paper wards (since 2006-04-10 09:00; scene 2)
+- cursed energy pool: large (working) (since 2006-04-10 09:08; scene 3)
+- condition: mild right-rib soreness from dojo spar with Haibara (since 2006-04-10 09:08; scene 3)
+- knows: electrostatic cling: felt a faint electrostatic pull clinging to Haibara's left arm after landing repeated reinforced hits (since 2006-04-10 09:08; scene 3)
 
 ## Rules
 
@@ -79,6 +82,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - grade: Grade 3 incoming first-year (since 2006-04-10 08:45; setup)
 - innate technique: Margin Call (Borrowed Time) (since 2006-04-10 08:45; setup)
 - location: Tokyo Jujutsu High dojo hall (since 2006-04-10 09:00; scene 2)
+- knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
 
 ## Takeshi Morimoto
 
@@ -89,6 +93,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 ## Yu Haibara
 
 - status: alive (since 2006-04-10 08:45; setup)
-- condition: uninjured (since 2006-04-10 08:45; setup)
 - grade: Grade 3 incoming first-year (since 2006-04-10 08:45; setup)
 - location: Tokyo Jujutsu High dojo hall (since 2006-04-10 09:00; scene 2)
+- condition: mild temporary tingling in left forearm and fingers from Ren's contact shocks (uninjured) (since 2006-04-10 09:08; scene 3)
+- knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)

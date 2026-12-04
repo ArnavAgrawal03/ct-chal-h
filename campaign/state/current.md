@@ -1,11 +1,11 @@
 # Current state
 
-- **Date and time:** Monday, April 10, 2006, 09:00 JST.
-- **Location:** Tokyo Jujutsu High dojo hall. Wide cedar-floored training hall lined with tatami mats, tall slatted windows letting in morning sun, wooden weapon racks along the far wall.
-- **Status:** Ren Saito walked to the dojo with Kento Nanami, Yu Haibara, and Suzu Kadowaki, telling them he trains in MMA, is insulated against electricity, and is staying bare-handed until he can forge his own weapon or earn a rare cursed tool. In turn, they shared their combat styles and techniques for tonight's Shinagawa sweep. Masamichi Yaga is waiting on the mats with two canvas training cursed corpses, ready to start morning drills: first a light warm-up spar so Yaga can read Ren's cursed-energy flow under pressure before drilling static control. Haibara just asked what Ren's innate technique is (since the roster left it blank), and both Haibara and Nanami offered to be Ren's warm-up partner.
+- **Date and time:** Monday, April 10, 2006, 09:08 JST.
+- **Location:** Tokyo Jujutsu High dojo hall. Wide cedar-floored training hall lined with tatami mats, morning sun slanting through tall slatted windows.
+- **Status:** Ren Saito told the class his innate technique stays inactive unless he plans to die (though he has ideas on fixing that), then completed a five-minute light-contact bare-handed spar with Yu Haibara. Ren's MMA footwork and electrified contact shocks rattled Haibara's guard, while Haibara pushed into a gritty takedown scramble that exposed Ren's rookie CE leakage under clinch pressure and landed a solid body shot to Ren's ribs. During the bout, Ren felt a faint electrostatic pull clinging to Haibara's left arm where his hits had landed repeatedly. Masamichi Yaga glanced at the faint static clinging to Haibara's sleeve and asked Ren if he felt anything else off during the round before starting containment drills with the two canvas cursed-corpse dummies.
 - **Present:**
-  - **Ren Saito (15):** Standing barefoot/in socks on the tatami mat edge in his cobalt-trimmed uniform.
-  - **Masamichi Yaga:** Standing at the head of the mats with two canvas training cursed corpses.
-  - **Yu Haibara (15):** Eager to spar Ren bare-handed; waiting on Ren's answer about his innate technique.
-  - **Kento Nanami (15):** Holding a wooden practice cleaver, offering to test Ren's guard at weapon range.
-  - **Suzu Kadowaki (15):** Setting her satchel (with twin steel batons and paper wards) by the wall, choosing to watch the first bout to gauge Ren's static range.
+  - **Ren Saito (15):** Standing on the mats holding a water bottle, light rib soreness, CE working.
+  - **Masamichi Yaga:** Standing beside two canvas cursed-corpse dummies, ready to begin containment drills.
+  - **Yu Haibara (15):** Shaking out a tingling left arm, drinking water, competitive and already eyeing a rematch.
+  - **Kento Nanami (15):** Standing beside the mat edge after bringing water bottles and checking Haibara's scorched sleeve.
+  - **Suzu Kadowaki (15):** Near the center mats after pinpointing Ren's clinch leakage and offering to help look up binding-vow texts in the library later.

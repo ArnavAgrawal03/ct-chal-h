@@ -29,15 +29,16 @@
 | Perception | 32 | Sharp analytical instincts, MMA spatial awareness, and static-tingle sensitivity |
 | Learning Rate | 95 | Higuruma-caliber STEM intellect and explosive combat-adaptation upside |
 
-- **Pool:** `large` (fresh).
+- **Pool:** `large` (working).
 - **Grade (on paper):** Grade 3 incoming first-year (late-awakened).
 - **Black Flash count:** 0.
 
 ## Equipment and injuries
 
 - **Equipment:** Dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone (prone to static glitches when keyed up). Strictly bare-handed for now; intentionally declined starter tools from Yaga's rack because he wants to forge his own weapon or earn a rare cursed tool.
-- **Injuries:** None (fresh).
+- **Injuries:** Mild bruise/soreness on right ribs from dojo spar with Yu Haibara (minor, non-impairing).
 
 ## Progression log
 
 - 2006-04-10: Session 0 finalized. Ren Saito enters Tokyo Jujutsu High (Class of 2006) as a late-awakened Grade 3 rookie.
+- 2006-04-10 (09:00-09:08): Five-minute light-contact spar with Yu Haibara. Contact shock consistently bit through peer guard; clinch pressure exposed rookie CE leakage/output drop. Felt first faint electrostatic cling on repeated strike points (early intuitive cue toward future charge separation).

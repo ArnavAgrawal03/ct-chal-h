@@ -1,11 +1,11 @@
 # Off-screen tracks and clocks
 
-**Board clock:** Monday, April 10, 2006, 09:00 JST.
+**Board clock:** Monday, April 10, 2006, 09:08 JST.
 
 When time moves, advance every track whose next beat falls at or before the current clock.
 
 ## 1. Shinagawa Railway Substation ("Live Wire" Opening Sweep)
-- **Status:** Assigned by Masamichi Yaga at 08:50. Two municipal rail-maintenance technicians went missing inside the cordoned Shinagawa substation annex overnight after repeated breaker trips. HQ graded it Grade 3. Morning dojo fundamentals are starting now (09:00), medical intake with Shoko Ieiri is scheduled after lunch, and Takeshi Morimoto picks the squad up at 17:15.
+- **Status:** Assigned by Masamichi Yaga at 08:50. Two municipal rail-maintenance technicians went missing inside the cordoned Shinagawa substation annex overnight after repeated breaker trips. HQ graded it Grade 3. Morning dojo fundamentals are underway (warm-up spar finished at 09:08; containment drills next), medical intake with Shoko Ieiri is scheduled after lunch, and Takeshi Morimoto picks the squad up at 17:15.
 - **Hidden reality (GM-only):** A swollen **Semi-Grade 2** curse (**Breaker-Leech**) is feeding on flooded underground cable trenches and live copper busbars. Outside on the rain-slicked annex platform, **Hotaru Nishi** (of The Ledger) is watching in scrubs with a childhood Polaroid marked `04` and her *Triage Tags*, waiting to verify whether the late-awakened electrical rookie shows up.
 - **Clock:**
   - ~~`2006-04-10 08:50`: Masamichi Yaga briefs the first-years in the courtyard and assigns evening dispatch with Takeshi Morimoto.~~ (Done)
