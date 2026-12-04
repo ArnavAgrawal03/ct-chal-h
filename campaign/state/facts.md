@@ -50,6 +50,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Shoko's intake check: experienced Shoko Ieiri's outward Reverse Cursed Technique; Shoko flagged unusually sharp, clean-bordered conduction along his prefrontal ridge and asked him to return after Shinagawa for a deep scan (since 2006-04-10 13:45; scene 4)
 - knows: library binding-vow records: Suzu Kadowaki told him the school library's third-floor stacks hold old binding-vow records (since 2006-04-10 12:30; scene 4)
 - cursed energy trait: electrified cursed energy (idle static tamed when calm; triggered a clumsy hand's-width static arc onto a stationary dummy after repeated hits and still focus in dojo testing, early cue only and not yet sure-hit lightning) (since 2006-04-10 13:45; scene 4)
+- knows: Reverse Cursed Technique: observed Shoko Ieiri produce raw positive energy over her palm; learned RCT multiplies negative cursed energy by cursed energy into positive energy and that even Satoru Gojo has not mastered it yet (since 2006-04-10 13:47; scene 5)
 
 ## Rules
 
