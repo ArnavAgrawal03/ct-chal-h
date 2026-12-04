@@ -1,11 +1,11 @@
 # Off-screen tracks and clocks
 
-**Board clock:** Monday, April 10, 2006, 18:13 JST.
+**Board clock:** Monday, April 10, 2006, 18:14 JST.
 
 When time moves, advance every track whose next beat falls at or before the current clock.
 
 ## 1. Shinagawa Railway Substation ("Live Wire" Opening Sweep)
-- **Status:** Live combat inside Takeshi Morimoto's Curtain on the lower annex platform. The four first-years located both missing rail technicians (bound alive against a pillar), engaged the swollen Semi-Grade 2 **Breaker-Leech** feeding from the waist-deep flooded cable trench, and were hailed across the platform by **Hotaru Nishi**, who slipped inside right before the 18:10 Curtain sealed and held up the faded `04` childhood Polaroid and a yellow Triage Tag.
+- **Status:** Intense two-front fight inside Takeshi Morimoto's Curtain. Both rail technicians have been cut free by Nanami and hauled up the stairwell by Suzu. Haibara took a bleeding claw gash on his right forearm; Ren took heat-blistered palms and a bruised left shin while intercepting live cables and checking Hotaru Nishi's ambush. Hotaru confirmed Ren's electrified signature, dropped the `"Sendai, spring ninety-one"` clue, and set an active White-on-pillar / Black-on-self Triage Tag link three paces from Ren while the Breaker-Leech presses Nanami and Haibara.
 - **Hidden reality (GM-only):** Hotaru wants clean confirmation of Sample 04's electrical signature (and a live grab or tracking tag if an opening appears) without slaughtering four teenagers, and will withdraw fast if cornered by the whole squad.
 - **Clock:**
   - ~~`2006-04-10 08:50`: Masamichi Yaga briefs the first-years in the courtyard and assigns evening dispatch with Takeshi Morimoto.~~ (Done)
@@ -17,7 +17,7 @@ When time moves, advance every track whose next beat falls at or before the curr
 ## 2. The Ledger (Reiji Kujo, Hotaru Nishi, Gaku Oda) [GM-ONLY]
 - **Status:** Operating out of a Kawasaki freight-yard workshop on a Kansai broker verification contract for `Calibration Sample 04`.
 - **Clock:**
-  - `2006-04-10 18:13`: Hotaru Nishi has just made first visual/vocal contact with Ren Saito inside the Shinagawa Curtain (active now).
+  - ~~`2006-04-10 18:13`: Hotaru Nishi makes first visual/vocal contact with Ren Saito inside the Shinagawa Curtain.~~ (Done; confirmed Ren's electrical signature at `18:14` and currently clashing with him on the lower annex platform.)
   - `2006-04-20 to 2006-05-15`: Depending on how Shinagawa ends, Reiji Kujo either escalates surveillance on Tokyo's outer substations or arranges a controlled meet/trap at Kawasaki Freight Depot (Arc 1 climax).
 
 ## 3. Kyoto Joint Training & Osaka Black-Market Auction (Arc 2) [GM-ONLY]

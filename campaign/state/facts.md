@@ -7,7 +7,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - location: Shinagawa Railway Substation lower annex platform (flooded cable trench) (since 2006-04-10 18:13; scene 7)
 - status: alive (since 2006-04-10 18:13; scene 7)
 - grade: Semi-Grade 2 cursed spirit (since 2006-04-10 18:13; scene 7)
-- condition: forelimb split by Nanami's Ratio slash, rapidly regenerating; pulling live high-voltage copper conduits from flooded trench (since 2006-04-10 18:13; scene 7)
+- condition: driven partly onto dry concrete curb by Haibara; forelimb regenerated; shorted cables dropped; pressing Nanami and Haibara (since 2006-04-10 18:14; scene 8)
 
 ## Gaku Oda
 
@@ -19,6 +19,8 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - status: alive (since 2006-04-10 08:45; setup)
 - has: faded childhood Polaroid labeled 04 and paper Triage Tags (yellow, white, black) (since 2006-04-10 08:45; setup)
 - location: Shinagawa Railway Substation lower annex platform (inside Curtain) (since 2006-04-10 18:13; scene 7)
+- condition: tingling shock on left knuckles from Ren's electrified forearm check; white Triage Tag stuck on steel pillar beside Breaker-Leech, black Triage Tag stuck on her own left parka sleeve, fresh yellow Triage Tag in hand (since 2006-04-10 18:14; scene 8)
+- knows: Sample 04 confirmed: confirmed Ren Saito's electrified cursed energy trait and voltage resistance firsthand at Shinagawa Substation (since 2006-04-10 18:14; scene 8)
 
 ## Kento Nanami
 
@@ -38,8 +40,8 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 
 ## Missing Rail Technicians (2)
 
-- location: Shinagawa Railway Substation lower annex platform (bound against dry steel pillar) (since 2006-04-10 18:13; scene 7)
-- status: alive (one conscious and groaning, one unconscious) (since 2006-04-10 18:13; scene 7)
+- location: Shinagawa Railway Substation lower annex stairwell (inside Curtain, cut free by Nanami and hauled clear by Suzu) (since 2006-04-10 18:14; scene 8)
+- status: alive (unbound; one crawling up stairs, one unconscious hauled by Suzu) (since 2006-04-10 18:14; scene 8)
 
 ## Reiji Kujo
 
@@ -57,7 +59,6 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: classmates' techniques: Kento Nanami uses a blunt cleaver with Ratio Technique (7:3 weak points on bodies, limbs, or objects); Yu Haibara fights bare-handed with heavy reinforcement and grappling; Suzu Kadowaki uses Margin Call (borrows up to 5 seconds of speed followed by an equal full-body freeze within 15 seconds) with twin steel batons and paper wards (since 2006-04-10 09:00; scene 2)
 - cursed energy pool: large (working) (since 2006-04-10 09:08; scene 3)
 - knows: electrostatic cling: felt a faint electrostatic pull clinging to Haibara's left arm after landing repeated reinforced hits (since 2006-04-10 09:08; scene 3)
-- condition: uninjured (since 2006-04-10 13:45; scene 4)
 - knows: Shoko's intake check: experienced Shoko Ieiri's outward Reverse Cursed Technique; Shoko flagged unusually sharp, clean-bordered conduction along his prefrontal ridge and asked him to return after Shinagawa for a deep scan (since 2006-04-10 13:45; scene 4)
 - knows: library binding-vow records: Suzu Kadowaki told him the school library's third-floor stacks hold old binding-vow records (since 2006-04-10 12:30; scene 4)
 - knows: Reverse Cursed Technique: observed Shoko Ieiri produce raw positive energy over her palm; learned RCT multiplies negative cursed energy by cursed energy into positive energy and that even Satoru Gojo has not mastered it yet (since 2006-04-10 13:47; scene 5)
@@ -65,6 +66,9 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Shinagawa substation briefing: Takeshi Morimoto briefed the squad: two technicians entered around midnight after three breaker trips and their radios went dead; HQ's Grade 3 came from a 90-second Window check; standing water pools across the lower platform; Morimoto warned Ren not to step in standing water while sparking and to walk back to the car if the Curtain shudders or the room feels wrong (since 2006-04-10 18:05; scene 6)
 - location: Shinagawa Railway Substation lower annex platform (inside Curtain) (since 2006-04-10 18:13; scene 7)
 - knows: unknown woman at Shinagawa: spotted an unknown slim woman in pale blue-gray hospital scrubs and a rain parka standing dry ten meters down the platform inside the Curtain holding a yellow paper tag and a faded Polaroid of his childhood Yokohama neighborhood marked 04; she called him blue collar and Zero-four and asked to see his spark (since 2006-04-10 18:13; scene 7)
+- condition: minor heat blisters across both palms from live cables; bruised left shin from Breaker-Leech tail sweep (since 2006-04-10 18:14; scene 8)
+- knows: Sendai 1991 clue: unknown woman in scrubs at Shinagawa told him "Sendai, spring ninety-one" and to ask his parents why a dead clinic has his face in a file before someone meaner comes collecting (since 2006-04-10 18:14; scene 8)
+- knows: unknown woman's paper tags: saw the woman try to slap a yellow tag onto him bare-handed (his electrified forearm check charred it and shocked her knuckles), then watched her slap a white tag onto the steel pillar beside the curse and stick a black tag onto her own left parka sleeve while holding a fresh yellow tag (since 2006-04-10 18:14; scene 8)
 
 ## Rules
 
@@ -100,7 +104,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - grade: Grade 3 incoming first-year (since 2006-04-10 08:45; setup)
 - innate technique: Margin Call (Borrowed Time) (since 2006-04-10 08:45; setup)
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
-- location: Shinagawa Railway Substation lower annex platform (inside Curtain) (since 2006-04-10 18:13; scene 7)
+- location: Shinagawa Railway Substation lower annex stairwell (inside Curtain) (since 2006-04-10 18:14; scene 8)
 
 ## Takeshi Morimoto
 
@@ -113,5 +117,5 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - status: alive (since 2006-04-10 08:45; setup)
 - grade: Grade 3 incoming first-year (since 2006-04-10 08:45; setup)
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
-- condition: uninjured (since 2006-04-10 13:40; scene 4)
 - location: Shinagawa Railway Substation lower annex platform (inside Curtain) (since 2006-04-10 18:13; scene 7)
+- condition: bleeding claw gash across right forearm from Breaker-Leech (fighting on) (since 2006-04-10 18:14; scene 8)
