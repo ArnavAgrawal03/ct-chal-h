@@ -1,0 +1,15 @@
+# Timeline
+
+## Backstory (pre-campaign)
+
+- **Edo era (~1600s, canon):** Hajime Kashimo lives and dies undefeated, agreeing to Kenjaku's contract to be sealed as a cursed object for the future Culling Game.
+- **1989-12-07:** Satoru Gojo born with both Six Eyes and Limitless. Global curse strength begins rising in response.
+- **1990-02-03:** Suguru Geto born. **1990-07-03:** Kento Nanami born.
+- **Early 1991 (GM-only):** At Dr. Keizo Muro's private Sendai maternity clinic, Kenjaku runs five brief cursed-object contact calibration trials on non-sorcerer newborns (`Calibration Samples 01-05`). For `Sample 04` (the player character), Kenjaku presses Hajime Kashimo's sealed cursed object against the infant's fontanelle for eleven seconds, then reseals it untouched for 2018. Samples 01 and 02 die; Sample 03 (`Haruaki`) survives with painful misfires; Sample 04's pathways stay insulated in an ordinary civilian brain.
+- **2003 (GM-only):** Auxiliary manager Reiji Kujo's younger sister dies during a delayed HQ response protecting a Zen'in clan inspection; Reiji quits HQ (leaving coworker Takeshi Morimoto behind) and forms **The Ledger** with Hotaru Nishi and Gaku "Fuse" Oda.
+- **April 2005:** Satoru Gojo, Suguru Geto, and Shoko Ieiri enroll at Tokyo Jujutsu High under Masamichi Yaga.
+- **March 2006:** A sudden shock blows open the player character's insulated cursed energy pathways (late awakening). Masamichi Yaga scouts them, runs their entrance interview, and enrolls them for April term. In Kansai, leaked pages from Dr. Muro's 1991 Sendai archive hit underground brokers, putting **The Ledger** on the trail of `Calibration Sample 04`.
+
+## Campaign turns
+
+- **2006-04-10 08:45:** First week of spring term at Tokyo Jujutsu High. Ready for Session 0 and Scene 1.

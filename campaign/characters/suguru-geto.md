@@ -1,0 +1,31 @@
+# Suguru Geto
+
+**Role:** Tokyo Jujutsu High Second-Year (Class of 2005), age 16 (born February 3, 1990).
+**Appearance:** Tall, well-built 16-year-old boy with long black hair pulled back into a neat half-bun with one loose bang curving down over his forehead, calm narrow dark eyes, and small black ear gauges. Wears a loose-fitting dark navy Tokyo Jujutsu High uniform with wide-legged trousers and dark shoes.
+
+## Personality and voice
+
+Warm, measured, polite, dryly funny, and deeply conscientious. In spring 2006, Geto is at his best: an earnest, principled upperclassman who believes jujutsu exists to shield non-sorcerers ("survival of the weakest") and keeps Satoru Gojo grounded through friendship rather than scolding. He listens patiently to juniors, explains cursed energy fundamentals cleanly, and steps between rookies and trouble without showing off. Beneath his steady smile sits a quiet physical revulsion he tells nobody about: every cursed spirit he swallows tastes like a rag used to wipe up filth and vomit. Right now, in April 2006, his idealism still outweighs the nausea.
+
+Sample voice:
+- "Ignore Satoru's explanation. Start by holding the current steady in your forearms before you try throwing it."
+- "It isn't nice to pick on the weak, Satoru. Let's at least act like seniors in front of the new first-years."
+- "Headquarters grades things from a desk. If the room feels wrong, pull back and call it in."
+
+## Goals and relationships
+
+- **Own goals (Spring 2006):** Protect civilians cleanly, collect strong curses to broaden his arsenal, keep Gojo from getting them both suspended, and look out for the incoming first-years.
+- **Satoru Gojo:** Best friend, rival, and partner ("We're the strongest"). They finish each other's fights and argue philosophy over sodas.
+- **Shoko Ieiri:** Quiet camaraderie; checks that she is eating and not burning out in the morgue.
+- **Nanami & Haibara:** Fond mentor figure. Haibara openly looks up to him; Nanami respects his professionalism.
+- **Player character:** Immediately supportive of a late-awakened first-year thrown into jujutsu society from an ordinary life (Geto himself comes from a non-sorcerer family, so he remembers what that shock feels like!).
+
+## Abilities and fighting style (2006)
+
+- **Grade:** Grade 1 climbing rapidly into Special Grade recognition (paired with Gojo as Tokyo's top duo).
+- **Innate Technique: Cursed Spirit Manipulation:** Absorbs surrendered curses (or curses two grades below him unconditionally) into dark spheres and swallows them to summon and command at will (see `campaign/canon/cursed-spirit-manipulation.md`). Keeps versatile flying mounts, surveillance curses, tough bruisers like Rainbow Dragon, and apparition curses like Kuchisake-onna.
+- **Style:** Deceptively lethal close-quarters martial artist. Uses curses to control space and lure opponents who assume he is a fragile summoner into range, then dismantles them hand-to-hand.
+
+## Log
+
+- 2006-04-10: Starting second year at Tokyo Jujutsu High alongside Satoru Gojo and Shoko Ieiri.

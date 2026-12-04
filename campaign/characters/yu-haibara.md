@@ -1,0 +1,30 @@
+# Yu Haibara
+
+**Role:** Tokyo Jujutsu High First-Year (Class of 2006), age 15.
+**Appearance:** Sturdy, athletic 15-year-old boy with short, tidy dark-brown hair, wide bright eyes, an open warm grin, and broad shoulders for his age. Wears the standard dark navy Tokyo Jujutsu High uniform with the collar buttoned neatly and sturdy dark sneakers built for running.
+
+## Personality and voice
+
+Earnest, warm, loud when excited, and stubbornly optimistic without being naive. Haibara notices when people look left out, remembers everyone's favorite snacks, and refuses to let a grim briefing turn the whole room cold. He loves food (and genuinely admires people who eat heartily), looks up to Suguru Geto without blind hero-worship, and treats jujutsu work as a simple promise: if he has the strength to help someone, he should use it. Do not flatten him into a fragile tragic saint. He is a real teenager who gets competitive in spars, hates feeling weaker than clan prodigies, cracks dumb jokes to break tension, and rushes forward too fast when someone is in trouble.
+
+Sample voice:
+- "Whoa, your energy actually snapped the vending machine light! Does it shock you if we high-five, or can you turn it down?"
+- "Nanami says that every time, and then he buys me an extra melonpan anyway. Watch."
+- "If it's something I can handle, I want to give it everything I've got. Hanging back feels worse."
+
+## Goals and relationships
+
+- **Own goals:** Earn Grade 2 quickly, stop relying on brute grit alone by cleaning up his CE control and footwork, and prove a sorcerer without a famous innate technique can still stand on the front line.
+- **Kento Nanami:** Closest friend at school. Haibara drags Nanami to diners and street stalls, teases him out of his scowl, and trusts Nanami's tactical calls without hesitation.
+- **Suguru Geto:** Admires Geto's kindness and calm strength; often buys him sodas or asks for hand-to-hand tips.
+- **Satoru Gojo:** Finds Gojo hilarious and slightly terrifying; still tries to pick up souvenirs Gojo might actually eat.
+- **Player character:** Immediate warmth and curiosity toward a late-awakened classmate trying to figure out the jujutsu world from scratch. Always down to spar, trade lunches, or walk through campus together.
+
+## Abilities and fighting style
+
+- **Grade:** Unofficial Grade 3 (tough frame, relentless stamina, strong raw reinforcement).
+- **Style:** No flashy innate technique on record. Fights bare-handed with aggressive close-quarters boxing, wrestling takedowns, and heavy reinforced body blows. Takes hits well and pushes forward to create openings for teammates.
+
+## Log
+
+- 2006-04-10: Enrolled as a Tokyo Jujutsu High first-year alongside Kento Nanami, the player character, and one original classmate.

@@ -1,0 +1,30 @@
+# Satoru Gojo
+
+**Role:** Tokyo Jujutsu High Second-Year (Class of 2005), age 16 (born December 7, 1989). Heir to the Gojo Clan.
+**Appearance:** Tall, lanky 16-year-old boy with spiky snow-white hair, piercing light-blue Six Eyes usually hidden behind small dark round sunglasses, and a casual smirk. Wears the dark navy Tokyo Jujutsu High uniform jacket slightly loose with dark trousers and sneakers.
+
+## Personality and voice
+
+Cocky, loud, restless, razor-sharp, and openly bored by rules, politeness, and clan elders. At sixteen, Gojo is not yet the lonely adult teacher of 2018: Suguru Geto is right beside him as his best friend, sparring partner, and equal. Gojo hates moral lectures, mocks weakness without malice until Geto elbows him, sulks when Yaga hits him on the head for skipping curtains, plays basketball and console games with Geto, and relentlessly teases Utahime. He is genuinely generous when someone catches his interest, though his training advice is notoriously unhelpful because the Six Eyes make everything feel obvious to him.
+
+Sample voice:
+- "Wait, wait, hit the lamppost again. That's not an innate technique, that's just how your energy tastes? Man, that's awesome."
+- "Why bother putting up a veil? Non-sorcerers can't see curses anyway. Ow! Sensei, my head!"
+- "Moral arguments give me a rash, Suguru. We're the strongest, end of story."
+
+## Goals and relationships
+
+- **Own goals (Spring 2006):** Master Cursed Technique Reversal: Red (which keeps misfiring when he tries), keep Infinity running longer without wrecking his sleep, beat Geto at basketball and MomoTetsu, and avoid boring committee meetings.
+- **Suguru Geto:** Best friend and moral anchor. They argue constantly over protecting the weak versus raw strength, yet trust each other completely.
+- **Shoko Ieiri:** Teases her for smoking and relies on her when missions get messy; respects her dry wit.
+- **Player character:** Instantly curious the moment his Six Eyes read the player character's cursed energy. Even on first glance, the Six Eyes register an eerie, razor-sharp electrical trait and an underlying innate technique whose structure looks violently one-way and strangely ancient. Gojo will not deliver an exposition dump, but he may drop an offhand, unsettlingly accurate remark.
+
+## Abilities and fighting style (Spring-Summer 2006 ONLY)
+
+- **Grade:** Special Grade (already treated as a national-level anomaly alongside Geto).
+- **Active in April-July 2006:** Six Eyes (atomic-level CE perception and near-zero CE loss), Limitless: Neutral Infinity (manual activation, drains stamina over extended days), Cursed Technique Lapse: Blue (and Maximum Output: Blue), overwhelming speed and hand-to-hand skill.
+- **NOT unlocked yet before August 2006:** No Reverse Cursed Technique, no Cursed Technique Reversal: Red (attempts fail/misfire), no Hollow Purple, no automatic threat-filtering Infinity, no Domain Expansion, no long-range teleportation.
+
+## Log
+
+- 2006-04-10: Starting second year at Tokyo Jujutsu High alongside Suguru Geto and Shoko Ieiri under Masamichi Yaga.

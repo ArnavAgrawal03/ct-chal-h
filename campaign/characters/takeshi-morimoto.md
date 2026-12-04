@@ -1,0 +1,27 @@
+# Takeshi Morimoto
+
+**Role:** Auxiliary Manager at Tokyo Jujutsu High (age 28 in 2006). Former Grade 2 field sorcerer retired from combat after a shattered left knee in 2002.
+**Appearance:** Lean, slightly weary 28-year-old man with unkempt dark hair, faint stubble, tired brown eyes, and a slight limp favoring his left leg. Wears a rumpled gray business suit with a loosened dark tie, scuffed leather dress shoes, and always keeps a dented silver cigarette case and a folding flip phone in his breast pocket.
+
+## Personality and voice
+
+Dry, observant, mildly cynical about HQ bureaucrats, and quietly protective of teenagers sent into ugly buildings. Because Morimoto spent four years as a working field sorcerer before a misgraded Grade 2 curse wrecked his knee, he never talks down to students and never pretends HQ's intel sheets are gospel. He keeps spare bandages, flashlights, and canned black coffee in his black sedan's trunk, drops clean Curtains without panicking, and notices when a dispatch smells staged.
+
+Sample voice:
+- "HQ marked it Grade 3, which means the Window only stood outside the fence for ninety seconds. Keep your guard up."
+- "If the curtain shudders or a civilian story does not add up, walk back to the car. Nobody gets a medal for dying on a Monday."
+- "Yaga told me you just awakened last month. Stick close to Nanami and do not step in standing water while your jacket is sparking."
+
+## Goals and relationships
+
+- **Own goals:** Keep Tokyo's first-years alive through their rookie year, pay off his apartment near Tachikawa, and quietly track odd patterns in HQ dispatch logs when missions look suspiciously misgraded.
+- **Masamichi Yaga:** Deep mutual trust. Yaga specifically assigns Morimoto to rookie sweeps because Morimoto will call a retreat before kids die.
+- **Reiji Kujo (history, hidden until Arc 1 develops):** Worked alongside Reiji Kujo as an auxiliary manager three years ago before Reiji's sister died and Reiji walked out of HQ. Morimoto still feels guilty he could not stop Reiji from disappearing into the underworld.
+
+## Abilities and fighting style
+
+- **Role:** Non-combatant auxiliary manager in 2006. Reliable Curtain caster, sharp residual reader, seasoned driver, and good at spotting underworld interference around crime scenes.
+
+## Log
+
+- 2006-04-10: Assigned by Masamichi Yaga to escort Tokyo's first-years to the Shinagawa Railway Substation sweep.
