@@ -1,10 +1,10 @@
 # Current state
 
-- **Date and time:** Monday, April 10, 2006, 08:45 JST (Pre-Session 0; Scene 1 begins immediately after Session 0).
+- **Date and time:** Monday, April 10, 2006, 08:45 JST (Session 0 complete; ready for Scene 1).
 - **Location:** Tokyo Jujutsu High courtyard, western Tokyo mountains. Clear spring morning air, cherry petals scattered along the stone steps.
-- **Status:** Awaiting Session 0 character creation (`campaign/character-creation.md`). Once settled, Scene 1 opens directly in the courtyard with Tokyo Class of 2006 (**Kento Nanami**, **Yu Haibara**, **Suzu Kadowaki**), a brief brush with second-years **Satoru Gojo** and **Suguru Geto**, and **Masamichi Yaga** assigning their immediate afternoon-to-evening sweep at the **Shinagawa Railway Substation & Platform Annex** with auxiliary manager **Takeshi Morimoto**.
+- **Status:** Ren Saito arrives in the Tokyo Jujutsu High courtyard for his first morning of spring term.
 - **Present:**
-  - Player character (pending Session 0).
+  - **Ren Saito (15):** First-year student, wearing his dark navy uniform with cobalt-blue trim along the collar and cuffs.
   - **Kento Nanami (15):** Waiting neatly by the courtyard steps, checking his wristwatch.
   - **Yu Haibara (15):** Grinning, carrying a convenience-store bag of pastries.
   - **Suzu Kadowaki (15):** Sitting on the low stone wall counting barrier talisman slips with her brass tally counter.

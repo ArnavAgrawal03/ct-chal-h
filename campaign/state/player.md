@@ -1,13 +1,14 @@
 # Player character
 
-## Identity (pending Session 0)
+## Identity
 
-- **Name:** TBD in Session 0 (`campaign/character-creation.md`)
-- **Pronouns:** TBD in Session 0
-- **Age:** 15 (born early 1991 in Sendai; late-awakened in March 2006)
+- **Name:** Ren Saito (Japanese order: Saito Ren)
+- **Pronouns:** he/him
+- **Age:** 15 (born early 1991 in Sendai; raised in Yokohama; late-awakened March 18, 2006)
 - **Role:** First-year student, Tokyo Jujutsu High (Class of 2006)
-- **Appearance and demeanor:** TBD in Session 0
-- **Upbringing:** Raised as an ordinary non-sorcerer teenager until a sudden electrical/cursed shock in March 2006 awakened their cursed energy and drew Masamichi Yaga to recruit them.
+- **Appearance and demeanor:** Regular, lean, athletic 15-year-old Japanese boy with neat short dark hair, steady dark-brown eyes, and a calm, analytical bearing. Wears the standard dark navy Tokyo Jujutsu High uniform jacket customized with cobalt-blue trim along the collar and cuffs, dark trousers, and sturdy dark trainers.
+- **Upbringing:** Born in Sendai in early 1991 before his family moved to Yokohama for his father's civil engineering work; knows Sendai only as a line on his birth certificate. Grew up an ordinary non-sorcerer teenager with Higuruma-caliber STEM intellect (physics, mathematics, electronics tinkering) paired with strong all-around athletics and years of practical mixed martial arts training at a neighborhood Yokohama gym (boxing/kickboxing, clinch work, takedown defense).
+- **Awakening (March 18, 2006):** Walking home from his MMA gym during a late-winter squall, a stray curse lurking near a downed Yokohama utility pole knocked him into a live 6,600-volt feeder line on flooded underpass steps. Instead of killing him, the jolt blew open his insulated cursed energy pathways, knocked out every streetlight down two blocks with blue-white static, and let him beat the scorched curse apart bare-handed. Masamichi Yaga scouted him the next morning; Ren enrolled to understand the real physics of this world before it killed him.
 
 ## Technique and CE Trait
 
@@ -18,15 +19,15 @@
   - Natural electrical resistance.
   - **Not yet learned:** Deliberate charge separation / sure-hit lightning discharge, conductive weapon return-bolt, underwater CE leak suppression, saltwater electrolysis, Hollow Wicker Basket / Simple Domain, RCT, Domain Expansion.
 
-## Benchmarks (hidden; anchored to `campaign/canon/power-benchmarks.md`, finalized in Session 0)
+## Benchmarks (hidden; anchored to `campaign/canon/power-benchmarks.md`)
 
 | Stat | Value | Anchor / Notes |
 |---|---|---|
-| Physical | TBD (26-38) | Set in Session 0 based on ordinary teen background |
-| Output | TBD (26-34) | Raw jagged surge from electrical trait; Grade 3 rookie band |
-| Control | TBD (22-30) | Explicitly rough on Day 1 (awakened weeks ago; static leaks) |
-| Perception | TBD (26-34) | Sharp raw instincts and static-tingle awareness |
-| Learning Rate | TBD (90-95) | Explosive combat-adaptation and study upside |
+| Physical | 36 | Strong teen athlete with seasoned MMA striking, clinch, and footwork; high rookie band |
+| Output | 30 | Raw jagged surge from electrical trait; Grade 3 rookie band |
+| Control | 25 | Explicitly rough on Day 1 (awakened three weeks ago; static leaks when keyed up) |
+| Perception | 32 | Sharp analytical instincts, MMA spatial awareness, and static-tingle sensitivity |
+| Learning Rate | 95 | Higuruma-caliber STEM intellect and explosive combat-adaptation upside |
 
 - **Pool:** `large` (fresh).
 - **Grade (on paper):** Grade 3 incoming first-year (late-awakened).
@@ -34,9 +35,9 @@
 
 ## Equipment and injuries
 
-- **Equipment:** Standard dark navy Tokyo Jujutsu High uniform (custom trim TBD in Session 0), 2006 folding flip phone (prone to static glitches when keyed up), starter conductive Grade 4 weapon or bare-handed choice TBD in Session 0.
+- **Equipment:** Dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone (prone to static glitches when keyed up). Strictly bare-handed for now; intentionally declined starter tools from Yaga's rack because he wants to forge his own weapon or earn a rare cursed tool.
 - **Injuries:** None (fresh).
 
 ## Progression log
 
-- 2006-04-10: Pre-Session 0 template initialized.
+- 2006-04-10: Session 0 finalized. Ren Saito enters Tokyo Jujutsu High (Class of 2006) as a late-awakened Grade 3 rookie.

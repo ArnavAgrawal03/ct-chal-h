@@ -32,6 +32,17 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - location: Kawasaki freight-yard safehouse (since 2006-04-10 08:45; setup)
 - status: alive (since 2006-04-10 08:45; setup)
 
+## Ren Saito
+
+- location: Tokyo Jujutsu High courtyard (since 2006-04-10 08:45; session 0)
+- status: alive (since 2006-04-10 08:45; session 0)
+- condition: uninjured (since 2006-04-10 08:45; session 0)
+- grade: Grade 3 incoming first-year (late-awakened) (since 2006-04-10 08:45; session 0)
+- cursed energy pool: large (fresh) (since 2006-04-10 08:45; session 0)
+- cursed energy trait: electrified cursed energy (raw rookie control, leaks static when keyed up, charge separation not yet mastered) (since 2006-04-10 08:45; session 0)
+- innate technique: Mythic Beast Amber (never activated; intuitively known to be fatal on deactivation) (since 2006-04-10 08:45; session 0)
+- has: dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone; no weapon or cursed tool yet (since 2006-04-10 08:45; session 0)
+
 ## Rules
 
 - Mythic Beast Amber: Strict canon one-shot lethal transformation; flesh crumbles and user dies when it ends unless earned binding-vow workarounds are developed in play (since 2006-04-10 08:45; setup)

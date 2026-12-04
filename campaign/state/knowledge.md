@@ -2,11 +2,11 @@
 
 Track who knows what, especially secrets about the 1991 Sendai Calibration Trials (Sample 04), Dr. Keizo Muro, The Ledger, Kyoto politics, and Hidden Inventory.
 
-## Player character knows (April 10, 2006)
+## Ren Saito knows (April 10, 2006)
 
-- Grew up an ordinary non-sorcerer teenager until a sudden shock in March 2006 awakened their cursed energy.
-- Masamichi Yaga recruited them, conducted their entrance interview, and taught them two weeks of survival basics before April term opened.
-- Their cursed energy has an inherent electric current property (`campaign/technique.md`), and they know instinctively in their gut that opening their real innate technique (**Mythic Beast Amber**) will convert their body into energy and kill them when it ends.
+- Grew up an ordinary non-sorcerer teenager in Yokohama (born in Sendai before his family moved away) with a sharp STEM background and MMA training until a March 18, 2006 encounter with a stray curse and a snapped 6,600-volt feeder line awakened his cursed energy.
+- Masamichi Yaga recruited him the next morning, conducted his entrance interview, and taught him two weeks of survival basics before April term opened.
+- His cursed energy has an inherent electric current property (`campaign/technique.md`), and he knows instinctively in his gut that opening his real innate technique (**Mythic Beast Amber**) will convert his body into energy and kill him when it ends.
 - **Does NOT know:** Anything about Kenjaku, Hajime Kashimo, the 1991 Sendai maternity clinic, Dr. Keizo Muro, "Calibration Sample 04," The Ledger, Master Tengen's August merger, Riko Amanai, or Toji Fushiguro.
 
 ## Tokyo Jujutsu High (Yaga, Gojo, Geto, Shoko, Nanami, Haibara, Suzu, Morimoto) know
