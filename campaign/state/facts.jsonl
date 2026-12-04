@@ -88,3 +88,16 @@
 {"entity":"Yu Haibara","field":"location","value":"Shinagawa Railway Substation service road","at":"2006-04-10 18:05","source":"scene 6","real":"2026-12-04"}
 {"entity":"Suzu Kadowaki","field":"location","value":"Shinagawa Railway Substation service road","at":"2006-04-10 18:05","source":"scene 6","real":"2026-12-04"}
 {"entity":"Takeshi Morimoto","field":"location","value":"Shinagawa Railway Substation service road","at":"2006-04-10 18:05","source":"scene 6","real":"2026-12-04"}
+{"entity":"Ren Saito","field":"location","value":"Shinagawa Railway Substation lower annex platform (inside Curtain)","at":"2006-04-10 18:13","source":"scene 7","real":"2026-12-04"}
+{"entity":"Ren Saito","field":"knows: unknown woman at Shinagawa","value":"spotted an unknown slim woman in pale blue-gray hospital scrubs and a rain parka standing dry ten meters down the platform inside the Curtain holding a yellow paper tag and a faded Polaroid of his childhood Yokohama neighborhood marked 04; she called him blue collar and Zero-four and asked to see his spark","at":"2006-04-10 18:13","source":"scene 7","real":"2026-12-04"}
+{"entity":"Kento Nanami","field":"location","value":"Shinagawa Railway Substation lower annex platform (inside Curtain)","at":"2006-04-10 18:13","source":"scene 7","real":"2026-12-04"}
+{"entity":"Yu Haibara","field":"location","value":"Shinagawa Railway Substation lower annex platform (inside Curtain)","at":"2006-04-10 18:13","source":"scene 7","real":"2026-12-04"}
+{"entity":"Suzu Kadowaki","field":"location","value":"Shinagawa Railway Substation lower annex platform (inside Curtain)","at":"2006-04-10 18:13","source":"scene 7","real":"2026-12-04"}
+{"entity":"Takeshi Morimoto","field":"location","value":"Shinagawa Railway Substation service road (outside Curtain, holding barrier)","at":"2006-04-10 18:10","source":"scene 7","real":"2026-12-04"}
+{"entity":"Hotaru Nishi","field":"location","value":"Shinagawa Railway Substation lower annex platform (inside Curtain)","at":"2006-04-10 18:13","source":"scene 7","real":"2026-12-04"}
+{"entity":"Breaker-Leech","field":"location","value":"Shinagawa Railway Substation lower annex platform (flooded cable trench)","at":"2006-04-10 18:13","source":"scene 7","real":"2026-12-04"}
+{"entity":"Breaker-Leech","field":"status","value":"alive","at":"2006-04-10 18:13","source":"scene 7","real":"2026-12-04"}
+{"entity":"Breaker-Leech","field":"grade","value":"Semi-Grade 2 cursed spirit","at":"2006-04-10 18:13","source":"scene 7","real":"2026-12-04"}
+{"entity":"Breaker-Leech","field":"condition","value":"forelimb split by Nanami's Ratio slash, rapidly regenerating; pulling live high-voltage copper conduits from flooded trench","at":"2006-04-10 18:13","source":"scene 7","real":"2026-12-04"}
+{"entity":"Missing Rail Technicians (2)","field":"location","value":"Shinagawa Railway Substation lower annex platform (bound against dry steel pillar)","at":"2006-04-10 18:13","source":"scene 7","real":"2026-12-04"}
+{"entity":"Missing Rail Technicians (2)","field":"status","value":"alive (one conscious and groaning, one unconscious)","at":"2006-04-10 18:13","source":"scene 7","real":"2026-12-04"}

@@ -28,4 +28,4 @@ Sample voice:
 
 ## Log
 
-- 2006-04-10: Staking out Shinagawa Railway Substation in the evening rain with a faded childhood Polaroid labeled `04` and her Triage Tags, waiting to confirm whether the newly awakened Tokyo first-year matches Dr. Muro's leaked electrical profile.
+- 2006-04-10: Staking out Shinagawa Railway Substation in the evening rain with a faded childhood Polaroid labeled `04` and her Triage Tags, waiting to confirm whether the newly awakened Tokyo first-year matches Dr. Muro's leaked electrical profile. Slipped inside the outer edge of Morimoto's 18:10 Curtain onto the lower annex platform, waited until the squad engaged the Breaker-Leech at 18:13, and held up the `04` Polaroid and a yellow Triage Tag ten meters away, hailing Ren Saito ("blue collar" / "Zero-four") to show his spark.

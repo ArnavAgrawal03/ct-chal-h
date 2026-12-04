@@ -1,23 +1,23 @@
 # Off-screen tracks and clocks
 
-**Board clock:** Monday, April 10, 2006, 18:05 JST.
+**Board clock:** Monday, April 10, 2006, 18:13 JST.
 
 When time moves, advance every track whose next beat falls at or before the current clock.
 
 ## 1. Shinagawa Railway Substation ("Live Wire" Opening Sweep)
-- **Status:** Squad arrived outside Shinagawa Railway Substation & Platform Annex at 18:05 in steady spring drizzle with Takeshi Morimoto. Heavy cursed energy is spilling from the lower vents (denser than HQ's Grade 3 rating). Morimoto is preparing to drop the Curtain at 18:10 once the first-years settle their entry plan.
-- **Hidden reality (GM-only):** A swollen **Semi-Grade 2** curse (**Breaker-Leech**) is feeding on flooded underground cable trenches and live copper busbars. Outside on the rain-slicked annex platform, **Hotaru Nishi** (of The Ledger) is watching in scrubs with a childhood Polaroid marked `04` and her *Triage Tags*, waiting to slip inside right before the 18:10 Curtain closes.
+- **Status:** Live combat inside Takeshi Morimoto's Curtain on the lower annex platform. The four first-years located both missing rail technicians (bound alive against a pillar), engaged the swollen Semi-Grade 2 **Breaker-Leech** feeding from the waist-deep flooded cable trench, and were hailed across the platform by **Hotaru Nishi**, who slipped inside right before the 18:10 Curtain sealed and held up the faded `04` childhood Polaroid and a yellow Triage Tag.
+- **Hidden reality (GM-only):** Hotaru wants clean confirmation of Sample 04's electrical signature (and a live grab or tracking tag if an opening appears) without slaughtering four teenagers, and will withdraw fast if cornered by the whole squad.
 - **Clock:**
   - ~~`2006-04-10 08:50`: Masamichi Yaga briefs the first-years in the courtyard and assigns evening dispatch with Takeshi Morimoto.~~ (Done)
   - ~~`2006-04-10 09:00`: Morning fundamentals in the Tokyo Jujutsu High dojo hall.~~ (Done, 09:00-11:45)
   - ~~`2006-04-10 13:30`: Routine intake medical check with Shoko Ieiri in the infirmary.~~ (Done, 13:30-13:45)
   - ~~`2006-04-10 17:15`: Takeshi Morimoto drives the four first-years to Shinagawa in light spring rain.~~ (Done, arrived 18:05)
-  - `2006-04-10 18:10`: Curtain drops over Shinagawa Substation & Platform Annex; Hotaru Nishi slips inside the outer platform edge right before the Curtain closes.
+  - ~~`2006-04-10 18:10`: Curtain drops over Shinagawa Substation & Platform Annex; Hotaru Nishi slips inside the outer platform edge right before the Curtain closes.~~ (Done)
 
 ## 2. The Ledger (Reiji Kujo, Hotaru Nishi, Gaku Oda) [GM-ONLY]
 - **Status:** Operating out of a Kawasaki freight-yard workshop on a Kansai broker verification contract for `Calibration Sample 04`.
 - **Clock:**
-  - `2006-04-10 18:10`: Hotaru Nishi makes first contact / confirmation test at Shinagawa Substation.
+  - `2006-04-10 18:13`: Hotaru Nishi has just made first visual/vocal contact with Ren Saito inside the Shinagawa Curtain (active now).
   - `2006-04-20 to 2006-05-15`: Depending on how Shinagawa ends, Reiji Kujo either escalates surveillance on Tokyo's outer substations or arranges a controlled meet/trap at Kawasaki Freight Depot (Arc 1 climax).
 
 ## 3. Kyoto Joint Training & Osaka Black-Market Auction (Arc 2) [GM-ONLY]
