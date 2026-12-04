@@ -19,15 +19,15 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - condition: uninjured (since 2006-04-10 08:45; setup)
 - grade: Grade 3 incoming first-year (since 2006-04-10 08:45; setup)
 - innate technique: Ratio Technique (7:3) (since 2006-04-10 08:45; setup)
-- location: Tokyo Jujutsu High dojo hall (since 2006-04-10 09:00; scene 2)
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
+- location: Tokyo Jujutsu High infirmary corridor (since 2006-04-10 13:40; scene 4)
 
 ## Masamichi Yaga
 
 - status: alive (since 2006-04-10 08:45; setup)
 - role: Homeroom teacher and Grade 1 sorcerer (not yet Principal) (since 2006-04-10 08:45; setup)
-- location: Tokyo Jujutsu High dojo hall (since 2006-04-10 09:00; scene 2)
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
+- location: Tokyo Jujutsu High main hall (since 2006-04-10 11:45; scene 4)
 
 ## Reiji Kujo
 
@@ -38,16 +38,18 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 
 - status: alive (since 2006-04-10 08:45; session 0)
 - grade: Grade 3 incoming first-year (late-awakened) (since 2006-04-10 08:45; session 0)
-- cursed energy trait: electrified cursed energy (raw rookie control, leaks static when keyed up, charge separation not yet mastered) (since 2006-04-10 08:45; session 0)
 - innate technique: Mythic Beast Amber (never activated; intuitively known to be fatal on deactivation) (since 2006-04-10 08:45; session 0)
 - has: dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone; no weapon or cursed tool yet (since 2006-04-10 08:45; session 0)
 - knows: Shinagawa substation dispatch: 17:15 pickup by Takeshi Morimoto with Nanami, Haibara, and Suzu for Shinagawa Railway Substation and Platform Annex (two missing technicians, HQ Grade 3); dojo at 09:00 and Shoko medical intake after lunch (since 2006-04-10 08:50; scene 1)
 - knows: Gojo's observation: Satoru Gojo told him his electrical spark reads oddly antique like something from an old storehouse (since 2006-04-10 08:50; scene 1)
-- location: Tokyo Jujutsu High dojo hall (since 2006-04-10 09:00; scene 2)
 - knows: classmates' techniques: Kento Nanami uses a blunt cleaver with Ratio Technique (7:3 weak points on bodies, limbs, or objects); Yu Haibara fights bare-handed with heavy reinforcement and grappling; Suzu Kadowaki uses Margin Call (borrows up to 5 seconds of speed followed by an equal full-body freeze within 15 seconds) with twin steel batons and paper wards (since 2006-04-10 09:00; scene 2)
 - cursed energy pool: large (working) (since 2006-04-10 09:08; scene 3)
-- condition: mild right-rib soreness from dojo spar with Haibara (since 2006-04-10 09:08; scene 3)
 - knows: electrostatic cling: felt a faint electrostatic pull clinging to Haibara's left arm after landing repeated reinforced hits (since 2006-04-10 09:08; scene 3)
+- location: Tokyo Jujutsu High infirmary (since 2006-04-10 13:45; scene 4)
+- condition: uninjured (since 2006-04-10 13:45; scene 4)
+- knows: Shoko's intake check: experienced Shoko Ieiri's outward Reverse Cursed Technique; Shoko flagged unusually sharp, clean-bordered conduction along his prefrontal ridge and asked him to return after Shinagawa for a deep scan (since 2006-04-10 13:45; scene 4)
+- cursed energy trait: electrified cursed energy (idle static tamed when calm; fired a crude 1.5-meter charge-separation arc on a stationary dummy after six hits and ~2 seconds focus in dojo testing, not yet combat-ready sure-hit lightning) (since 2006-04-10 13:45; scene 4)
+- knows: library binding-vow records: Suzu Kadowaki told him the school library's third-floor stacks hold old binding-vow records (since 2006-04-10 12:30; scene 4)
 
 ## Rules
 
@@ -64,9 +66,10 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 
 ## Shoko Ieiri
 
-- location: Tokyo Jujutsu High infirmary porch (since 2006-04-10 08:45; setup)
 - status: alive (since 2006-04-10 08:45; setup)
 - abilities: Reverse Cursed Technique outward healing (only healer at school) (since 2006-04-10 08:45; setup)
+- location: Tokyo Jujutsu High infirmary (since 2006-04-10 13:45; scene 4)
+- knows: Ren Saito's baseline scan: noticed unusually sharp, clean-bordered cursed-energy conduction along Ren's prefrontal ridge during routine intake; wants a deep scan after Shinagawa (since 2006-04-10 13:45; scene 4)
 
 ## Suguru Geto
 
@@ -81,8 +84,8 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - condition: uninjured (since 2006-04-10 08:45; setup)
 - grade: Grade 3 incoming first-year (since 2006-04-10 08:45; setup)
 - innate technique: Margin Call (Borrowed Time) (since 2006-04-10 08:45; setup)
-- location: Tokyo Jujutsu High dojo hall (since 2006-04-10 09:00; scene 2)
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
+- location: Tokyo Jujutsu High infirmary corridor (since 2006-04-10 13:40; scene 4)
 
 ## Takeshi Morimoto
 
@@ -94,6 +97,6 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 
 - status: alive (since 2006-04-10 08:45; setup)
 - grade: Grade 3 incoming first-year (since 2006-04-10 08:45; setup)
-- location: Tokyo Jujutsu High dojo hall (since 2006-04-10 09:00; scene 2)
-- condition: mild temporary tingling in left forearm and fingers from Ren's contact shocks (uninjured) (since 2006-04-10 09:08; scene 3)
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
+- location: Tokyo Jujutsu High infirmary corridor (since 2006-04-10 13:40; scene 4)
+- condition: uninjured (since 2006-04-10 13:40; scene 4)

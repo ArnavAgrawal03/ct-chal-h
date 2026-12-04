@@ -15,9 +15,10 @@
 - **Cursed Energy Trait:** Hajime Kashimo's exact **electrified cursed energy** (`campaign/technique.md`). Always active on reinforcement; delivers biting contact shock; natural high resistance to electricity; vulnerable to rapid CE bleed when submerged in water.
 - **Innate Technique:** Strict canon **Mythic Beast Amber (Genju Kohaku)** (`campaign/technique.md`). Known instinctively as a one-shot lethal transformation; never activated. Player plans to eventually research binding vows in play to work around parts of its fatal cost.
 - **Mastered applications at Turn 1 (late-awakened rookie):**
-  - Basic CE reinforcement with rough electrified contact shock (output leaks slightly when keyed up).
+  - Basic CE reinforcement with electrified contact shock (idle leakage steadied after morning containment drills; still rough under heavy combat strain).
   - Natural electrical resistance.
-  - **Not yet learned:** Deliberate charge separation / sure-hit lightning discharge, conductive weapon return-bolt, underwater CE leak suppression, saltwater electrolysis, Hollow Wicker Basket / Simple Domain, RCT, Domain Expansion.
+  - **Experimental / early progress:** Proved basic charge-separation physics on a stationary dummy (fired a blistering ~1.5-meter arc after six hits and ~2 seconds focus in dojo testing); **not yet** combat-ready sure-hit lightning.
+  - **Not yet learned:** Combat-speed charge separation / sure-hit lightning discharge, conductive weapon return-bolt, underwater CE leak suppression, saltwater electrolysis, Hollow Wicker Basket / Simple Domain, RCT, Domain Expansion.
 
 ## Benchmarks (hidden; anchored to `campaign/canon/power-benchmarks.md`)
 
@@ -25,8 +26,8 @@
 |---|---|---|
 | Physical | 36 | Strong teen athlete with seasoned MMA striking, clinch, and footwork; high rookie band |
 | Output | 30 | Raw jagged surge from electrical trait; Grade 3 rookie band |
-| Control | 25 | Explicitly rough on Day 1 (awakened three weeks ago; static leaks when keyed up) |
-| Perception | 32 | Sharp analytical instincts, MMA spatial awareness, and static-tingle sensitivity |
+| Control | 27 | (+2 from 2.5h Yaga containment & charge-separation drills; idle static tamed when calm, steadier in clinch) |
+| Perception | 33 | (+1 from tracking positive charge cling on repeated contact spots; sharp STEM & MMA read) |
 | Learning Rate | 95 | Higuruma-caliber STEM intellect and explosive combat-adaptation upside |
 
 - **Pool:** `large` (working).
@@ -36,9 +37,10 @@
 ## Equipment and injuries
 
 - **Equipment:** Dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone (prone to static glitches when keyed up). Strictly bare-handed for now; intentionally declined starter tools from Yaga's rack because he wants to forge his own weapon or earn a rare cursed tool.
-- **Injuries:** Mild bruise/soreness on right ribs from dojo spar with Yu Haibara (minor, non-impairing).
+- **Injuries:** None (mild right-rib soreness cleared by Shoko Ieiri's RCT during 13:40 medical intake).
 
 ## Progression log
 
 - 2006-04-10: Session 0 finalized. Ren Saito enters Tokyo Jujutsu High (Class of 2006) as a late-awakened Grade 3 rookie.
 - 2006-04-10 (09:00-09:08): Five-minute light-contact spar with Yu Haibara. Contact shock consistently bit through peer guard; clinch pressure exposed rookie CE leakage/output drop. Felt first faint electrostatic cling on repeated strike points (early intuitive cue toward future charge separation).
+- 2006-04-10 (09:08-11:45): 2.5 hours of Yaga-coached containment drills and experimental charge-separation testing on canvas cursed-corpse dummies. Control 25 -> 27, Perception 32 -> 33. Quieted idle cuff-static and proved a crude 1.5m arc on a stationary dummy after six hits and ~2s focus (not yet combat-ready sure-hit lightning).

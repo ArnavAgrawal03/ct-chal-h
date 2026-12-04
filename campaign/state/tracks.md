@@ -1,16 +1,16 @@
 # Off-screen tracks and clocks
 
-**Board clock:** Monday, April 10, 2006, 09:08 JST.
+**Board clock:** Monday, April 10, 2006, 13:45 JST.
 
 When time moves, advance every track whose next beat falls at or before the current clock.
 
 ## 1. Shinagawa Railway Substation ("Live Wire" Opening Sweep)
-- **Status:** Assigned by Masamichi Yaga at 08:50. Two municipal rail-maintenance technicians went missing inside the cordoned Shinagawa substation annex overnight after repeated breaker trips. HQ graded it Grade 3. Morning dojo fundamentals are underway (warm-up spar finished at 09:08; containment drills next), medical intake with Shoko Ieiri is scheduled after lunch, and Takeshi Morimoto picks the squad up at 17:15.
+- **Status:** Assigned by Masamichi Yaga at 08:50. Two municipal rail-maintenance technicians went missing inside the cordoned Shinagawa substation annex overnight after repeated breaker trips. HQ graded it Grade 3. Morning dojo drills and Shoko Ieiri's routine medical intake are complete; the squad has the afternoon until Takeshi Morimoto picks them up at 17:15.
 - **Hidden reality (GM-only):** A swollen **Semi-Grade 2** curse (**Breaker-Leech**) is feeding on flooded underground cable trenches and live copper busbars. Outside on the rain-slicked annex platform, **Hotaru Nishi** (of The Ledger) is watching in scrubs with a childhood Polaroid marked `04` and her *Triage Tags*, waiting to verify whether the late-awakened electrical rookie shows up.
 - **Clock:**
   - ~~`2006-04-10 08:50`: Masamichi Yaga briefs the first-years in the courtyard and assigns evening dispatch with Takeshi Morimoto.~~ (Done)
-  - `2006-04-10 09:00`: Morning fundamentals in the Tokyo Jujutsu High dojo hall. (In progress)
-  - `2006-04-10 13:30`: Routine intake medical check with Shoko Ieiri in the infirmary.
+  - ~~`2006-04-10 09:00`: Morning fundamentals in the Tokyo Jujutsu High dojo hall.~~ (Done, 09:00-11:45)
+  - ~~`2006-04-10 13:30`: Routine intake medical check with Shoko Ieiri in the infirmary.~~ (Done, 13:30-13:45)
   - `2006-04-10 17:15`: Takeshi Morimoto drives the four first-years to Shinagawa in light spring rain.
   - `2006-04-10 18:10`: Curtain drops over Shinagawa Substation & Platform Annex; Hotaru Nishi slips inside the outer platform edge right before the Curtain closes.
 

@@ -24,4 +24,4 @@ Sample voice:
 
 ## Log
 
-- 2006-04-10: Starting second year at Tokyo Jujutsu High, already assigned infirmary and intake duties alongside regular classes.
+- 2006-04-10: Starting second year at Tokyo Jujutsu High, already assigned infirmary and intake duties alongside regular classes. Ran routine 13:30 intake medicals for the four first-years; healed Ren Saito's mild rib bruise with casual outward RCT, flagged unusually sharp, clean-bordered cursed-energy conduction along his prefrontal ridge, and told him to return after Shinagawa for a full deep scan.

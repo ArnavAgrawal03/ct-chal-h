@@ -1,11 +1,9 @@
 # Current state
 
-- **Date and time:** Monday, April 10, 2006, 09:08 JST.
-- **Location:** Tokyo Jujutsu High dojo hall. Wide cedar-floored training hall lined with tatami mats, morning sun slanting through tall slatted windows.
-- **Status:** Ren Saito told the class his innate technique stays inactive unless he plans to die (though he has ideas on fixing that), then completed a five-minute light-contact bare-handed spar with Yu Haibara. Ren's MMA footwork and electrified contact shocks rattled Haibara's guard, while Haibara pushed into a gritty takedown scramble that exposed Ren's rookie CE leakage under clinch pressure and landed a solid body shot to Ren's ribs. During the bout, Ren felt a faint electrostatic pull clinging to Haibara's left arm where his hits had landed repeatedly. Masamichi Yaga glanced at the faint static clinging to Haibara's sleeve and asked Ren if he felt anything else off during the round before starting containment drills with the two canvas cursed-corpse dummies.
+- **Date and time:** Monday, April 10, 2006, 13:45 JST.
+- **Location:** Tokyo Jujutsu High infirmary. Bright fluorescent-lit medical room with tiled floor, stainless exam tray, white-papered exam table, antiseptic smell, and tall windows looking out over the cedar courtyard.
+- **Status:** Ren Saito completed 2.5 hours of morning dojo containment and charge-separation drills with Masamichi Yaga (09:08–11:45), taming his idle static leak and landing a crude 1.5-meter charge-separation arc on a stationary canvas dummy after six strikes and two seconds of focus (not yet combat-ready). After lunch in the cafeteria (where Suzu noted the library's third-floor stacks hold old binding-vow records), the first-years completed their 13:30 intake medicals with Shoko Ieiri. Shoko healed Ren's mild right-rib bruise with casual outward RCT, felt an unusually sharp, clean-bordered conduction line along his prefrontal ridge during routine temple palpation, and asked him to return after tonight's Shinagawa dispatch for a deep scan. Ren has three and a half hours before Takeshi Morimoto picks the class up at 17:15.
 - **Present:**
-  - **Ren Saito (15):** Standing on the mats holding a water bottle, light rib soreness, CE working.
-  - **Masamichi Yaga:** Standing beside two canvas cursed-corpse dummies, ready to begin containment drills.
-  - **Yu Haibara (15):** Shaking out a tingling left arm, drinking water, competitive and already eyeing a rematch.
-  - **Kento Nanami (15):** Standing beside the mat edge after bringing water bottles and checking Haibara's scorched sleeve.
-  - **Suzu Kadowaki (15):** Near the center mats after pinpointing Ren's clinch leakage and offering to help look up binding-vow texts in the library later.
+  - **Ren Saito (15):** Sitting on the examination table, uninjured, CE pool working.
+  - **Shoko Ieiri (16):** Seated on a rolling stool in a white lab coat over her uniform, chart clipped, waiting to see if Ren has any questions before kicking him out.
+  - *(Just outside in the infirmary corridor: **Kento Nanami**, **Yu Haibara**, and **Suzu Kadowaki**, finished with their own baseline checks.)*
