@@ -7,12 +7,14 @@ Track who knows what, especially secrets about the 1991 Sendai Calibration Trial
 - Grew up an ordinary non-sorcerer teenager in Yokohama (born in Sendai before his family moved away) with a sharp STEM background and MMA training until a March 18, 2006 encounter with a stray curse and a snapped 6,600-volt feeder line awakened his cursed energy.
 - Masamichi Yaga recruited him the next morning, conducted his entrance interview, and taught him two weeks of survival basics before April term opened.
 - His cursed energy has an inherent electric current property (`campaign/technique.md`), and he knows instinctively in his gut that opening his real innate technique (**Mythic Beast Amber**) will convert his body into energy and kill him when it ends.
+- Heard Satoru Gojo remark offhandedly that his electrical spark reads "antique" rather than newly awakened.
+- Knows his first field sweep is tonight (17:15 pickup by Takeshi Morimoto) at Shinagawa Railway Substation and Platform Annex for two missing rail technicians (HQ Grade 3), after 09:00 dojo drills and afternoon medical intake with Shoko Ieiri.
 - **Does NOT know:** Anything about Kenjaku, Hajime Kashimo, the 1991 Sendai maternity clinic, Dr. Keizo Muro, "Calibration Sample 04," The Ledger, Master Tengen's August merger, Riko Amanai, or Toji Fushiguro.
 
 ## Tokyo Jujutsu High (Yaga, Gojo, Geto, Shoko, Nanami, Haibara, Suzu, Morimoto) know
 
-- The PC is a late-awakened 15-year-old first-year with an unusual electrical CE trait and an unactivated lethal innate technique.
-- **Satoru Gojo's Six Eyes** will notice a tiny, strange "antique" resonance under the PC's fresh cursed energy the first time he looks closely, without knowing its cause.
+- Ren Saito is a late-awakened 15-year-old first-year from Yokohama with an unusual electrical CE trait, an unactivated lethal innate technique, and no weapon/cursed tool yet.
+- **Satoru Gojo's Six Eyes** caught a strange "antique" quality in Ren Saito's sparking cursed energy in the courtyard, without knowing its cause. Suguru Geto, Kento Nanami, Yu Haibara, and Suzu Kadowaki overheard Gojo say so aloud.
 - **Shoko Ieiri** has not yet run a deep prefrontal scan; once she does after the first mission, she will spot faint contact-like hairline scarring in the cursed-energy sulcus.
 - **Takeshi Morimoto** knows Reiji Kujo from three years ago when they were both HQ auxiliary managers, before Reiji's sister died and Reiji vanished. He does not yet know Reiji is operating near Tokyo substations.
 - **None of the first-years know** about Master Tengen's Star Plasma Vessel merger scheduled for August 2006.

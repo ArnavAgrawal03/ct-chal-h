@@ -27,4 +27,4 @@ Sample voice:
 
 ## Log
 
-- 2006-04-10: Enrolled as a Tokyo Jujutsu High first-year alongside Kento Nanami, the player character, and one original classmate.
+- 2006-04-10: Enrolled as a Tokyo Jujutsu High first-year alongside Kento Nanami, Ren Saito, and Suzu Kadowaki. Welcomed Ren in the courtyard and received Yaga's Shinagawa Railway Substation evening dispatch.

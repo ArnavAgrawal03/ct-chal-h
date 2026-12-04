@@ -23,9 +23,9 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 
 ## Masamichi Yaga
 
-- location: Tokyo Jujutsu High main hall entrance (since 2006-04-10 08:45; setup)
 - status: alive (since 2006-04-10 08:45; setup)
 - role: Homeroom teacher and Grade 1 sorcerer (not yet Principal) (since 2006-04-10 08:45; setup)
+- location: Tokyo Jujutsu High main hall (since 2006-04-10 08:50; scene 1)
 
 ## Reiji Kujo
 
@@ -42,6 +42,8 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - cursed energy trait: electrified cursed energy (raw rookie control, leaks static when keyed up, charge separation not yet mastered) (since 2006-04-10 08:45; session 0)
 - innate technique: Mythic Beast Amber (never activated; intuitively known to be fatal on deactivation) (since 2006-04-10 08:45; session 0)
 - has: dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone; no weapon or cursed tool yet (since 2006-04-10 08:45; session 0)
+- knows: Shinagawa substation dispatch: 17:15 pickup by Takeshi Morimoto with Nanami, Haibara, and Suzu for Shinagawa Railway Substation and Platform Annex (two missing technicians, HQ Grade 3); dojo at 09:00 and Shoko medical intake after lunch (since 2006-04-10 08:50; scene 1)
+- knows: Gojo's observation: Satoru Gojo told him his electrical spark reads oddly antique like something from an old storehouse (since 2006-04-10 08:50; scene 1)
 
 ## Rules
 
@@ -50,10 +52,11 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 
 ## Satoru Gojo
 
-- location: Tokyo Jujutsu High courtyard steps (since 2006-04-10 08:45; setup)
 - status: alive (since 2006-04-10 08:45; setup)
 - grade: Special Grade second-year student (since 2006-04-10 08:45; setup)
 - abilities: Six Eyes, manual Infinity, Blue; no RCT, no Red, no Hollow Purple, no automatic Infinity yet (since 2006-04-10 08:45; setup)
+- location: Tokyo Jujutsu High main hall (since 2006-04-10 08:50; scene 1)
+- knows: Ren Saito's cursed energy: noticed Ren Saito's electrical spark reads strangely antique to his Six Eyes despite his March 2006 awakening (since 2006-04-10 08:50; scene 1)
 
 ## Shoko Ieiri
 
@@ -63,10 +66,10 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 
 ## Suguru Geto
 
-- location: Tokyo Jujutsu High courtyard steps (since 2006-04-10 08:45; setup)
 - status: alive (since 2006-04-10 08:45; setup)
 - grade: Grade 1 second-year student (Special Grade candidate) (since 2006-04-10 08:45; setup)
 - innate technique: Cursed Spirit Manipulation (since 2006-04-10 08:45; setup)
+- location: Tokyo Jujutsu High main hall (since 2006-04-10 08:50; scene 1)
 
 ## Suzu Kadowaki
 

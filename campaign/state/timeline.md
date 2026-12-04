@@ -12,4 +12,4 @@
 
 ## Campaign turns
 
-- **2006-04-10 08:45:** First week of spring term at Tokyo Jujutsu High. Ready for Session 0 and Scene 1.
+- **2006-04-10 08:45-08:50 (Scene 1):** Ren Saito meets classmates Kento Nanami, Yu Haibara, and Suzu Kadowaki in the Tokyo Jujutsu High courtyard. Passing second-years Satoru Gojo and Suguru Geto stop briefly; Gojo's Six Eyes register an oddly antique signature in Ren's sparking cursed energy before Masamichi Yaga hits Gojo for skipping a Curtain in Shinjuku. Yaga assigns the four first-years morning dojo drills, afternoon medical intake with Shoko Ieiri, and a 17:15 field sweep with Takeshi Morimoto at the cordoned Shinagawa Railway Substation and Platform Annex (two missing technicians, HQ Grade 3).

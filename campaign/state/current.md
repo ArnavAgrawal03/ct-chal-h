@@ -1,12 +1,11 @@
 # Current state
 
-- **Date and time:** Monday, April 10, 2006, 08:45 JST (Session 0 complete; ready for Scene 1).
-- **Location:** Tokyo Jujutsu High courtyard, western Tokyo mountains. Clear spring morning air, cherry petals scattered along the stone steps.
-- **Status:** Ren Saito arrives in the Tokyo Jujutsu High courtyard for his first morning of spring term.
+- **Date and time:** Monday, April 10, 2006, 08:50 JST.
+- **Location:** Tokyo Jujutsu High courtyard, western Tokyo mountains. Clear spring morning air, cedar breeze, cherry petals drifting across the flagstones.
+- **Status:** Ren Saito has met first-year classmates Kento Nanami, Yu Haibara, and Suzu Kadowaki, crossed paths briefly with second-years Satoru Gojo and Suguru Geto (Gojo's Six Eyes noticed an oddly antique quality to Ren's electrical cursed energy before Yaga hit him for skipping a Curtain), and received Yaga's dispatch briefing: dojo fundamentals in ten minutes, afternoon medical intake with Shoko Ieiri, and a 17:15 departure with Takeshi Morimoto for the cordoned Shinagawa Railway Substation and Platform Annex (two missing rail technicians, HQ Grade 3).
 - **Present:**
-  - **Ren Saito (15):** First-year student, wearing his dark navy uniform with cobalt-blue trim along the collar and cuffs.
-  - **Kento Nanami (15):** Waiting neatly by the courtyard steps, checking his wristwatch.
-  - **Yu Haibara (15):** Grinning, carrying a convenience-store bag of pastries.
-  - **Suzu Kadowaki (15):** Sitting on the low stone wall counting barrier talisman slips with her brass tally counter.
-  - **Satoru Gojo (16) & Suguru Geto (16):** Walking past from the upper steps arguing over skipping a Curtain; **Shoko Ieiri (16)** leaning near the infirmary porch.
-  - **Masamichi Yaga:** Approaching from the main hall with a dispatch clipboard for the first-years.
+  - **Ren Saito (15):** Standing by the stone steps in his cobalt-trimmed uniform, bare-handed.
+  - **Kento Nanami (15):** Beside the steps, skeptical of HQ's Grade 3 estimate.
+  - **Yu Haibara (15):** Holding a convenience-store bag of pastries, eager for the first field job.
+  - **Suzu Kadowaki (15):** Standing beside the low stone wall with her paper ward slips and brass tally counter, asking Ren if he plans to walk into a railway substation bare-knuckled.
+  - *(Across the courtyard on the infirmary porch: **Shoko Ieiri (16)** watching quietly. Heading back into the main hall: **Masamichi Yaga**, **Satoru Gojo**, and **Suguru Geto**.)*

@@ -28,4 +28,4 @@ Sample voice:
 
 ## Log
 
-- 2006-04-10: Enrolled as a Tokyo Jujutsu High first-year alongside Yu Haibara, the player character, and one original classmate.
+- 2006-04-10: Enrolled as a Tokyo Jujutsu High first-year alongside Yu Haibara, Ren Saito, and Suzu Kadowaki. Met Ren in the courtyard, received Yaga's Shinagawa Railway Substation evening dispatch, and warned the class to treat HQ's Grade 3 estimate as Grade 2 until proven otherwise.

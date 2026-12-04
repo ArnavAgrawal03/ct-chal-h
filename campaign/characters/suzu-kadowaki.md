@@ -28,4 +28,4 @@ Sample voice:
 
 ## Log
 
-- 2006-04-10: Enrolled as a Tokyo Jujutsu High first-year alongside Kento Nanami, Yu Haibara, and the player character.
+- 2006-04-10: Enrolled as a Tokyo Jujutsu High first-year alongside Kento Nanami, Yu Haibara, and Ren Saito. Warned Ren to keep his stray static away from her paper talismans, received Yaga's Shinagawa Railway Substation dispatch, and asked Ren if he planned to enter the substation bare-handed.

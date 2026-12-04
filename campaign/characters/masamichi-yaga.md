@@ -25,4 +25,4 @@ Sample voice:
 
 ## Log
 
-- 2006-04-10: Homeroom teacher overseeing Tokyo Jujutsu High's incoming first-years (Class of 2006) and second-years (Class of 2005).
+- 2006-04-10: Homeroom teacher overseeing Tokyo Jujutsu High's incoming first-years (Class of 2006) and second-years (Class of 2005). Punched Gojo for skipping a Curtain in Shinjuku and briefed the four first-years on morning dojo drills, afternoon medical intake with Shoko Ieiri, and their 17:15 Shinagawa Railway Substation sweep with Takeshi Morimoto.
