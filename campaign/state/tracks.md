@@ -1,11 +1,11 @@
 # Off-screen tracks and clocks
 
-**Board clock:** Monday, April 10, 2006, 18:14 JST.
+**Board clock:** Monday, April 10, 2006, 18:15 JST.
 
 When time moves, advance every track whose next beat falls at or before the current clock.
 
 ## 1. Shinagawa Railway Substation ("Live Wire" Opening Sweep)
-- **Status:** Intense two-front fight inside Takeshi Morimoto's Curtain. Both rail technicians have been cut free by Nanami and hauled up the stairwell by Suzu. Haibara took a bleeding claw gash on his right forearm; Ren took heat-blistered palms and a bruised left shin while intercepting live cables and checking Hotaru Nishi's ambush. Hotaru confirmed Ren's electrified signature, dropped the `"Sendai, spring ninety-one"` clue, and set an active White-on-pillar / Black-on-self Triage Tag link three paces from Ren while the Breaker-Leech presses Nanami and Haibara.
+- **Status:** Climax of the platform fight inside Takeshi Morimoto's Curtain. Ren broke Hotaru Nishi's White/Black anchor pair, grazed her right shoulder with an electrified hook (knocking a yellow tag onto the wet tiles), and forced her to vault off the platform onto the dark rail ballast where she is sprinting toward the Curtain edge with the `04` Polaroid. Simultaneously, the regenerating Breaker-Leech slammed bleeding Haibara down into a shallow puddle and is lunging for his throat while tying up Nanami with its tail.
 - **Hidden reality (GM-only):** Hotaru wants clean confirmation of Sample 04's electrical signature (and a live grab or tracking tag if an opening appears) without slaughtering four teenagers, and will withdraw fast if cornered by the whole squad.
 - **Clock:**
   - ~~`2006-04-10 08:50`: Masamichi Yaga briefs the first-years in the courtyard and assigns evening dispatch with Takeshi Morimoto.~~ (Done)

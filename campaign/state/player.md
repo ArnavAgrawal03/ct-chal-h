@@ -37,7 +37,7 @@
 ## Equipment and injuries
 
 - **Equipment:** Dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone (prone to static glitches when keyed up). Strictly bare-handed for now; intentionally declined starter tools from Yaga's rack because he wants to forge his own weapon or earn a rare cursed tool.
-- **Injuries:** Minor heat blisters across both palms from catching live traction cables bare-handed; bruised left shin from Breaker-Leech tail sweep (non-crippling, hurts to pivot hard).
+- **Injuries:** Minor heat blisters across both palms from live cables; bruised left shin jarred harder by a shin-to-shin kick check with the woman in scrubs (hurts to plant hard, fully mobile).
 
 ## Progression log
 
