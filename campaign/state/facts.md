@@ -48,8 +48,8 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - location: Tokyo Jujutsu High infirmary (since 2006-04-10 13:45; scene 4)
 - condition: uninjured (since 2006-04-10 13:45; scene 4)
 - knows: Shoko's intake check: experienced Shoko Ieiri's outward Reverse Cursed Technique; Shoko flagged unusually sharp, clean-bordered conduction along his prefrontal ridge and asked him to return after Shinagawa for a deep scan (since 2006-04-10 13:45; scene 4)
-- cursed energy trait: electrified cursed energy (idle static tamed when calm; fired a crude 1.5-meter charge-separation arc on a stationary dummy after six hits and ~2 seconds focus in dojo testing, not yet combat-ready sure-hit lightning) (since 2006-04-10 13:45; scene 4)
 - knows: library binding-vow records: Suzu Kadowaki told him the school library's third-floor stacks hold old binding-vow records (since 2006-04-10 12:30; scene 4)
+- cursed energy trait: electrified cursed energy (idle static tamed when calm; triggered a clumsy hand's-width static arc onto a stationary dummy after repeated hits and still focus in dojo testing, early cue only and not yet sure-hit lightning) (since 2006-04-10 13:45; scene 4)
 
 ## Rules
 

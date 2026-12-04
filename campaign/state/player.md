@@ -17,8 +17,8 @@
 - **Mastered applications at Turn 1 (late-awakened rookie):**
   - Basic CE reinforcement with electrified contact shock (idle leakage steadied after morning containment drills; still rough under heavy combat strain).
   - Natural electrical resistance.
-  - **Experimental / early progress:** Proved basic charge-separation physics on a stationary dummy (fired a blistering ~1.5-meter arc after six hits and ~2 seconds focus in dojo testing); **not yet** combat-ready sure-hit lightning.
-  - **Not yet learned:** Combat-speed charge separation / sure-hit lightning discharge, conductive weapon return-bolt, underwater CE leak suppression, saltwater electrolysis, Hollow Wicker Basket / Simple Domain, RCT, Domain Expansion.
+  - **Experimental / early progress:** Triggered a clumsy, hand's-width (roughly 10 cm) static arc onto a stationary dummy after repeated strikes and still concentration in dojo testing; early proof of polarity cling only, nowhere near a combat weapon or sure-hit lightning.
+  - **Not yet learned:** True charge separation / sure-hit lightning discharge, conductive weapon return-bolt, underwater CE leak suppression, saltwater electrolysis, Hollow Wicker Basket / Simple Domain, RCT, Domain Expansion.
 
 ## Benchmarks (hidden; anchored to `campaign/canon/power-benchmarks.md`)
 
@@ -43,4 +43,4 @@
 
 - 2006-04-10: Session 0 finalized. Ren Saito enters Tokyo Jujutsu High (Class of 2006) as a late-awakened Grade 3 rookie.
 - 2006-04-10 (09:00-09:08): Five-minute light-contact spar with Yu Haibara. Contact shock consistently bit through peer guard; clinch pressure exposed rookie CE leakage/output drop. Felt first faint electrostatic cling on repeated strike points (early intuitive cue toward future charge separation).
-- 2006-04-10 (09:08-11:45): 2.5 hours of Yaga-coached containment drills and experimental charge-separation testing on canvas cursed-corpse dummies. Control 25 -> 27, Perception 32 -> 33. Quieted idle cuff-static and proved a crude 1.5m arc on a stationary dummy after six hits and ~2s focus (not yet combat-ready sure-hit lightning).
+- 2006-04-10 (09:08-11:45): 2.5 hours of Yaga-coached containment drills and early polarity-cling testing on canvas cursed-corpse dummies. Control 25 -> 27, Perception 32 -> 33. Quieted idle cuff-static and triggered a clumsy, hand's-width (~10 cm) arc onto a stationary dummy after repeated strikes (early cue only, nowhere near sure-hit lightning).
