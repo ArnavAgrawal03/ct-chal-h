@@ -52,3 +52,9 @@
 {"entity":"Suguru Geto","field":"location","value":"Tokyo Jujutsu High main hall","at":"2006-04-10 08:50","source":"scene 1","real":"2026-12-04"}
 {"entity":"Ren Saito","field":"knows: Shinagawa substation dispatch","value":"17:15 pickup by Takeshi Morimoto with Nanami, Haibara, and Suzu for Shinagawa Railway Substation and Platform Annex (two missing technicians, HQ Grade 3); dojo at 09:00 and Shoko medical intake after lunch","at":"2006-04-10 08:50","source":"scene 1","real":"2026-12-04"}
 {"entity":"Ren Saito","field":"knows: Gojo's observation","value":"Satoru Gojo told him his electrical spark reads oddly antique like something from an old storehouse","at":"2006-04-10 08:50","source":"scene 1","real":"2026-12-04"}
+{"entity":"Ren Saito","field":"location","value":"Tokyo Jujutsu High dojo hall","at":"2006-04-10 09:00","source":"scene 2","real":"2026-12-04"}
+{"entity":"Ren Saito","field":"knows: classmates' techniques","value":"Kento Nanami uses a blunt cleaver with Ratio Technique (7:3 weak points on bodies, limbs, or objects); Yu Haibara fights bare-handed with heavy reinforcement and grappling; Suzu Kadowaki uses Margin Call (borrows up to 5 seconds of speed followed by an equal full-body freeze within 15 seconds) with twin steel batons and paper wards","at":"2006-04-10 09:00","source":"scene 2","real":"2026-12-04"}
+{"entity":"Kento Nanami","field":"location","value":"Tokyo Jujutsu High dojo hall","at":"2006-04-10 09:00","source":"scene 2","real":"2026-12-04"}
+{"entity":"Yu Haibara","field":"location","value":"Tokyo Jujutsu High dojo hall","at":"2006-04-10 09:00","source":"scene 2","real":"2026-12-04"}
+{"entity":"Suzu Kadowaki","field":"location","value":"Tokyo Jujutsu High dojo hall","at":"2006-04-10 09:00","source":"scene 2","real":"2026-12-04"}
+{"entity":"Masamichi Yaga","field":"location","value":"Tokyo Jujutsu High dojo hall","at":"2006-04-10 09:00","source":"scene 2","real":"2026-12-04"}

@@ -28,4 +28,4 @@ Sample voice:
 
 ## Log
 
-- 2006-04-10: Enrolled as a Tokyo Jujutsu High first-year alongside Yu Haibara, Ren Saito, and Suzu Kadowaki. Met Ren in the courtyard, received Yaga's Shinagawa Railway Substation evening dispatch, and warned the class to treat HQ's Grade 3 estimate as Grade 2 until proven otherwise.
+- 2006-04-10: Enrolled as a Tokyo Jujutsu High first-year alongside Yu Haibara, Ren Saito, and Suzu Kadowaki. Met Ren in the courtyard, received Yaga's Shinagawa Railway Substation evening dispatch, and warned the class to treat HQ's Grade 3 estimate as Grade 2 until proven otherwise. On the walk to the dojo, briefed Ren on his Ratio Technique and blunt cleaver, noted substation hazards like copper trenches, steel grates, wet concrete, and possible rain, and offered to test Ren's guard with a wooden practice cleaver.

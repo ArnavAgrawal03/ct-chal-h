@@ -1,11 +1,11 @@
 # Current state
 
-- **Date and time:** Monday, April 10, 2006, 08:50 JST.
-- **Location:** Tokyo Jujutsu High courtyard, western Tokyo mountains. Clear spring morning air, cedar breeze, cherry petals drifting across the flagstones.
-- **Status:** Ren Saito has met first-year classmates Kento Nanami, Yu Haibara, and Suzu Kadowaki, crossed paths briefly with second-years Satoru Gojo and Suguru Geto (Gojo's Six Eyes noticed an oddly antique quality to Ren's electrical cursed energy before Yaga hit him for skipping a Curtain), and received Yaga's dispatch briefing: dojo fundamentals in ten minutes, afternoon medical intake with Shoko Ieiri, and a 17:15 departure with Takeshi Morimoto for the cordoned Shinagawa Railway Substation and Platform Annex (two missing rail technicians, HQ Grade 3).
+- **Date and time:** Monday, April 10, 2006, 09:00 JST.
+- **Location:** Tokyo Jujutsu High dojo hall. Wide cedar-floored training hall lined with tatami mats, tall slatted windows letting in morning sun, wooden weapon racks along the far wall.
+- **Status:** Ren Saito walked to the dojo with Kento Nanami, Yu Haibara, and Suzu Kadowaki, telling them he trains in MMA, is insulated against electricity, and is staying bare-handed until he can forge his own weapon or earn a rare cursed tool. In turn, they shared their combat styles and techniques for tonight's Shinagawa sweep. Masamichi Yaga is waiting on the mats with two canvas training cursed corpses, ready to start morning drills: first a light warm-up spar so Yaga can read Ren's cursed-energy flow under pressure before drilling static control. Haibara just asked what Ren's innate technique is (since the roster left it blank), and both Haibara and Nanami offered to be Ren's warm-up partner.
 - **Present:**
-  - **Ren Saito (15):** Standing by the stone steps in his cobalt-trimmed uniform, bare-handed.
-  - **Kento Nanami (15):** Beside the steps, skeptical of HQ's Grade 3 estimate.
-  - **Yu Haibara (15):** Holding a convenience-store bag of pastries, eager for the first field job.
-  - **Suzu Kadowaki (15):** Standing beside the low stone wall with her paper ward slips and brass tally counter, asking Ren if he plans to walk into a railway substation bare-knuckled.
-  - *(Across the courtyard on the infirmary porch: **Shoko Ieiri (16)** watching quietly. Heading back into the main hall: **Masamichi Yaga**, **Satoru Gojo**, and **Suguru Geto**.)*
+  - **Ren Saito (15):** Standing barefoot/in socks on the tatami mat edge in his cobalt-trimmed uniform.
+  - **Masamichi Yaga:** Standing at the head of the mats with two canvas training cursed corpses.
+  - **Yu Haibara (15):** Eager to spar Ren bare-handed; waiting on Ren's answer about his innate technique.
+  - **Kento Nanami (15):** Holding a wooden practice cleaver, offering to test Ren's guard at weapon range.
+  - **Suzu Kadowaki (15):** Setting her satchel (with twin steel batons and paper wards) by the wall, choosing to watch the first bout to gauge Ren's static range.

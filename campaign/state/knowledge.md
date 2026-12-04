@@ -9,11 +9,13 @@ Track who knows what, especially secrets about the 1991 Sendai Calibration Trial
 - His cursed energy has an inherent electric current property (`campaign/technique.md`), and he knows instinctively in his gut that opening his real innate technique (**Mythic Beast Amber**) will convert his body into energy and kill him when it ends.
 - Heard Satoru Gojo remark offhandedly that his electrical spark reads "antique" rather than newly awakened.
 - Knows his first field sweep is tonight (17:15 pickup by Takeshi Morimoto) at Shinagawa Railway Substation and Platform Annex for two missing rail technicians (HQ Grade 3), after 09:00 dojo drills and afternoon medical intake with Shoko Ieiri.
+- Knows his classmates' combat basics: Kento Nanami fights with a cloth-wrapped blunt cleaver and Ratio Technique (7:3 weak points along bodies, limbs, or objects); Yu Haibara fights bare-handed with heavy reinforcement and grappling; Suzu Kadowaki carries twin steel batons and paper wards and uses Margin Call (borrows up to 5 seconds of speed, paying it back as an equal full-body freeze within 15 seconds).
 - **Does NOT know:** Anything about Kenjaku, Hajime Kashimo, the 1991 Sendai maternity clinic, Dr. Keizo Muro, "Calibration Sample 04," The Ledger, Master Tengen's August merger, Riko Amanai, or Toji Fushiguro.
 
 ## Tokyo Jujutsu High (Yaga, Gojo, Geto, Shoko, Nanami, Haibara, Suzu, Morimoto) know
 
-- Ren Saito is a late-awakened 15-year-old first-year from Yokohama with an unusual electrical CE trait, an unactivated lethal innate technique, and no weapon/cursed tool yet.
+- Ren Saito is a late-awakened 15-year-old first-year from Yokohama with an unusual electrical CE trait, an unactivated lethal innate technique (left blank/vague on the student roster; Nanami, Haibara, and Suzu do not know what it does yet), and no weapon/cursed tool yet.
+- Nanami, Haibara, and Suzu now know Ren trains in MMA, is naturally resistant to electricity, and skipped the starter weapon rack because he wants to forge his own weapon or earn a rare cursed tool.
 - **Satoru Gojo's Six Eyes** caught a strange "antique" quality in Ren Saito's sparking cursed energy in the courtyard, without knowing its cause. Suguru Geto, Kento Nanami, Yu Haibara, and Suzu Kadowaki overheard Gojo say so aloud.
 - **Shoko Ieiri** has not yet run a deep prefrontal scan; once she does after the first mission, she will spot faint contact-like hairline scarring in the cursed-energy sulcus.
 - **Takeshi Morimoto** knows Reiji Kujo from three years ago when they were both HQ auxiliary managers, before Reiji's sister died and Reiji vanished. He does not yet know Reiji is operating near Tokyo substations.

@@ -27,4 +27,4 @@ Sample voice:
 
 ## Log
 
-- 2006-04-10: Enrolled as a Tokyo Jujutsu High first-year alongside Kento Nanami, Ren Saito, and Suzu Kadowaki. Welcomed Ren in the courtyard and received Yaga's Shinagawa Railway Substation evening dispatch.
+- 2006-04-10: Enrolled as a Tokyo Jujutsu High first-year alongside Kento Nanami, Ren Saito, and Suzu Kadowaki. Welcomed Ren in the courtyard and received Yaga's Shinagawa Railway Substation evening dispatch. On the walk to the dojo, talked bare-handed fighting with Ren, asked what Ren's blank innate technique is, and volunteered to be Ren's warm-up sparring partner.
