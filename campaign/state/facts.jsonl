@@ -118,3 +118,17 @@
 {"entity":"Suzu Kadowaki","field":"location","value":"Shinagawa Railway Substation lower annex platform (outer curb beside Ren Saito)","at":"2006-04-10 18:15","source":"scene 9","real":"2026-12-04"}
 {"entity":"Yu Haibara","field":"condition","value":"bleeding claw gash on right forearm and bruised chest; knocked backward into a shallow puddle under the Breaker-Leech's lunging jaws","at":"2006-04-10 18:15","source":"scene 9","real":"2026-12-04"}
 {"entity":"Breaker-Leech","field":"condition","value":"deep 7:3 Ratio slash across upper neck carapace steaming shut; tail blocking Nanami's approach; lunging down over downed Haibara","at":"2006-04-10 18:15","source":"scene 9","real":"2026-12-04"}
+{"entity":"Breaker-Leech","field":"status","value":"exorcised","at":"2006-04-10 18:16","source":"scene 10","real":"2026-12-04"}
+{"entity":"Breaker-Leech","field":"condition","value":"exorcised by joint strike (Suzu distraction, Ren synchronized electrified right cross, Nanami cleaver decapitation)","at":"2006-04-10 18:16","source":"scene 10","real":"2026-12-04"}
+{"entity":"Hotaru Nishi","field":"location","value":"Shinagawa rail corridor retreating toward Kawasaki safehouse (outside Curtain)","at":"2006-04-10 18:16","source":"scene 10","real":"2026-12-04"}
+{"entity":"Ren Saito","field":"location","value":"Shinagawa Railway Substation service road","at":"2006-04-10 18:22","source":"scene 10","real":"2026-12-04"}
+{"entity":"Ren Saito","field":"has","value":"dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone, folded yellow paper tag dropped by the woman in scrubs at Shinagawa; no weapon or cursed tool yet","at":"2006-04-10 18:16","source":"scene 10","real":"2026-12-04"}
+{"entity":"Ren Saito","field":"knows: substation bait pattern","value":"Takeshi Morimoto felt a human sorcerer exit his Curtain's western edge onto the tracks and revealed two other minor substations in Ota and Meguro had sudden breaker curses over the last ten days","at":"2006-04-10 18:22","source":"scene 10","real":"2026-12-04"}
+{"entity":"Kento Nanami","field":"location","value":"Shinagawa Railway Substation service road","at":"2006-04-10 18:22","source":"scene 10","real":"2026-12-04"}
+{"entity":"Yu Haibara","field":"location","value":"Shinagawa Railway Substation service road","at":"2006-04-10 18:22","source":"scene 10","real":"2026-12-04"}
+{"entity":"Yu Haibara","field":"condition","value":"bandaged bleeding claw gash on right forearm and bruised chest (needs Shoko Ieiri's RCT)","at":"2006-04-10 18:17","source":"scene 10","real":"2026-12-04"}
+{"entity":"Suzu Kadowaki","field":"location","value":"Shinagawa Railway Substation service road","at":"2006-04-10 18:22","source":"scene 10","real":"2026-12-04"}
+{"entity":"Takeshi Morimoto","field":"location","value":"Shinagawa Railway Substation service road","at":"2006-04-10 18:19","source":"scene 10","real":"2026-12-04"}
+{"entity":"Missing Rail Technicians (2)","field":"location","value":"Shinagawa Railway Substation service road (under Morimoto's umbrella awaiting EMTs)","at":"2006-04-10 18:19","source":"scene 10","real":"2026-12-04"}
+{"entity":"Missing Rail Technicians (2)","field":"status","value":"alive and rescued (one conscious dazed, one unconscious)","at":"2006-04-10 18:19","source":"scene 10","real":"2026-12-04"}
+{"entity":"Missing Rail Technicians (2)","field":"location","value":"Shinagawa Railway Substation service road (beneath brick gatehouse awning awaiting EMTs)","at":"2006-04-10 18:19","source":"scene 10","real":"2026-12-04"}

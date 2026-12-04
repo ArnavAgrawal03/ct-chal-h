@@ -25,8 +25,8 @@
 | Stat | Value | Anchor / Notes |
 |---|---|---|
 | Physical | 36 | Strong teen athlete with seasoned MMA striking, clinch, and footwork; high rookie band |
-| Output | 30 | Raw jagged surge from electrical trait; Grade 3 rookie band |
-| Control | 28 | (+1 from afternoon localization drills; cleaner polarity clustering and less ground-bleed into mats) |
+| Output | 31 | (+1 from live Shinagawa combat pressure and concentrated synchronized strike against Semi-Grade 2 curse) |
+| Control | 29 | (+1 from tight combat containment and near-microsecond strike-CE sync push saving Haibara) |
 | Perception | 34 | (+1 from reading positive-charge density across canvas and Haibara's forearm pad) |
 | Learning Rate | 95 | Higuruma-caliber STEM intellect and explosive combat-adaptation upside |
 
@@ -36,7 +36,7 @@
 
 ## Equipment and injuries
 
-- **Equipment:** Dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone (prone to static glitches when keyed up). Strictly bare-handed for now; intentionally declined starter tools from Yaga's rack because he wants to forge his own weapon or earn a rare cursed tool.
+- **Equipment:** Dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone (prone to static glitches when keyed up), one intact folded yellow paper tag snatched off the Shinagawa platform tiles (kept dry in inner jacket pocket). Strictly bare-handed for now; intentionally declined starter tools from Yaga's rack because he wants to forge his own weapon or earn a rare cursed tool.
 - **Injuries:** Minor heat blisters across both palms from live cables; bruised left shin jarred harder by a shin-to-shin kick check with the woman in scrubs (hurts to plant hard, fully mobile).
 
 ## Progression log
@@ -45,3 +45,4 @@
 - 2006-04-10 (09:00-09:08): Five-minute light-contact spar with Yu Haibara. Contact shock consistently bit through peer guard; clinch pressure exposed rookie CE leakage/output drop. Felt first faint electrostatic cling on repeated strike points (early intuitive cue toward future charge separation).
 - 2006-04-10 (09:08-11:45): 2.5 hours of Yaga-coached containment drills and early polarity-cling testing on canvas cursed-corpse dummies. Control 25 -> 27, Perception 32 -> 33. Quieted idle cuff-static and triggered a clumsy, hand's-width (~10 cm) arc onto a stationary dummy after repeated strikes (early cue only, nowhere near sure-hit lightning).
 - 2006-04-10 (13:50-16:45): Nearly three hours of afternoon dojo localization drills refining charge clustering on the dummy and testing cling on Haibara's forearm pad. Control 27 -> 28, Perception 33 -> 34. Sharpened the stationary arc to roughly 30 cm with a clean snap, still strictly non-combat and far from sure-hit lightning.
+- 2006-04-10 (18:10-18:16): First live mission at Shinagawa Railway Substation. Caught live high-voltage cables bare-handed to shield Nanami and technicians, deduced and destroyed Hotaru Nishi's White/Black anchor link, drove her off while snatching a dropped yellow tag, and pushed strike-CE synchronization to the razor's edge (missed Black Flash by a hair, rolled 0.0827 vs 0.08) to land a clean concentrated jaw-breaker saving Haibara before Nanami decapitated the Semi-Grade 2 Breaker-Leech. Control 28 -> 29, Output 30 -> 31.
