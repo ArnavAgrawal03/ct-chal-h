@@ -25,4 +25,5 @@ Sample voice:
 
 ## Log
 
-- 2006-04-10: Homeroom teacher overseeing Tokyo Jujutsu High's incoming first-years (Class of 2006) and second-years (Class of 2005). Punched Gojo for skipping a Curtain in Shinjuku and briefed the four first-years on morning dojo drills, afternoon medical intake with Shoko Ieiri, and their 17:15 Shinagawa Railway Substation sweep with Takeshi Morimoto. Met the class in the dojo at 09:00 with canvas cursed-corpse dummies, refereed a five-minute spar between Ren and Haibara, confirmed Ren's clinch leakage flaw, coached 2.5 hours of containment and polarity-cling drills, saw Ren trigger a clumsy hand's-width static arc onto a dummy, and told him it is nowhere near a weapon yet without sustained training and live pressure.
+- 2006-04-10 (morning): Punched Gojo for skipping a Curtain in Shinjuku, assigned Class of 2006 the Shinagawa dispatch, refereed Ren's spar with Haibara, and coached 2.5 hours of containment and polarity-cling drills.
+- 2006-04-10 (evening): Received Takeshi Morimoto's Shinagawa report and Ota/Meguro substation logs in his office, mapped the three substations, and asked Ren for the yellow tag and everything the woman in scrubs said.

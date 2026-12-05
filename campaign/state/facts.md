@@ -36,7 +36,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - status: alive (since 2006-04-10 08:45; setup)
 - role: Homeroom teacher and Grade 1 sorcerer (not yet Principal) (since 2006-04-10 08:45; setup)
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
-- location: Tokyo Jujutsu High main hall (since 2006-04-10 11:45; scene 4)
+- location: Masamichi Yaga's office, main hall (since 2006-04-10 19:16; scene 13)
 
 ## Missing Rail Technicians (2)
 
@@ -68,12 +68,13 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: unknown woman's paper tags: saw the woman try to slap a yellow tag onto him bare-handed (his electrified forearm check charred it and shocked her knuckles), then watched her slap a white tag onto the steel pillar beside the curse and stick a black tag onto her own left parka sleeve while holding a fresh yellow tag (since 2006-04-10 18:14; scene 8)
 - knows: white and black tag link: frying the white paper tag on the steel pillar simultaneously dissolved the black tag on the woman's parka sleeve; Suzu recognized them as artisan anchor slips (since 2006-04-10 18:15; scene 9)
 - knows: substation bait pattern: Takeshi Morimoto felt a human sorcerer exit his Curtain's western edge onto the tracks and revealed two other minor substations in Ota and Meguro had sudden breaker curses over the last ten days (since 2006-04-10 18:22; scene 10)
-- location: Tokyo Jujutsu High infirmary (since 2006-04-10 19:20; scene 11)
 - condition: uninjured (since 2006-04-10 19:19; scene 11)
 - has: dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone, folded yellow paper tag from Shinagawa sealed in Morimoto's clear plastic sleeve; no weapon or cursed tool yet (since 2006-04-10 18:24; scene 11)
 - knows: prefrontal sulcus scar: Shoko Ieiri's deep scan found a razor-clean hairline scar across his prefrontal cursed-energy sulcus that looks contact-stamped from outside while his skull was still growing, unlike inherited sorcerer wiring (since 2006-04-10 19:20; scene 11)
 - knows: yellow tag craft: Takeshi Morimoto recognized the yellow tag as hospital triage stock pressed onto artisan binding paper and believes a paid retrieval crew baited Ota, Meguro, and Shinagawa substations (since 2006-04-10 18:24; scene 11)
 - knows: prefrontal technique imprint: Shoko confirmed innate techniques sit in the prefrontal cortex along his exact hairline scar, indicating an external cursed-energy imprint made while he was an infant in spring 1991; Shoko locked the scan in her drawer away from Headquarters (since 2006-04-10 19:23; scene 12)
+- location: Masamichi Yaga's office, main hall (since 2006-04-10 19:30; scene 13)
+- knows: Muro Maternity Clinic (1991): learned from his mother that he was born at Muro Maternity Clinic in Aoba Ward, Sendai under Dr. Keizo Muro, which closed around 1992-1993 after two newborn deaths; she recalled Ren running a fever after a checkup the night his father saw a polite visitor with a bandage across his forehead leaving the hall (since 2006-04-10 19:28; scene 13)
 
 ## Rules
 
@@ -117,8 +118,8 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 
 - status: alive (since 2006-04-10 08:45; setup)
 - role: Auxiliary manager and retired Grade 2 sorcerer (since 2006-04-10 08:45; setup)
-- location: Tokyo Jujutsu High main hall (briefing Masamichi Yaga) (since 2006-04-10 19:16; scene 11)
 - knows: Shinagawa ambush: inspected the yellow hospital-triage artisan tag and heard Ren's report of the woman in scrubs and her white/black anchor seals (does not know about Sendai 1991); believes a paid crew baited Ota, Meguro, and Shinagawa substations (since 2006-04-10 18:24; scene 11)
+- location: Masamichi Yaga's office, main hall (since 2006-04-10 19:16; scene 13)
 
 ## Yu Haibara
 
