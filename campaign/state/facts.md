@@ -47,8 +47,9 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Kawasaki Freight Depot and Reiji Kujo: briefed by Takeshi Morimoto alongside Ren Saito that the Shinagawa yellow tag traces to ex-HQ auxiliary manager Reiji Kujo and at least three curse users operating out of Kawasaki Freight Depot's south switching shed; keeping elders out of the loop for now (since 2006-04-14 15:44; scene 33)
 - knows: Reiji Kujo's background and rumors: learned from Takeshi Morimoto about Reiji Kujo's 2003 sister tragedy (Zen'in inspection delay), calm temperament, Grade 1 combat instincts, and rumored spoken-wager zone technique; agreed to wait for Ren's weapon while Morimoto checks Kawasaki from a distance every 2-3 days (since 2006-04-14 15:48; scene 34)
 - knows: Ren Saito's Black Flash and Arai schedule: received Suguru Geto's Kawaguchi draft logging Ren's week-two Black Flash and bolt toward Grade 2 credit; took a 17:00 call from Tetsuo Arai confirming the soaked blanks took temper cleanly and the forearm railgun bracer is expected ready Saturday morning April 22 (since 2006-04-19 19:15; scene 41)
-- location: Masamichi Yaga's workshop shed (since 2006-04-22 09:30; scene 42)
 - knows: Kawasaki van sighting and HQ call: received Takeshi Morimoto's Friday evening report (dark van, Shinagawa woman with steel case, heavy-set lookout, fresh barrier residue at Kawasaki south switching shed) and a Friday afternoon HQ clerk call asking about Saito Ren for a Grade 2 assessment next week; picked up Ren's finished forearm railgun bracer from Tetsuo Arai in Hachioji Saturday dawn (since 2006-04-22 09:30; scene 42)
+- location: Tokyo Jujutsu High rear training yard (since 2006-04-22 09:33; scene 43)
+- knows: live railgun performance: watched Ren test-fire Tetsuo Arai's forearm railgun bracer on the cedar grounding post (zero rail pitting, Mach 1.9 5 g penetration, heavy 15 g split, and 10-meter homing arc into embedded slugs) (since 2006-04-22 09:43; scene 43)
 
 ## Missing Rail Technicians (2)
 
@@ -112,13 +113,14 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - black flashes: 1 (first Black Flash landed on Slag-Kiln at Kawaguchi steel mill; combat zone faded afterward, lasting CE clarity retained) (since 2006-04-19 17:33; scene 39)
 - knows: Black Flash long-term effects: learned from Suguru Geto on the ride back that the combat zone fades and nobody can trigger Black Flash at will, but the permanent understanding of CE flow stays ("heaven and earth" gap), sharpening baseline control, perception, and future technique/barrier growth; at the infirmary door at 18:30, Geto offered to list him as an observer on the HQ report or log his strike and bolt toward early Grade 2 credit (since 2006-04-19 18:30; scene 40)
 - knows: HQ Black Flash filing and Arai delivery: asked Suguru Geto to log his Kawaguchi opening Black Flash and bolt toward Grade 2 credit; Masamichi Yaga warned HQ clerks in Tokyo and Kyoto will pull his file once it lands and confirmed Tetsuo Arai expects his forearm railgun bracer ready Saturday morning April 22 (since 2006-04-19 19:19; scene 41)
-- location: Masamichi Yaga's workshop shed (since 2006-04-22 09:30; scene 42)
-- cursed energy pool: large (85% usable forever after irreversible BV-01 15% seal; fresh) (since 2006-04-22 09:30; scene 42)
-- has: mended cobalt-trimmed navy uniform (repaired by Suzu Kadowaki), 2006 flip phone, pocket notebook (Nagano sheet 3 ratios), barrier primer and chalk, railgun blueprint, and finished cursed-steel forearm railgun bracer (right forearm insulated leather cuff, twin 30 cm soaked rails with 2 cm positive-rail overhang, milled outer grappler mounting lug) plus belt pouch with twenty 5 g and ten 15 g iron armature pins (since 2006-04-22 09:30; scene 42)
 - knows: Kawasaki van sighting and HQ Grade 2 assessment: learned from Masamichi Yaga on Saturday April 22 that Takeshi Morimoto spotted a dark van, the Shinagawa woman carrying a steel case, the heavy-set lookout, and fresh scrubbed barrier residue at Kawasaki Freight Depot's south switching shed Friday dusk (likely prepping a move or meet within days), and that a Tokyo HQ clerk phoned Friday asking about Saito Ren and requesting a formal Grade 2 field assessment next week (since 2006-04-22 09:30; scene 42)
 - knows: Suzu's Nagano workshop goal: learned from Suzu Kadowaki on April 20 that Kyoto clan licensing fees bleed her parents' Nagano barrier workshop dry and she intends to earn Grade 2 pay before turning eighteen to buy the workshop free (since 2006-04-20 08:30; scene 42)
 - condition: uninjured (uniform mended cleanly by Suzu Kadowaki on April 20) (since 2006-04-20 08:30; scene 42)
 - cursed energy trait: electrified cursed energy (post-Black-Flash clarity reinforced by two days of Output/Control/blindfold drills; reliably fires 3-hit ~4 m homing bolts strong enough to shear a damaged Semi-Grade 1 limb; tighter Peripheral Nerve Priming along limb/spinal nerves; nightly RCT attempts reach brief quiet cancellation against the cool inversion hinge before snapping back negative, edge holding slightly longer each night, still no RCT) (since 2006-04-22 09:30; scene 42)
+- location: Tokyo Jujutsu High rear training yard (since 2006-04-22 09:33; scene 43)
+- cursed energy pool: large (85% usable forever after irreversible BV-01 15% seal; working) (since 2006-04-22 09:43; scene 43)
+- has: mended cobalt-trimmed navy uniform, 2006 flip phone, pocket notebook (Nagano sheet 3 ratios), barrier primer and chalk, railgun blueprint, and live-tested cursed-steel forearm railgun bracer (strapped to right forearm; twin 30 cm soaked rails with 2 cm positive overhang, milled outer grappler lug, zero rail pitting) plus belt pouch with eighteen 5 g needles and eight 15 g slugs remaining (since 2006-04-22 09:43; scene 43)
+- knows: live railgun performance: test-fired Tetsuo Arai's forearm railgun bracer at the grounding post (Output 38, Control 42): soaked rails showed zero pitting; 5 g needles hit ~Mach 1.35 working / ~Mach 1.9 peak (~1,050 J, punching through 6-inch cedar, ~1/3 charge stack); 15 g slugs hit ~265 m/s working / ~374 m/s peak (~1/2 charge stack, heavy recoil); embedded pins held live positive charge from the 2 cm overhang and drew a clean 10-meter homing arc (since 2006-04-22 09:43; scene 43)
 
 ## Rules
 
@@ -130,6 +132,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - Cursed-Tool Weapon Physics: Instant weapon-summoning needs a storage technique or storage curse (sealing talismans take a beat and burn paper). Articulated conductive chain/rods can lock rigid under electrified CE within fixed mass. Forearm electromagnetic coil bracers can fire iron pins charged on launch at Output-scaled speed (pre-charged slugs bleed CE fast; small pins hold partial positive charge stacks rather than replacing four full punches). (since 2006-04-12 13:23; scene 29)
 - Railgun Upgrades (Barrier & Grappler): Interior space-stretching barrier engravings inside a compact railgun require advanced layered barrier craft far past Grade 3 Curtains (long-term research goal). Firing a barbed grappler anchor on braided wire off the same rails works at low-to-medium output via a removable spool clipped to a housing lug (full output risks snapping cable or dislocating the shoulder; mobility requires heavy practice). (since 2006-04-12 15:37; scene 31)
 - Neural Current and Nerve Priming: Threading a controlled trickle of electrified CE along peripheral limb and spinal motor nerves safely sharpens reaction twitch and first-step speed (Peripheral Nerve Priming). Pushing raw current straight into biological brain tissue without Mythic Beast Amber's flesh-to-CE conversion or constant RCT causes white-out static, brief muscle lock, headaches, and nosebleeds because biological neurons rely on ion channels rather than bare wire. (since 2006-04-18 16:30; scene 35)
+- Forearm Railgun Live Performance: At Output 38 / Control 42 on Tetsuo Arai's 30 cm CE-soaked cursed-steel rails, working pulses (~525 J) fire 5 g needles at ~460 m/s (Mach 1.35) and 15 g slugs at ~265 m/s; peak pulses (~1,050 J) fire 5 g needles at ~650 m/s (Mach 1.9) and 15 g slugs at ~374 m/s (Mach 1.1). Manual single-pin breech loading takes ~1 second; the 2 cm positive overhang leaves ~1/3 charge stack on 5 g pins and ~1/2 stack on 15 g slugs, drawing clean 10-meter homing arcs into embedded slugs. (since 2006-04-22 09:43; scene 43)
 
 ## Satoru Gojo
 
@@ -139,7 +142,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Ren Saito's cursed energy: Six Eyes read Ren up close: 100 percent Ren's own with zero possession, yet his electrical trait carries an Edo-era relic phase grain ("old stamp on fresh clay") and his shut innate technique has a one-way fatal structure (since 2006-04-10 19:44; scene 15)
 - knows: Ren Saito's plans: knows Ren is hunting a lead on his origin and plans to use binding vows on his fatal technique; pointed him to third-floor library and Kyoto vow records and warned him not to test without Shoko nearby (since 2006-04-10 19:48; scene 16)
 - knows: Ren Saito's Black Flash: heard from Suguru Geto in the infirmary that Ren landed a Black Flash on week two against a Semi-Grade 1 curse and confirmed with his Six Eyes that Ren's static edge sits noticeably cleaner afterward (since 2006-04-19 18:28; scene 40)
-- location: Tokyo Jujutsu High campus (left cafeteria with Geto) (since 2006-04-19 18:50; scene 41)
+- location: Tokyo Jujutsu High main hall / tea room (returning from morning Red/Infinity drills behind archery range) (since 2006-04-22 09:44; scene 43)
 
 ## Shoko Ieiri
 
@@ -151,8 +154,8 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Ren Saito's reserve gap: felt a clean walled-off slice missing from Ren Saito's cursed energy reserves while healing his bruised ribs and asked if he swore a binding vow and what his parents said about Sendai (since 2006-04-11 17:18; scene 24)
 - knows: Muro Maternity Clinic (1991): Ren told her what his mother said about Muro Maternity Clinic in Sendai, Dr. Keizo Muro, two newborn deaths, his fever after a checkup, and the visitor with a forehead bandage; she noted it in her pocket notebook and kept his scan locked away from HQ elders (does not know BV-01 terms or Muro's Kyoto expulsion) (since 2006-04-11 17:20; scene 25)
 - knows: Ren Saito's brain-current experiment: healed Ren's burst nasal vessel with outward RCT on Tuesday April 18 after he pushed electrified CE into his prefrontal cortex chasing faster neural speed; warned him to keep voltage in peripheral limb nerves rather than his brain (since 2006-04-18 16:35; scene 35)
-- location: Tokyo Jujutsu High infirmary (since 2006-04-19 15:00; scene 35)
 - knows: Ren Saito's Black Flash: healed Ren's left forearm molten-slag burn and right lower shin chain burn/gash with outward RCT after Kawaguchi, noticed his CE pathways running cleaner immediately, and heard from Geto that Ren landed a Black Flash against a Semi-Grade 1 curse (since 2006-04-19 18:28; scene 40)
+- location: Tokyo Jujutsu High infirmary (working on toxicology case notes and anomaly notebook) (since 2006-04-22 09:42; scene 43)
 
 ## Slag-Kiln
 
@@ -173,8 +176,8 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Ren Saito's CTR hypothesis: Ren asked whether Cursed Technique Reversal could convert MBA's electrical state back into flesh since death is a conversion consequence rather than a condition; Geto confirmed it holds in theory and flagged three hurdles (RCT unlock, positive energy destroying pure CE if the circuit slips, and keeping the brain intact with leftover CE) (since 2006-04-11 17:02; scene 20)
 - knows: Ren Saito's Black Flash: witnessed Ren Saito land his first Black Flash on his opening strike against Semi-Grade 1 curse Slag-Kiln inside the Kawaguchi steel mill; confirmed Slag-Kiln has an innate technique and warned Ren not to kill it if he wants Geto to absorb it (since 2006-04-19 17:28:12; scene 37)
 - has: absorbed Semi-Grade 1 slag-iron furnace curse Slag-Kiln in Cursed Spirit Manipulation stock (alongside Grade 2 Chiba overpass curse and existing stock) (since 2006-04-19 17:29; scene 39)
-- location: Tokyo Jujutsu High campus (filing Kawaguchi report and testing absorbed furnace curse behind northern ridge) (since 2006-04-19 18:50; scene 41)
 - knows: Ren Saito's Grade 2 filing choice: Ren asked him to log his Kawaguchi opening Black Flash and homing bolt toward an early Grade 2 push; handed draft to Masamichi Yaga (since 2006-04-19 18:55; scene 41)
+- location: Tokyo Jujutsu High main hall / tea room (returning from morning Red/Infinity drills behind archery range) (since 2006-04-22 09:44; scene 43)
 
 ## Suzu Kadowaki
 

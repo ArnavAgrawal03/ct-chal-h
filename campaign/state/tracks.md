@@ -1,11 +1,11 @@
 # Off-screen tracks and clocks
 
-**Board clock:** Saturday, April 22, 2006, 09:30 JST.
+**Board clock:** Saturday, April 22, 2006, 09:45 JST.
 
 When time moves, advance every track whose next beat falls at or before the current clock.
 
 ## 1. Campus Schedule & Morimoto's Tag Trace (April 11+, 2006)
-- **Status:** Ren kept Kawasaki private between himself, Yaga, and Morimoto. Across April 20-21, Ren trained post-Black-Flash Output, Control, Physicals, all-day Friday blindfold Perception, and nightly RCT threshold work (Physical 38, Output 38, Control 42, Perception 44; still no RCT). On Friday afternoon April 21, a Tokyo HQ clerk phoned Yaga requesting a Grade 2 field-assessment slot for Ren next week after Geto's Kawaguchi Black Flash filing; at dusk April 21, Morimoto spotted a dark van, the Shinagawa woman carrying a steel case, the heavy-set lookout, and fresh scrubbed barrier residue at Kawasaki Freight Depot's south switching shed. On Saturday morning April 22 at 09:30, Yaga delivered Tetsuo Arai's finished forearm railgun bracer and 30 machined iron pins in his workshop shed.
+- **Status:** Ren kept Kawasaki private between himself, Yaga, and Morimoto. Across April 20-21, Ren trained post-Black-Flash Output, Control, Physicals, all-day Friday blindfold Perception, and nightly RCT threshold work (Physical 38, Output 38, Control 42, Perception 44; still no RCT). On Friday afternoon April 21, a Tokyo HQ clerk phoned Yaga requesting a Grade 2 field-assessment slot for Ren next week after Geto's Kawaguchi Black Flash filing; at dusk April 21, Morimoto spotted a dark van, the Shinagawa woman carrying a steel case, the heavy-set lookout, and fresh scrubbed barrier residue at Kawasaki Freight Depot's south switching shed. On Saturday morning April 22 at 09:30, Yaga delivered Tetsuo Arai's finished forearm railgun bracer and 30 machined iron pins in his workshop shed; Ren live-tested 5 g and 15 g pins at the grounding post by 09:45 (zero pitting, up to ~Mach 1.9 on 5 g and clean 10 m homing arc into buried slugs; 18x 5 g and 8x 15 g pins left) and now weighs his move on Kawasaki.
 - **Clock:**
   - ~~`2006-04-11 08:30`: Homeroom theory and morning dojo drills under Masamichi Yaga (until 12:00).~~ (Done)
   - ~~`2006-04-11 16:00`: Suguru Geto 1-on-1 CE control training with Ren Saito in the rear yard.~~ (Done at 17:03; Gojo later beat Geto 21-18 at basketball before dinner)
