@@ -1,14 +1,14 @@
 # Off-screen tracks and clocks
 
-**Board clock:** Tuesday, April 11, 2006, 08:25 JST.
+**Board clock:** Tuesday, April 11, 2006, 16:00 JST.
 
 When time moves, advance every track whose next beat falls at or before the current clock.
 
 ## 1. Campus Schedule & Morimoto's Tag Trace (April 11+, 2006)
-- **Status:** Shinagawa sweep completed April 10 (Breaker-Leech exorcised, both rail technicians rescued). Masamichi Yaga filed Shinagawa as an unverified Grade 2 and unidentified trespasser to shield Ren from the elders while Takeshi Morimoto quietly traces the hospital-stock artisan yellow tag along the Kawasaki-Shinagawa rail corridor.
+- **Status:** Shinagawa sweep completed April 10 (Breaker-Leech exorcised, both rail technicians rescued). Masamichi Yaga filed Shinagawa as an unverified Grade 2 and unidentified trespasser to shield Ren from the elders while Takeshi Morimoto quietly traces the hospital-stock artisan yellow tag along the Kawasaki-Shinagawa rail corridor. Ren completed Tuesday morning homeroom, Steam Sorcery sparring with Haibara, and third-floor library vow research with Suzu, and is now starting his 16:00 1-on-1 CE control session with Suguru Geto.
 - **Clock:**
-  - `2006-04-11 08:30`: Homeroom theory and morning dojo drills under Masamichi Yaga (until 12:00).
-  - `2006-04-11 16:00`: Suguru Geto scheduled CE control training with Ren Saito in the rear yard after classes.
+  - ~~`2006-04-11 08:30`: Homeroom theory and morning dojo drills under Masamichi Yaga (until 12:00).~~ (Done)
+  - `2006-04-11 16:00`: Suguru Geto scheduled CE control training with Ren Saito in the rear yard after classes. (Starting now)
   - `2006-04-14`: Expected earliest callback from Takeshi Morimoto on his off-book trace of the hospital-stock artisan yellow tag near Kawasaki.
 
 ## 2. The Ledger (Reiji Kujo, Hotaru Nishi, Gaku Oda) [GM-ONLY]

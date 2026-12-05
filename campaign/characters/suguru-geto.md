@@ -29,3 +29,4 @@ Sample voice:
 ## Log
 
 - 2006-04-10: Starting second year at Tokyo Jujutsu High alongside Satoru Gojo and Shoko Ieiri. Introduced himself and Gojo to Ren Saito in the courtyard and wished the first-years luck on their Shinagawa dispatch. That evening (19:40-19:44), welcomed Ren into the second-year lounge, heard Gojo's Six Eyes read of Ren's Edo-era phase grain and fatal one-way technique structure, mentioned his own non-sorcerer family background, and offered to help Ren drill CE fundamentals tomorrow after class. Scheduled 16:00 rear-yard training with Ren for April 11 and explained how self-imposed binding vows price trades by genuine cost rather than wording.
+- 2006-04-11 (16:00): Met Ren Saito in the rear training yard as promised to begin 1-on-1 CE control training, asking whether Ren wants to focus first on clinch stability or cutting down his charge-separation setup.

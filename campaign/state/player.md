@@ -17,7 +17,7 @@
 - **Mastered applications at Turn 1 (late-awakened rookie):**
   - Basic CE reinforcement with electrified contact shock (idle leakage steadied after morning containment drills; still rough under heavy combat strain).
   - Natural electrical resistance.
-  - **Experimental / early progress:** After afternoon localization drills, can snap a cleaner ~30 cm (foot-long) static arc onto a heavily worked spot on a stationary dummy when standing still; early polarity control only, strictly non-combat and nowhere near sure-hit lightning.
+  - **Experimental / early progress:** After sparring Haibara's Steam Sorcery on April 11, landed his first intentional ~50 cm separated arc onto a moving sparring opponent after clustering strikes on one shoulder and catching a brief recovery pause; still short-range, weak (stung/scratched pad), and far from combat-speed sure-hit lightning.
   - **Not yet learned:** True charge separation / sure-hit lightning discharge, conductive weapon return-bolt, underwater CE leak suppression, saltwater electrolysis, Hollow Wicker Basket / Simple Domain, RCT, Domain Expansion.
 
 ## Benchmarks (hidden; anchored to `campaign/canon/power-benchmarks.md`)
@@ -25,19 +25,19 @@
 | Stat | Value | Anchor / Notes |
 |---|---|---|
 | Physical | 36 | Strong teen athlete with seasoned MMA striking, clinch, and footwork; high rookie band |
-| Output | 31 | (+1 from live Shinagawa combat pressure and concentrated synchronized strike against Semi-Grade 2 curse) |
-| Control | 29 | (+1 from tight combat containment and near-microsecond strike-CE sync push saving Haibara) |
+| Output | 32 | (+1 from pushing denser current against Haibara's Steam Sorcery in April 11 morning dojo spar) |
+| Control | 30 | (+1 from clustering charge on a moving target and firing first ~50 cm spar arc on April 11) |
 | Perception | 34 | (+1 from reading positive-charge density across canvas and Haibara's forearm pad) |
 | Learning Rate | 95 | Higuruma-caliber STEM intellect and explosive combat-adaptation upside |
 
-- **Pool:** `large` (fresh; restored by a full night's sleep on April 10-11).
+- **Pool:** `large` (working; spent energy in 2h morning dojo sparring against Haibara, recovered slightly over lunch and library study).
 - **Grade (on paper):** Grade 3 incoming first-year (late-awakened).
 - **Black Flash count:** 0.
 
 ## Equipment and injuries
 
-- **Equipment:** Dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone (prone to static glitches when keyed up). Strictly bare-handed for now; intentionally declined starter tools from Yaga's rack because he wants to forge his own weapon or earn a rare cursed tool. (Bagged yellow Shinagawa tag left with Yaga and Morimoto for tracing.)
-- **Injuries:** None (heat-blistered palms and bruised left shin healed by Shoko Ieiri's RCT at 19:19).
+- **Equipment:** Dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone (prone to static glitches when keyed up), pocket notebook containing transcribed notes from the third-floor library's 1894 Kyoto somatic-vow log and 1921 Tokyo conductive cursed-tool log. Strictly bare-handed for now; intentionally declined starter tools from Yaga's rack because he wants to forge his own weapon or earn a rare cursed tool. (Bagged yellow Shinagawa tag left with Yaga and Morimoto for tracing.)
+- **Injuries:** None (fresh/healed).
 
 ## Progression log
 
@@ -46,3 +46,5 @@
 - 2006-04-10 (09:08-11:45): 2.5 hours of Yaga-coached containment drills and early polarity-cling testing on canvas cursed-corpse dummies. Control 25 -> 27, Perception 32 -> 33. Quieted idle cuff-static and triggered a clumsy, hand's-width (~10 cm) arc onto a stationary dummy after repeated strikes (early cue only, nowhere near sure-hit lightning).
 - 2006-04-10 (13:50-16:45): Nearly three hours of afternoon dojo localization drills refining charge clustering on the dummy and testing cling on Haibara's forearm pad. Control 27 -> 28, Perception 33 -> 34. Sharpened the stationary arc to roughly 30 cm with a clean snap, still strictly non-combat and far from sure-hit lightning.
 - 2006-04-10 (18:10-18:16): First live mission at Shinagawa Railway Substation. Caught live high-voltage cables bare-handed to shield Nanami and technicians, deduced and destroyed Hotaru Nishi's White/Black anchor link, drove her off while snatching a dropped yellow tag, and pushed strike-CE synchronization to the razor's edge (missed Black Flash by a hair, rolled 0.0827 vs 0.08) to land a clean concentrated jaw-breaker saving Haibara before Nanami decapitated the Semi-Grade 2 Breaker-Leech. Control 28 -> 29, Output 30 -> 31.
+- 2006-04-11 (10:00-12:00): Two-hour dojo session sparring Yu Haibara's Steam Sorcery (*Jōki Juhō*). Met pressurized bursts with denser contact shocks and clustered positive charge onto Haibara's padded left shoulder, snapping a ~50 cm separated arc during Haibara's post-burst pause (still non-lethal/early stage). Output 31 -> 32, Control 29 -> 30.
+- 2006-04-11 (13:15-15:45): Library binding-vow research with Suzu Kadowaki on the third floor; logged 1894 Kyoto somatic-narrowing case and 1921 Tokyo forged conductive-tool sink case, plus spotted purged 1988 index card for Keizo Muro's missing treatise *"Prefrontal Boundaries and Self-Consuming Techniques"*.

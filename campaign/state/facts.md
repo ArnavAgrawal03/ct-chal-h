@@ -30,7 +30,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - grade: Grade 3 incoming first-year (since 2006-04-10 08:45; setup)
 - innate technique: Ratio Technique (7:3) (since 2006-04-10 08:45; setup)
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
-- location: Tokyo Jujutsu High courtyard (since 2006-04-11 08:25; scene 17)
+- location: Tokyo Jujutsu High dojo hall (since 2006-04-11 16:00; scene 18)
 
 ## Masamichi Yaga
 
@@ -39,7 +39,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
 - has: folded yellow hospital-triage artisan tag from Shinagawa (sealed in plastic sleeve) (since 2006-04-10 19:31; scene 14)
 - knows: Sendai 1991 and Keizo Muro: Ren told him about Sendai spring 1991, Zero-four, the childhood Polaroid, Muro Maternity Clinic, Dr. Keizo Muro, two infant deaths, and the visitor with a forehead bandage; Yaga kept Muro off HQ logs to protect Ren (does not know about Shoko's locked scan) (since 2006-04-10 19:35; scene 14)
-- location: Tokyo Jujutsu High courtyard (since 2006-04-11 08:25; scene 17)
+- location: Masamichi Yaga's office, main hall (since 2006-04-11 16:00; scene 18)
 
 ## Missing Rail Technicians (2)
 
@@ -64,7 +64,6 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Shoko's intake check: experienced Shoko Ieiri's outward Reverse Cursed Technique; Shoko flagged unusually sharp, clean-bordered conduction along his prefrontal ridge and asked him to return after Shinagawa for a deep scan (since 2006-04-10 13:45; scene 4)
 - knows: library binding-vow records: Suzu Kadowaki told him the school library's third-floor stacks hold old binding-vow records (since 2006-04-10 12:30; scene 4)
 - knows: Reverse Cursed Technique: observed Shoko Ieiri produce raw positive energy over her palm; learned RCT multiplies negative cursed energy by cursed energy into positive energy and that even Satoru Gojo has not mastered it yet (since 2006-04-10 13:47; scene 5)
-- cursed energy trait: electrified cursed energy (idle static tamed when calm; refined stationary dummy arc to roughly 30 cm after repeated focused strikes in afternoon drills, strictly non-combat and far from sure-hit lightning) (since 2006-04-10 16:45; scene 6)
 - knows: Shinagawa substation briefing: Takeshi Morimoto briefed the squad: two technicians entered around midnight after three breaker trips and their radios went dead; HQ's Grade 3 came from a 90-second Window check; standing water pools across the lower platform; Morimoto warned Ren not to step in standing water while sparking and to walk back to the car if the Curtain shudders or the room feels wrong (since 2006-04-10 18:05; scene 6)
 - knows: unknown woman at Shinagawa: spotted an unknown slim woman in pale blue-gray hospital scrubs and a rain parka standing dry ten meters down the platform inside the Curtain holding a yellow paper tag and a faded Polaroid of his childhood Yokohama neighborhood marked 04; she called him blue collar and Zero-four and asked to see his spark (since 2006-04-10 18:13; scene 7)
 - knows: Sendai 1991 clue: unknown woman in scrubs at Shinagawa told him "Sendai, spring ninety-one" and to ask his parents why a dead clinic has his face in a file before someone meaner comes collecting (since 2006-04-10 18:14; scene 8)
@@ -76,12 +75,15 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: yellow tag craft: Takeshi Morimoto recognized the yellow tag as hospital triage stock pressed onto artisan binding paper and believes a paid retrieval crew baited Ota, Meguro, and Shinagawa substations (since 2006-04-10 18:24; scene 11)
 - knows: prefrontal technique imprint: Shoko confirmed innate techniques sit in the prefrontal cortex along his exact hairline scar, indicating an external cursed-energy imprint made while he was an infant in spring 1991; Shoko locked the scan in her drawer away from Headquarters (since 2006-04-10 19:23; scene 12)
 - knows: Muro Maternity Clinic (1991): learned from his mother that he was born at Muro Maternity Clinic in Aoba Ward, Sendai under Dr. Keizo Muro, which closed around 1992-1993 after two newborn deaths; she recalled Ren running a fever after a checkup the night his father saw a polite visitor with a bandage across his forehead leaving the hall (since 2006-04-10 19:28; scene 13)
-- has: dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone; no weapon or cursed tool yet (since 2006-04-10 19:31; scene 14)
 - knows: Dr. Keizo Muro's history: Masamichi Yaga told him Dr. Keizo Muro was a jujutsu physician expelled from Kyoto in the late 1980s for unauthorized nerve experiments on cursed-energy pathways; Yaga is keeping Muro off HQ logs to shield Ren from the elders while Morimoto quietly traces the yellow tag along the Kawasaki-Shinagawa corridor (since 2006-04-10 19:35; scene 14)
 - knows: Gojo's Six Eyes read: Satoru Gojo confirmed zero possession or second soul, read an Edo-era phase grain matching sealed storehouse relics on his electrical trait ("an old stamp on fresh clay"), and noted his shut technique looks like a one-way fuse; Suguru Geto mentioned his own non-sorcerer background and offered to help drill CE control tomorrow after class (since 2006-04-10 19:44; scene 15)
 - knows: binding-vow principles: Suguru Geto and Satoru Gojo explained that self-imposed binding vows price by real cost rather than dramatic wording and move debt rather than erasing physics; surviving a flesh-to-CE technique requires narrowing transformed scope with heavy real trade-offs, pairing with RCT once earned, or checking third-floor library and Kyoto archives, with Shoko nearby for any live test (since 2006-04-10 19:48; scene 16)
-- location: Tokyo Jujutsu High courtyard (since 2006-04-11 08:25; scene 17)
-- cursed energy pool: large (fresh) (since 2006-04-11 07:30; scene 17)
+- location: Tokyo Jujutsu High rear training yard (since 2006-04-11 16:00; scene 18)
+- cursed energy pool: large (working) (since 2006-04-11 12:00; scene 18)
+- cursed energy trait: electrified cursed energy (tamed idle static; denser output against heavy guards; triggered first ~50 cm separated arc onto moving sparring partner Haibara after clustering hits and catching a brief pause, still non-lethal and far from combat-speed sure-hit lightning) (since 2006-04-11 12:00; scene 18)
+- has: dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone, pocket notebook with third-floor library binding-vow notes; no weapon or cursed tool yet (since 2006-04-11 15:45; scene 18)
+- knows: Haibara's Steam Sorcery: sparred Yu Haibara using Steam Sorcery (Joki Juho) in the dojo: explosive physical speed and power bursts lasting ~40 seconds before poor efficiency drains him and leaves him hungry (since 2006-04-11 11:00; scene 18)
+- knows: library binding-vow cases and Muro monograph: found two historical vow leads in the third-floor library with Suzu (1894 Kyoto somatic narrowing below one wrist with combat penalty; 1921 Tokyo personally forged conductive cursed-tool load sharing) plus a purged 1988 index card for Keizo Muro's missing treatise "Prefrontal Boundaries and Self-Consuming Techniques" (since 2006-04-11 15:45; scene 18)
 
 ## Rules
 
@@ -104,7 +106,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Ren Saito's baseline scan: noticed unusually sharp, clean-bordered cursed-energy conduction along Ren's prefrontal ridge during routine intake; wants a deep scan after Shinagawa (since 2006-04-10 13:45; scene 4)
 - knows: Ren Saito's prefrontal scar: deep scan revealed a razor-clean contact-like hairline scar across Ren's prefrontal cursed-energy sulcus; no idea what caused it (since 2006-04-10 19:20; scene 11)
 - knows: Sendai 1991 clue: Ren told her the woman at Shinagawa said "Sendai, spring ninety-one" and mentioned a dead clinic file; Shoko linked it to his prefrontal scar as an infant imprint and locked his scan in her desk drawer away from Headquarters (since 2006-04-10 19:23; scene 12)
-- location: Tokyo Jujutsu High courtyard (since 2006-04-11 08:25; scene 17)
+- location: Tokyo Jujutsu High infirmary (since 2006-04-11 16:00; scene 18)
 
 ## Suguru Geto
 
@@ -113,7 +115,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - innate technique: Cursed Spirit Manipulation (since 2006-04-10 08:45; setup)
 - knows: Ren Saito's cursed energy: heard Gojo's Six Eyes read of Ren's Edo-era phase grain and one-way fatal technique structure (zero possession); offered to help Ren train CE fundamentals after class tomorrow (since 2006-04-10 19:44; scene 15)
 - knows: Ren Saito's plans: scheduled 16:00 CE control training tomorrow in the rear yard; knows Ren is hunting a lead on his origin and intends to use binding vows to survive his fatal technique (since 2006-04-10 19:48; scene 16)
-- location: Tokyo Jujutsu High main hall (since 2006-04-11 08:25; scene 17)
+- location: Tokyo Jujutsu High rear training yard (since 2006-04-11 16:00; scene 18)
 
 ## Suzu Kadowaki
 
@@ -122,7 +124,8 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - grade: Grade 3 incoming first-year (since 2006-04-10 08:45; setup)
 - innate technique: Margin Call (Borrowed Time) (since 2006-04-10 08:45; setup)
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
-- location: Tokyo Jujutsu High courtyard (since 2006-04-11 08:25; scene 17)
+- location: Tokyo Jujutsu High dormitories (since 2006-04-11 15:45; scene 18)
+- knows: Keizo Muro purged library card: saw the purged 1988 index card for Keizo Muro's missing treatise "Prefrontal Boundaries and Self-Consuming Techniques" in the third-floor stacks with Ren; did not pry (since 2006-04-11 15:45; scene 18)
 
 ## Takeshi Morimoto
 
@@ -139,4 +142,4 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
 - condition: uninjured (since 2006-04-10 19:17; scene 11)
 - innate technique: Steam Sorcery (Joki Juho) - boils CE internally like a steam engine for explosive physical bursts; poor efficiency drains reserves fast and causes intense hunger (since 2006-04-10 08:45; scene 11)
-- location: Tokyo Jujutsu High courtyard (since 2006-04-11 08:25; scene 17)
+- location: Tokyo Jujutsu High dojo hall (since 2006-04-11 16:00; scene 18)
