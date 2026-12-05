@@ -17,7 +17,7 @@
 - **Mastered applications at Turn 1 (late-awakened rookie):**
   - Basic CE reinforcement with electrified contact shock (idle leakage steadied after morning containment drills; still rough under heavy combat strain).
   - Natural electrical resistance.
-  - **Early combat breakthrough:** After an hour of moving-target coaching from Suguru Geto on April 11, learned to pre-sort polarity before impact (pushing positive charge onto the target on contact while banking negative charge internally like a capacitor) and loosed his first homing ~2-meter charge-separation bolt onto a dodging Grade 3 curse after four clean strikes, blasting a smoking divot into its shell. Still requires 4-5 solid landed hits, short-to-mid range, and far below limb-shearing Grade 1/Special Grade lethality.
+  - **Early combat breakthrough:** After moving-target coaching from Suguru Geto and 1h45m of solo grounded-post isolation drills on April 11, pre-sorts polarity before impact (pushing positive charge onto the target on contact while banking negative charge internally) and fires early homing charge-separation bolts: up to ~3 meters after 3-4 clean strikes on Yaga's grounded copper-wired cedar post without sideways leakage, and ~2 meters off 4-5 clean strikes against moving Grade 3 curses. Still short-to-mid range and far below limb-shearing Grade 1/Special Grade lethality.
   - **Not yet learned:** High-output / limb-shearing sure-hit lightning, conductive weapon return-bolt, underwater CE leak suppression, saltwater electrolysis, Hollow Wicker Basket / Simple Domain, RCT, Domain Expansion.
 
 ## Benchmarks (hidden; anchored to `campaign/canon/power-benchmarks.md`)
@@ -26,11 +26,11 @@
 |---|---|---|
 | Physical | 36 | Strong teen athlete with seasoned MMA striking, clinch, and footwork; high rookie band |
 | Output | 32 | (+1 from pushing denser current against Haibara's Steam Sorcery in April 11 morning dojo spar) |
-| Control | 32 | (+2 from pre-sorting polarity mid-combo under Suguru Geto's coaching and firing first ~2 m homing charge-separation bolt on a dodging Grade 3 curse on April 11) |
+| Control | 33 | (+1 from 1h45m of solo evening polarity-isolation drills on Yaga's copper-wired cedar grounding post on April 11) |
 | Perception | 35 | (+1 from reading charge accumulation plate-by-plate between himself and moving targets on April 11) |
 | Learning Rate | 95 | Higuruma-caliber STEM intellect and explosive combat-adaptation upside |
 
-- **Pool:** `large` (**85% usable forever** due to irreversible **BV-01** 15% seal for MBA Reversal; currently `winded` after 2h morning dojo sparring against Haibara, 1h moving-target drill with Geto, and the immediate reserve drop of sealing 15%).
+- **Pool:** `large` (**85% usable forever** due to irreversible **BV-01** 15% seal for MBA Reversal; currently `running low` after 2h morning Haibara spar, 1h Geto drill, BV-01 cut, and 1h45m solo evening grounding-post drills).
 - **Grade (on paper):** Grade 3 incoming first-year (late-awakened).
 - **Black Flash count:** 0.
 
@@ -52,3 +52,4 @@
 - 2006-04-11 (17:11-17:13): Swore irreversible self-imposed binding vow **BV-01** in front of Masamichi Yaga, permanently sealing 15% of his fixed innate CE pool (85% usable forever) strictly for Mythic Beast Amber's Cursed Technique Reversal in exchange for ~4x-5x circuit efficiency and an automatic full-body deactivation Reversal trigger once he unlocks RCT and grasps the reversal pathway. Yaga told him to keep the vow off paper away from the Higher-Ups.
 - 2006-04-11 (17:13-17:19): Walked to the infirmary, where Shoko Ieiri healed his bruised left ribs with outward RCT, sensed the walled-off gap in his reserves from BV-01, explained that she learned positive energy by feel and that it heals living tissue and converts CE into blood while dissolving pure-CE structures on contact, and offered to let him feel steady positive energy against his palm while asking about the vow and his parents' call.
 - 2006-04-11 (17:19-17:36): Told Shoko what his mother said about Muro Maternity Clinic, Dr. Keizo Muro, the two newborn deaths, his fever, and the visitor with a forehead bandage while keeping BV-01 private. Spent 15 minutes palm-to-palm feeling Shoko cycle negative energy into steady positive energy to log a clear sensory baseline for RCT; two attempts to invert his own CE stayed negative and sparked on her fingertips.
+- 2006-04-11 (17:36-20:45): Walked out with Shoko before her smoke break, then ran 35 minutes of pure physical conditioning (hill sprints, pull-ups, footwork) in the dorm courtyard with Haibara, Nanami, and Suzu. Showered, changed into training clothes, ate dinner in the cafeteria (glimpsing Geto leave campus at ~19:00 for Chiba), and spent 1h45m drilling solo polarity isolation and charge separation on Yaga's copper-wired cedar grounding post. Cut stray leakage into the grounded wire and tightened his stationary post arc to ~3 meters off 3-4 clean strikes before hitting `running low` right against BV-01's sealed 15% wall (Control 32 -> 33).

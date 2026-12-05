@@ -82,18 +82,18 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - has: dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone, pocket notebook with third-floor library binding-vow notes; no weapon or cursed tool yet (since 2006-04-11 15:45; scene 18)
 - knows: Haibara's Steam Sorcery: sparred Yu Haibara using Steam Sorcery (Joki Juho) in the dojo: explosive physical speed and power bursts lasting ~40 seconds before poor efficiency drains him and leaves him hungry (since 2006-04-11 11:00; scene 18)
 - knows: library binding-vow cases and Muro monograph: found two historical vow leads in the third-floor library with Suzu (1894 Kyoto somatic narrowing below one wrist with combat penalty; 1921 Tokyo personally forged conductive cursed-tool load sharing) plus a purged 1988 index card for Keizo Muro's missing treatise "Prefrontal Boundaries and Self-Consuming Techniques" (since 2006-04-11 15:45; scene 18)
-- cursed energy trait: electrified cursed energy (pre-sorts polarity mid-combo like a one-way gate; unlocked early homing charge-separation discharge up to ~2 meters on a dodging target after 4-5 clean landed strikes, blasting a smoking divot into a Grade 3 curse's shell; still short-to-mid range and far below limb-shearing lethality) (since 2006-04-11 17:00; scene 20)
 - knows: Geto's charge-separation coaching: learned from Suguru Geto to split polarity before impact (depositing positive charge on contact while banking negative charge internally) instead of pausing afterward (since 2006-04-11 17:00; scene 20)
 - knows: Geto's CTR analysis: Suguru Geto confirmed Cursed Technique Reversal on MBA makes theoretical sense if death is a conversion consequence, but flagged three hurdles: learning RCT/CTR first, avoiding raw positive energy tearing through CE-converted flesh on a circuit slip, and keeping the brain intact with enough leftover CE to switch before running dry (since 2006-04-11 17:02; scene 20)
 - knows: Yaga's copper grounding post: Masamichi Yaga built a copper-wired cedar striking post grounded into the rear yard dirt so Ren can test electrical arcs safely; Morimoto has not called back yet on the yellow tag (since 2006-04-11 17:06; scene 20)
 - knows: Yaga's binding-vow analysis: Masamichi Yaga confirmed irreversible risk counts as heavy collateral and permanently sealing a substantial share of his pool (a third to half for full-body reconstruction) could buy an automatic deactivation Reversal trigger once RCT is unlocked, but warned a vow cannot create unlearned positive energy from zero and advised against betting his life on an untested full-body switch (since 2006-04-11 17:09; scene 21)
 - knows: pre-RCT vow pricing: Masamichi Yaga confirmed front-loading an irreversible CE-pool seal before unlocking RCT yields stronger efficiency (~3x-5x inside MBA's Reversal circuit) plus automatic deactivation triggering once RCT is earned, without linear 20-for-1 odds arbitrage: 10% covers partial rebuilds (tight for full body), while 20-25% can cover full-body Reversal. (since 2006-04-11 17:11; scene 22)
 - vow: BV-01 (MBA Reversal Seal): irreversibly sealed 15% of fixed CE pool (leaving 85% usable forever, zero unlock clause) strictly for Mythic Beast Amber's Cursed Technique Reversal; once RCT and the reversal circuit are learned, automatically flips to positive energy on Lapse deactivation at ~4x-5x circuit efficiency to reconstruct full body without manual focus (since 2006-04-11 17:12; scene 23)
-- cursed energy pool: large (85% usable forever after irreversible BV-01 15% seal; currently winded) (since 2006-04-11 17:12; scene 23)
-- location: Tokyo Jujutsu High infirmary (since 2006-04-11 17:17; scene 24)
 - condition: uninjured (since 2006-04-11 17:18; scene 24)
 - knows: Shoko's RCT physiology: Shoko Ieiri explained she learned positive energy by feel rather than formula, noted it heals living flesh/bone/organs and converts CE straight into blood while tearing apart pure-CE structures on contact, and offered to let Ren feel steady positive energy against his palm before dinner (since 2006-04-11 17:19; scene 24)
 - knows: positive-energy sensory baseline: felt Shoko Ieiri cycle negative energy into steady positive energy palm-to-palm for 15 minutes; logged the smooth, static-flattening feel of positive energy as a sensory reference while his own two inversion attempts stayed negative and sparked (since 2006-04-11 17:35; scene 25)
+- location: Tokyo Jujutsu High rear training yard (since 2006-04-11 19:00; scene 26)
+- cursed energy pool: large (85% usable forever after irreversible BV-01 15% seal; currently running low) (since 2006-04-11 20:45; scene 26)
+- cursed energy trait: electrified cursed energy (pre-sorts polarity mid-combo; after grounded-post control drills, isolates enough positive charge in 3-4 clean strikes on a stationary grounded post to crack a tight ~3-meter arc without sideways leakage; live moving combat still takes 4-5 strikes at rookie output) (since 2006-04-11 20:45; scene 26)
 
 ## Rules
 
@@ -110,7 +110,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - abilities: Six Eyes, manual Infinity, Blue; no RCT, no Red, no Hollow Purple, no automatic Infinity yet (since 2006-04-10 08:45; setup)
 - knows: Ren Saito's cursed energy: Six Eyes read Ren up close: 100 percent Ren's own with zero possession, yet his electrical trait carries an Edo-era relic phase grain ("old stamp on fresh clay") and his shut innate technique has a one-way fatal structure (since 2006-04-10 19:44; scene 15)
 - knows: Ren Saito's plans: knows Ren is hunting a lead on his origin and plans to use binding vows on his fatal technique; pointed him to third-floor library and Kyoto vow records and warned him not to test without Shoko nearby (since 2006-04-10 19:48; scene 16)
-- location: Tokyo Jujutsu High basketball court (since 2006-04-11 16:02; scene 19)
+- location: Tokyo Jujutsu High dormitories (since 2006-04-11 19:30; scene 26)
 
 ## Shoko Ieiri
 
@@ -119,9 +119,9 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Ren Saito's baseline scan: noticed unusually sharp, clean-bordered cursed-energy conduction along Ren's prefrontal ridge during routine intake; wants a deep scan after Shinagawa (since 2006-04-10 13:45; scene 4)
 - knows: Ren Saito's prefrontal scar: deep scan revealed a razor-clean contact-like hairline scar across Ren's prefrontal cursed-energy sulcus; no idea what caused it (since 2006-04-10 19:20; scene 11)
 - knows: Sendai 1991 clue: Ren told her the woman at Shinagawa said "Sendai, spring ninety-one" and mentioned a dead clinic file; Shoko linked it to his prefrontal scar as an infant imprint and locked his scan in her desk drawer away from Headquarters (since 2006-04-10 19:23; scene 12)
-- location: Tokyo Jujutsu High infirmary (since 2006-04-11 16:00; scene 18)
 - knows: Ren Saito's reserve gap: felt a clean walled-off slice missing from Ren Saito's cursed energy reserves while healing his bruised ribs and asked if he swore a binding vow and what his parents said about Sendai (since 2006-04-11 17:18; scene 24)
 - knows: Muro Maternity Clinic (1991): Ren told her what his mother said about Muro Maternity Clinic in Sendai, Dr. Keizo Muro, two newborn deaths, his fever after a checkup, and the visitor with a forehead bandage; she noted it in her pocket notebook and kept his scan locked away from HQ elders (does not know BV-01 terms or Muro's Kyoto expulsion) (since 2006-04-11 17:20; scene 25)
+- location: Tokyo Jujutsu High dormitories (since 2006-04-11 19:30; scene 26)
 
 ## Suguru Geto
 
@@ -133,7 +133,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Ren Saito's training progress: heard from Masamichi Yaga about Ren's clinch CE leakage, his separated arc from morning sparring, and the filed Shinagawa report (unverified Grade 2) (since 2006-04-11 16:00; scene 19)
 - knows: Ren Saito's charge separation: coached Ren Saito for an hour against two Grade 3 runner curses and saw him land his first ~2-meter homing charge-separation bolt on a dodging target after four clean strikes (since 2006-04-11 17:00; scene 20)
 - knows: Ren Saito's CTR hypothesis: Ren asked whether Cursed Technique Reversal could convert MBA's electrical state back into flesh since death is a conversion consequence rather than a condition; Geto confirmed it holds in theory and flagged three hurdles (RCT unlock, positive energy destroying pure CE if the circuit slips, and keeping the brain intact with leftover CE) (since 2006-04-11 17:02; scene 20)
-- location: Tokyo Jujutsu High basketball court (since 2006-04-11 17:03; scene 20)
+- location: Chiba (en route / hunting Grade 2 highway-overpass curse for his stock) (since 2006-04-11 19:00; scene 26)
 
 ## Suzu Kadowaki
 
