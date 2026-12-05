@@ -1,11 +1,11 @@
 # Off-screen tracks and clocks
 
-**Board clock:** Wednesday, April 19, 2006, 17:28:27 JST.
+**Board clock:** Wednesday, April 19, 2006, 17:33 JST.
 
 When time moves, advance every track whose next beat falls at or before the current clock.
 
 ## 1. Campus Schedule & Morimoto's Tag Trace (April 11+, 2006)
-- **Status:** Ren kept Kawasaki private between himself, Yaga, and Morimoto. Yaga delivered Ren's Night-3-soaked rail blanks to Tetsuo Arai in Hachioji on Saturday April 15 (bracer due ~April 22-26). Morimoto checked Kawasaki Freight Depot from a distance on April 16 and April 18 with no movement. Across April 15-19, Ren trained blindfolded Sunday CE Perception, Output, 3-hit ~4 m charge separation, sprint speed, Peripheral Nerve Priming, and nightly RCT threshold drills (Physical 38, Output 37, Control 37, Perception 39). On Wednesday April 19 at 15:15, Suzu received 6 hand-inked Nagano nested-barrier shell diagrams from her father, and Suguru Geto arrived with a signed observer slip for an active high Grade 2 (possibly Semi-Grade 1) curse in the abandoned Kawaguchi steel mill departing at 16:30 today.
+- **Status:** Ren kept Kawasaki private between himself, Yaga, and Morimoto. Yaga delivered Ren's Night-3-soaked rail blanks to Tetsuo Arai in Hachioji on Saturday April 15 (bracer due ~April 22-26). Morimoto checked Kawasaki Freight Depot from a distance on April 16 and April 18 with no movement. Across April 15-19, Ren trained blindfolded Sunday CE Perception, Output, 3-hit ~4 m charge separation, sprint speed, Peripheral Nerve Priming, and nightly RCT threshold drills, then joined Suguru Geto at the abandoned Kawaguchi steel mill on April 19, landing his first Black Flash against Semi-Grade 1 furnace curse Slag-Kiln (Physical 38, Output 37, Control 41, Perception 43) and blowing off its anvil arm so Geto could restrain and absorb it into his stock (Curtain lifted 17:30; standing beside sedan at 17:33 ready to return to campus).
 - **Clock:**
   - ~~`2006-04-11 08:30`: Homeroom theory and morning dojo drills under Masamichi Yaga (until 12:00).~~ (Done)
   - ~~`2006-04-11 16:00`: Suguru Geto 1-on-1 CE control training with Ren Saito in the rear yard.~~ (Done at 17:03; Gojo later beat Geto 21-18 at basketball before dinner)
@@ -16,7 +16,7 @@ When time moves, advance every track whose next beat falls at or before the curr
   - ~~`2006-04-14`: Takeshi Morimoto Kawasaki trace callback & Shoko Ieiri's Friday lymphatic anatomy exam.~~ (Done)
   - ~~`2006-04-15 morning`: Masamichi Yaga drives Ren's two CE-soaked cursed-steel blanks (after 3 soak nights) to Tetsuo Arai in Hachioji to mill the rail grooves.~~ (Done)
   - ~~`2006-04-17 to 2006-04-19`: Mail arrival from Suzu Kadowaki's father in Nagano with copied pre-war nested-barrier shell diagrams + Suguru Geto Kawaguchi observer slot.~~ (Done April 19 at 15:15: 6 Nagano diagrams arrived; Kawaguchi slip cleared for 16:30 today)
-  - `2006-04-19 16:30`: Suguru Geto and Ren Saito departed for the abandoned Kawaguchi steel mill (confirmed Semi-Grade 1 curse **Slag-Kiln** with innate furnace/slag technique; currently engaged inside the foundry bay under Curtain).
+  - ~~`2006-04-19 16:30`: Suguru Geto and Ren Saito departed for the abandoned Kawaguchi steel mill (confirmed Semi-Grade 1 curse **Slag-Kiln** with innate furnace/slag technique; currently engaged inside the foundry bay under Curtain).~~ (Done at 17:30: Ren landed his first Black Flash and sheared Slag-Kiln's anvil arm off with a homing bolt; Geto restrained and absorbed Slag-Kiln into his stock; standing by the sedan at 17:33 ready to drive back to campus.)
   - `2006-04-21 (periodic)`: Next distant check by Takeshi Morimoto on Kawasaki Freight Depot (checked April 16 & 18; Reiji Kujo's crew still holding put).
   - `2006-04-22 to 2006-04-26`: Target forging/fitting window for Tetsuo Arai to complete Ren's insulated forearm railgun bracer.
 

@@ -105,13 +105,13 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Reiji Kujo's background and rumors: Morimoto knew Reiji Kujo in 2003 before HQ elders delayed backup for a Zen'in inspection and Reiji's sister died; Reiji is calm, holds a grudge against elders rather than students, has Grade 1 combat instincts, and rumors say his innate technique opens a spoken-wager zone where breaking your word drops half your CE output; Morimoto will check Kawasaki every 2-3 days from a distance while Ren waits for his railgun (since 2006-04-14 15:48; scene 34)
 - cursed energy pool: large (85% usable forever after irreversible BV-01 15% seal; working) (since 2006-04-19 15:15; scene 35)
 - knows: Kawaguchi mission and Nagano diagrams: Suzu Kadowaki received 6 hand-inked pre-war Nagano nested-barrier shell diagrams from her father (sheet 3 shows outer anchor pins bending interior distance; Ren owes 400 yen postage); Suguru Geto cleared an observer slip for an abandoned Kawaguchi steel mill mission (high Grade 2 / possible Semi-Grade 1) leaving at 16:30 today; Yaga passed word Tuesday that Morimoto checked Kawasaki twice with no movement (since 2006-04-19 15:15; scene 35)
-- location: Abandoned Kawaguchi steel mill, main foundry bay (since 2006-04-19 17:26; scene 36)
 - has: dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone, pocket notebook (including copied Nagano sheet 3 anchor-pin ratios), barrier primer and chalk, forearm railgun blueprint (soaked blanks with Tetsuo Arai in Hachioji, ready ~April 22-26); paid Suzu 400 yen postage and left original Nagano envelope with her for safekeeping (since 2006-04-19 16:25; scene 36)
 - knows: Nagano sheet 3 barrier folds: copied sheet 3 of Suzu's father's Nagano diagrams: a triple-nested cylindrical barrier anchored by 4 outer iron pins can stretch a 30 cm outer tube to ~3x straight internal length without overloading the caster, though if even one outer pin cracks or loses current mid-shot the interior fold snaps shut (since 2006-04-19 16:20; scene 36)
-- black flashes: 1 (first Black Flash landed on Slag-Kiln at Kawaguchi steel mill; currently in the zone at ~120% performance) (since 2006-04-19 17:28:12; scene 37)
 - knows: Black Flash and the zone: landed his first Black Flash against Slag-Kiln at Kawaguchi steel mill and entered the zone (~120% performance, CE flow effortless) (since 2006-04-19 17:28:12; scene 37)
-- condition: minor molten-slag burn across outer left forearm (sleeve scorched through; stings, full grip intact) (since 2006-04-19 17:28:27; scene 38)
-- cursed energy trait: electrified cursed energy (in the zone at ~120%; positive charge heavily stacked across Slag-Kiln's chest and cracked right elbow, homing bolt still primed; Peripheral Nerve Priming active; in-zone RCT attempt held silent cancellation for a full heartbeat and felt the inversion hinge before snapping back negative, still no RCT) (since 2006-04-19 17:28:27; scene 38)
+- location: Abandoned Kawaguchi steel mill, exterior service road beside sedan (since 2006-04-19 17:31; scene 39)
+- condition: minor molten-slag burn across outer left forearm (sleeve scorched) and searing red-hot chain burn/gash across outer right lower shin/ankle (trouser cuff torn; stings and limps slightly, needs Shoko's RCT) (since 2006-04-19 17:29; scene 39)
+- cursed energy trait: electrified cursed energy (combat zone faded after Kawaguchi fight, permanent Black Flash understanding retained; reliably lands 3-hit ~4-meter homing bolts strong enough to shear a damaged Semi-Grade 1 limb; Peripheral Nerve Priming learned; in-zone RCT attempt felt the cool inversion hinge before snapping back negative, still no RCT) (since 2006-04-19 17:33; scene 39)
+- black flashes: 1 (first Black Flash landed on Slag-Kiln at Kawaguchi steel mill; combat zone faded afterward, lasting CE clarity retained) (since 2006-04-19 17:33; scene 39)
 
 ## Rules
 
@@ -147,10 +147,10 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 
 ## Slag-Kiln
 
-- location: Abandoned Kawaguchi steel mill, main foundry bay (since 2006-04-19 17:28; scene 36)
-- status: alive (since 2006-04-19 17:28; scene 36)
 - grade: Semi-Grade 1 cursed spirit (confirmed innate furnace/slag technique) (since 2006-04-19 17:28:12; scene 37)
-- condition: left flank shattered (left shoulder half-knitted by cursed healing); right elbow joint cracked from Ren's zone-boosted electrified cross; heavily loaded with positive charge; anvil wrenched free of concrete crater, chest furnace drawing air for a second molten slag spray while a glowing red chain coils along the floor toward Ren's ankles (since 2006-04-19 17:28:27; scene 38)
+- status: absorbed by Suguru Geto (since 2006-04-19 17:29; scene 39)
+- location: Suguru Geto's cursed spirit stock (since 2006-04-19 17:29; scene 39)
+- condition: right anvil forearm blown off by Ren Saito's homing lightning bolt, pinned by Geto's restraint curses, compressed into a black sphere and swallowed into Geto's stock (since 2006-04-19 17:29; scene 39)
 
 ## Suguru Geto
 
@@ -162,8 +162,9 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Ren Saito's training progress: heard from Masamichi Yaga about Ren's clinch CE leakage, his separated arc from morning sparring, and the filed Shinagawa report (unverified Grade 2) (since 2006-04-11 16:00; scene 19)
 - knows: Ren Saito's charge separation: coached Ren Saito for an hour against two Grade 3 runner curses and saw him land his first ~2-meter homing charge-separation bolt on a dodging target after four clean strikes (since 2006-04-11 17:00; scene 20)
 - knows: Ren Saito's CTR hypothesis: Ren asked whether Cursed Technique Reversal could convert MBA's electrical state back into flesh since death is a conversion consequence rather than a condition; Geto confirmed it holds in theory and flagged three hurdles (RCT unlock, positive energy destroying pure CE if the circuit slips, and keeping the brain intact with leftover CE) (since 2006-04-11 17:02; scene 20)
-- location: Abandoned Kawaguchi steel mill, main foundry bay (since 2006-04-19 17:26; scene 36)
 - knows: Ren Saito's Black Flash: witnessed Ren Saito land his first Black Flash on his opening strike against Semi-Grade 1 curse Slag-Kiln inside the Kawaguchi steel mill; confirmed Slag-Kiln has an innate technique and warned Ren not to kill it if he wants Geto to absorb it (since 2006-04-19 17:28:12; scene 37)
+- location: Abandoned Kawaguchi steel mill, exterior service road beside sedan (since 2006-04-19 17:31; scene 39)
+- has: absorbed Semi-Grade 1 slag-iron furnace curse Slag-Kiln in Cursed Spirit Manipulation stock (alongside Grade 2 Chiba overpass curse and existing stock) (since 2006-04-19 17:29; scene 39)
 
 ## Suzu Kadowaki
 
