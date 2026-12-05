@@ -29,7 +29,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - grade: Grade 3 incoming first-year (since 2006-04-10 08:45; setup)
 - innate technique: Ratio Technique (7:3) (since 2006-04-10 08:45; setup)
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
-- location: Shinagawa Railway Substation service road (since 2006-04-10 18:22; scene 10)
+- location: Tokyo Jujutsu High dormitories (since 2006-04-10 19:18; scene 11)
 
 ## Masamichi Yaga
 
@@ -66,11 +66,13 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: unknown woman at Shinagawa: spotted an unknown slim woman in pale blue-gray hospital scrubs and a rain parka standing dry ten meters down the platform inside the Curtain holding a yellow paper tag and a faded Polaroid of his childhood Yokohama neighborhood marked 04; she called him blue collar and Zero-four and asked to see his spark (since 2006-04-10 18:13; scene 7)
 - knows: Sendai 1991 clue: unknown woman in scrubs at Shinagawa told him "Sendai, spring ninety-one" and to ask his parents why a dead clinic has his face in a file before someone meaner comes collecting (since 2006-04-10 18:14; scene 8)
 - knows: unknown woman's paper tags: saw the woman try to slap a yellow tag onto him bare-handed (his electrified forearm check charred it and shocked her knuckles), then watched her slap a white tag onto the steel pillar beside the curse and stick a black tag onto her own left parka sleeve while holding a fresh yellow tag (since 2006-04-10 18:14; scene 8)
-- condition: minor heat blisters across both palms; bruised left shin jarred harder by shin-to-shin kick check (since 2006-04-10 18:15; scene 9)
 - knows: white and black tag link: frying the white paper tag on the steel pillar simultaneously dissolved the black tag on the woman's parka sleeve; Suzu recognized them as artisan anchor slips (since 2006-04-10 18:15; scene 9)
-- location: Shinagawa Railway Substation service road (since 2006-04-10 18:22; scene 10)
-- has: dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone, folded yellow paper tag dropped by the woman in scrubs at Shinagawa; no weapon or cursed tool yet (since 2006-04-10 18:16; scene 10)
 - knows: substation bait pattern: Takeshi Morimoto felt a human sorcerer exit his Curtain's western edge onto the tracks and revealed two other minor substations in Ota and Meguro had sudden breaker curses over the last ten days (since 2006-04-10 18:22; scene 10)
+- location: Tokyo Jujutsu High infirmary (since 2006-04-10 19:20; scene 11)
+- condition: uninjured (since 2006-04-10 19:19; scene 11)
+- has: dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone, folded yellow paper tag from Shinagawa sealed in Morimoto's clear plastic sleeve; no weapon or cursed tool yet (since 2006-04-10 18:24; scene 11)
+- knows: prefrontal sulcus scar: Shoko Ieiri's deep scan found a razor-clean hairline scar across his prefrontal cursed-energy sulcus that looks contact-stamped from outside while his skull was still growing, unlike inherited sorcerer wiring (since 2006-04-10 19:20; scene 11)
+- knows: yellow tag craft: Takeshi Morimoto recognized the yellow tag as hospital triage stock pressed onto artisan binding paper and believes a paid retrieval crew baited Ota, Meguro, and Shinagawa substations (since 2006-04-10 18:24; scene 11)
 
 ## Rules
 
@@ -91,6 +93,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - abilities: Reverse Cursed Technique outward healing (only healer at school) (since 2006-04-10 08:45; setup)
 - location: Tokyo Jujutsu High infirmary (since 2006-04-10 13:45; scene 4)
 - knows: Ren Saito's baseline scan: noticed unusually sharp, clean-bordered cursed-energy conduction along Ren's prefrontal ridge during routine intake; wants a deep scan after Shinagawa (since 2006-04-10 13:45; scene 4)
+- knows: Ren Saito's prefrontal scar: deep scan revealed a razor-clean contact-like hairline scar across Ren's prefrontal cursed-energy sulcus; no idea what caused it (since 2006-04-10 19:20; scene 11)
 
 ## Suguru Geto
 
@@ -106,18 +109,20 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - grade: Grade 3 incoming first-year (since 2006-04-10 08:45; setup)
 - innate technique: Margin Call (Borrowed Time) (since 2006-04-10 08:45; setup)
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
-- location: Shinagawa Railway Substation service road (since 2006-04-10 18:22; scene 10)
+- location: Tokyo Jujutsu High dormitories (since 2006-04-10 19:18; scene 11)
 
 ## Takeshi Morimoto
 
 - status: alive (since 2006-04-10 08:45; setup)
 - role: Auxiliary manager and retired Grade 2 sorcerer (since 2006-04-10 08:45; setup)
-- location: Shinagawa Railway Substation service road (since 2006-04-10 18:19; scene 10)
+- location: Tokyo Jujutsu High main hall (briefing Masamichi Yaga) (since 2006-04-10 19:16; scene 11)
+- knows: Shinagawa ambush: inspected the yellow hospital-triage artisan tag and heard Ren's report of the woman in scrubs and her white/black anchor seals (does not know about Sendai 1991); believes a paid crew baited Ota, Meguro, and Shinagawa substations (since 2006-04-10 18:24; scene 11)
 
 ## Yu Haibara
 
 - status: alive (since 2006-04-10 08:45; setup)
 - grade: Grade 3 incoming first-year (since 2006-04-10 08:45; setup)
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
-- location: Shinagawa Railway Substation service road (since 2006-04-10 18:22; scene 10)
-- condition: bandaged bleeding claw gash on right forearm and bruised chest (needs Shoko Ieiri's RCT) (since 2006-04-10 18:17; scene 10)
+- condition: uninjured (since 2006-04-10 19:17; scene 11)
+- location: Tokyo Jujutsu High dormitories (since 2006-04-10 19:18; scene 11)
+- innate technique: Steam Sorcery (Joki Juho) - boils CE internally like a steam engine for explosive physical bursts; poor efficiency drains reserves fast and causes intense hunger (since 2006-04-10 08:45; scene 11)

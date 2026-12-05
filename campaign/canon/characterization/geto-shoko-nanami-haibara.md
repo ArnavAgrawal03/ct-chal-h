@@ -30,7 +30,7 @@ Read this before writing any canon character in 2006-2007. Never bleed their jad
 
 - **Voice and temper:** Warm, earnest, loud in a friendly way, physically sturdy, loves food (especially big eaters and local snacks), admires Geto openly, and refuses to be intimidated by Gojo or grim missions.
 - **Do NOT write him as a fragile doomed angel:** Haibara is a real teenager with stubborn grit, bad jokes, quick fists, and a tendency to jump into danger headfirst because he thinks "if I can do it, I should." He gets frustrated when he falls behind stronger sorcerers, even if he smiles through it.
-- **Abilities:** Strong basic CE reinforcement and close-quarters grappling/striking; no flashy innate technique shown in canon (keep his fundamentals solid and dependable).
+- **Abilities:** Strong basic CE reinforcement and close-quarters grappling/striking, plus his official *Phantom Parade* (Gege Akutami-supervised) innate technique **Steam Sorcery (*Jōki Juhō*)**, which boils his CE internally like a steam engine for explosive physical bursts at the cost of poor efficiency and constant hunger.
 
 ## Masamichi Yaga (Tokyo Homeroom Teacher, Grade 1)
 

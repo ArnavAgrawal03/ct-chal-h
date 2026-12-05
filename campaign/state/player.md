@@ -36,8 +36,8 @@
 
 ## Equipment and injuries
 
-- **Equipment:** Dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone (prone to static glitches when keyed up), one intact folded yellow paper tag snatched off the Shinagawa platform tiles (kept dry in inner jacket pocket). Strictly bare-handed for now; intentionally declined starter tools from Yaga's rack because he wants to forge his own weapon or earn a rare cursed tool.
-- **Injuries:** Minor heat blisters across both palms from live cables; bruised left shin jarred harder by a shin-to-shin kick check with the woman in scrubs (hurts to plant hard, fully mobile).
+- **Equipment:** Dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone (prone to static glitches when keyed up), one intact folded yellow paper tag from Shinagawa sealed dry inside Morimoto's clear plastic evidence sleeve. Strictly bare-handed for now; intentionally declined starter tools from Yaga's rack because he wants to forge his own weapon or earn a rare cursed tool.
+- **Injuries:** None (heat-blistered palms and bruised left shin healed by Shoko Ieiri's RCT at 19:19).
 
 ## Progression log
 
