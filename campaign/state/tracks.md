@@ -1,11 +1,11 @@
 # Off-screen tracks and clocks
 
-**Board clock:** Wednesday, April 19, 2006, 18:30 JST.
+**Board clock:** Wednesday, April 19, 2006, 19:20 JST.
 
 When time moves, advance every track whose next beat falls at or before the current clock.
 
 ## 1. Campus Schedule & Morimoto's Tag Trace (April 11+, 2006)
-- **Status:** Ren kept Kawasaki private between himself, Yaga, and Morimoto. Yaga delivered Ren's Night-3-soaked rail blanks to Tetsuo Arai in Hachioji on Saturday April 15 (bracer due ~April 22-26). Morimoto checked Kawasaki Freight Depot from a distance on April 16 and April 18 with no movement. Across April 15-19, Ren trained blindfolded Sunday CE Perception, Output, 3-hit ~4 m charge separation, sprint speed, Peripheral Nerve Priming, and nightly RCT threshold drills, then joined Suguru Geto at the abandoned Kawaguchi steel mill on April 19, landing his first Black Flash against Semi-Grade 1 furnace curse Slag-Kiln (Physical 38, Output 37, Control 41, Perception 43) and blowing off its anvil arm so Geto could restrain and absorb it into his stock. Returned to Tokyo Jujutsu High at 18:23; Shoko Ieiri healed Ren's forearm and shin burns with outward RCT in the infirmary alongside Geto and Satoru Gojo.
+- **Status:** Ren kept Kawasaki private between himself, Yaga, and Morimoto. Yaga delivered Ren's Night-3-soaked rail blanks to Tetsuo Arai in Hachioji on Saturday April 15; Arai called Yaga at 17:00 April 19 confirming the blanks took temper cleanly and the forearm railgun bracer is expected ready Saturday morning, April 22. Morimoto checked Kawasaki Freight Depot from a distance on April 16 and April 18 with no movement (next check ~April 21). On April 19, Ren landed his first Black Flash against Semi-Grade 1 furnace curse Slag-Kiln (Physical 38, Output 37, Control 41, Perception 43), blew off its anvil arm so Geto could absorb it, was healed by Shoko Ieiri, and asked Geto to log his strike and bolt toward a Grade 2 push (Yaga warned HQ clerks in Tokyo and Kyoto will pull Ren's file once the week-two Black Flash lands).
 - **Clock:**
   - ~~`2006-04-11 08:30`: Homeroom theory and morning dojo drills under Masamichi Yaga (until 12:00).~~ (Done)
   - ~~`2006-04-11 16:00`: Suguru Geto 1-on-1 CE control training with Ren Saito in the rear yard.~~ (Done at 17:03; Gojo later beat Geto 21-18 at basketball before dinner)
@@ -18,7 +18,7 @@ When time moves, advance every track whose next beat falls at or before the curr
   - ~~`2006-04-17 to 2006-04-19`: Mail arrival from Suzu Kadowaki's father in Nagano with copied pre-war nested-barrier shell diagrams + Suguru Geto Kawaguchi observer slot.~~ (Done April 19 at 15:15: 6 Nagano diagrams arrived; Kawaguchi slip cleared for 16:30 today)
   - ~~`2006-04-19 16:30`: Suguru Geto and Ren Saito departed for the abandoned Kawaguchi steel mill (confirmed Semi-Grade 1 curse **Slag-Kiln** with innate furnace/slag technique; currently engaged inside the foundry bay under Curtain).~~ (Done at 17:30; returned to campus 18:23 and healed in Shoko's infirmary at 18:27.)
   - `2006-04-21 (periodic)`: Next distant check by Takeshi Morimoto on Kawasaki Freight Depot (checked April 16 & 18; Reiji Kujo's crew still holding put).
-  - `2006-04-22 to 2006-04-26`: Target forging/fitting window for Tetsuo Arai to complete Ren's insulated forearm railgun bracer.
+  - `2006-04-22 morning`: Target forging/fitting completion for Tetsuo Arai in Hachioji to deliver Ren's insulated forearm railgun bracer (soaked blanks tempered cleanly; milling rail grooves and fitting onto cuff and lug Thursday-Friday).
 
 ## 2. The Ledger (Reiji Kujo, Hotaru Nishi, Gaku Oda) [GM-ONLY]
 - **Status:** Operating out of their Kawasaki freight-yard workshop. Hotaru Nishi returned at 20:00 on April 10 and briefed Reiji Kujo and Gaku Oda: Sample 04 (Ren Saito) is confirmed live at Tokyo Jujutsu High with electrified CE, voltage resistance, and sharp tactical instincts (he destroyed her White/Black anchor tags in seconds). Because Hotaru dropped a traceable yellow tag inside an auxiliary manager's Curtain, Reiji halted all outer substation bait traps immediately, sent confirmation to the Kansai broker to collect their first payout for Hotaru's brother's dialysis, and put Gaku Oda on watch at Kawasaki Freight Depot in case Tokyo traces the tag.
