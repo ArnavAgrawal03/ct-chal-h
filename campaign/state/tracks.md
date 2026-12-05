@@ -23,11 +23,11 @@ When time moves, advance every track whose next beat falls at or before the curr
   - `2006-04-27 to 2006-05-03`: Formal Tokyo HQ Grade 2 field-assessment slot requested for Ren Saito following Geto's Kawaguchi Black Flash filing.
 
 ## 2. The Ledger (Reiji Kujo, Hotaru Nishi, Gaku Oda) [GM-ONLY]
-- **Status:** Operating out of their Kawasaki freight-yard workshop. Hotaru Nishi returned at 20:00 on April 10 and briefed Reiji Kujo and Gaku Oda; Reiji halted outer substation bait traps and collected their first verification payout for Hotaru's brother's dialysis. At dusk on Friday April 21, Hotaru brought fresh triage stock and barrier stakes in a dark van to the south switching shed; Reiji is laying quiet defensive ward stakes inside the depot yard and preparing to pull out of Kawasaki within 4-5 days once the Kansai broker's next courier passes through (giving Tokyo High a real ~April 22-26 window to intercept them at Kawasaki Freight Depot).
+- **Status:** Operating out of Kawasaki Freight Depot's condemned south switching shed. Hotaru Nishi brought fresh triage stock and ward supplies by dark van at dusk April 21; Reiji Kujo laid three alarm ward stakes across the front gravel gate and is supervising final van loading on Sunday afternoon April 23 (16:50) with Hotaru Nishi by the tailgate and Gaku Oda on catwalk watch, preparing to pull out within 2-3 days—unaware Ren Saito, Masamichi Yaga, and Takeshi Morimoto are positioned sixty meters away behind the north boxcars.
 - **Clock:**
   - ~~`2006-04-10 18:13`: Hotaru Nishi makes first visual/vocal contact with Ren Saito inside the Shinagawa Curtain.~~ (Done; escaped at 18:16 after confirming Sample 04 and dropping one yellow Triage Tag.)
   - ~~`2006-04-10 20:00`: Hotaru Nishi reaches the Kawasaki freight-yard workshop and briefs Reiji Kujo and Gaku Oda on Sample 04's sharp read of Triage Tag and Tokyo High squad response.~~ (Done; Reiji halts substation baiting and prepares Kawasaki Freight Depot.)
-  - `2006-04-20 to 2006-05-15`: Depending on Morimoto's trace and the Kansai broker's follow-up order, Reiji Kujo either arranges a controlled meet/trap at Kawasaki Freight Depot or faces Tokyo High investigators (Arc 1 climax).
+  - `2006-04-23 16:50`: **ACTIVE NOW** — Arc 1 climax confrontation imminent at Kawasaki Freight Depot's south switching shed.
 
 ## 3. Kyoto Joint Training & Osaka Black-Market Auction (Arc 2) [GM-ONLY]
 - **Status:** Scheduled summer joint camp between Tokyo and Kyoto students in mid-June 2006; in parallel, Osaka brokers are cataloging leaked pages of Dr. Keizo Muro's 1991 Sendai archive AND a stolen relay map of Tengen's secondary outer barriers.
