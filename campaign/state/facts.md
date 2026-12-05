@@ -30,7 +30,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - grade: Grade 3 incoming first-year (since 2006-04-10 08:45; setup)
 - innate technique: Ratio Technique (7:3) (since 2006-04-10 08:45; setup)
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
-- location: Tama abandoned bathhouse (en route / Grade 3 routine sweep) (since 2006-04-12 12:55; scene 28)
+- location: Tokyo Jujutsu High courtyard (since 2006-04-12 15:35; scene 30)
 
 ## Masamichi Yaga
 
@@ -41,7 +41,8 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Ren Saito's charge separation: watched the end of Ren's drill with Geto from the hall and installed a workshop-built copper-wired cedar grounding post in the rear yard for Ren's discharge practice (since 2006-04-11 17:06; scene 20)
 - knows: Ren Saito's innate technique: Ren told him his innate technique is named Mythic Beast Amber, converts his body into electricity, and proposed permanently sealing part of his CE pool to auto-trigger Cursed Technique Reversal on deactivation (since 2006-04-11 17:07; scene 21)
 - knows: Ren Saito's BV-01 vow: witnessed Ren Saito swear BV-01 (irreversible 15% CE pool seal strictly for MBA Reversal) in the rear yard; told Ren to keep the vow off paper away from the Higher-Ups (since 2006-04-11 17:13; scene 23)
-- location: Tokyo Jujutsu High lower cursed-tool annex (since 2006-04-12 13:15; scene 28)
+- location: Tokyo Jujutsu High courtyard (since 2006-04-12 15:35; scene 30)
+- knows: Ren Saito's forearm railgun: worked beside Ren for two hours bench-testing his 30 cm 4-part forearm railgun (~50/350/750 J on 15 g iron pins) with a 2 cm positive-rail exit overhang; gave Ren two cursed-steel blanks to soak for a few nights before running them to Hachioji smith Tetsuo Arai (10-14 days total) (since 2006-04-12 15:25; scene 30)
 
 ## Missing Rail Technicians (2)
 
@@ -91,12 +92,13 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Shoko's RCT physiology: Shoko Ieiri explained she learned positive energy by feel rather than formula, noted it heals living flesh/bone/organs and converts CE straight into blood while tearing apart pure-CE structures on contact, and offered to let Ren feel steady positive energy against his palm before dinner (since 2006-04-11 17:19; scene 24)
 - knows: positive-energy sensory baseline: felt Shoko Ieiri cycle negative energy into steady positive energy palm-to-palm for 15 minutes; logged the smooth, static-flattening feel of positive energy as a sensory reference while his own two inversion attempts stayed negative and sparked (since 2006-04-11 17:35; scene 25)
 - cursed energy trait: electrified cursed energy (pre-sorts polarity mid-combo; after grounded-post control drills, isolates enough positive charge in 3-4 clean strikes on a stationary grounded post to crack a tight ~3-meter arc without sideways leakage; live moving combat still takes 4-5 strikes at rookie output) (since 2006-04-11 20:45; scene 26)
-- has: dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone, pocket notebook (library vow notes, Shoko positive-energy feel, grounding-post drills, coded BV-01 note), barrier primer and chalk; no weapon or cursed tool yet (since 2006-04-12 08:18; scene 27)
 - knows: Wednesday schedule: morning Curtain geometry and barrier layering followed by dojo work until noon; afternoon choice between routine Grade 3 Tama bathhouse sweep with squad or campus training, library, or checking the school tool ledger for forging a weapon (since 2006-04-12 08:20; scene 27)
-- location: Tokyo Jujutsu High lower cursed-tool annex (since 2006-04-12 13:15; scene 28)
-- cursed energy pool: large (85% usable forever after irreversible BV-01 15% seal; working) (since 2006-04-12 12:00; scene 28)
 - knows: lower cursed-tool annex and smiths: Masamichi Yaga unlocked the lower cursed-tool annex and opened the school stock ledger (warning Grade 2+ tools carry clan or Higher-Up strings) plus the independent metallurgy, soak-forging, and non-clan smith ledger (since 2006-04-12 13:20; scene 28)
 - knows: Yaga's cursed-tool assessment: Masamichi Yaga ruled out instant weapon-summoning without a storage technique/curse, endorsed either an articulated conductive chain/rod or forearm electromagnetic coil bracers launching iron pins charged on launch (needs CE-soaked cursed-steel alloy), and offered drafting paper, annex copper-iron blanks, and an independent Hachioji smith off clan books (since 2006-04-12 13:23; scene 29)
+- location: Tokyo Jujutsu High courtyard (since 2006-04-12 15:35; scene 30)
+- cursed energy pool: large (85% usable forever after irreversible BV-01 15% seal; winded) (since 2006-04-12 15:25; scene 30)
+- has: dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone, pocket notebook (vow notes, RCT feel, grounding post, railgun joule tests, coded BV-01), barrier primer and chalk, forearm railgun blueprint, and two 30 cm cursed-steel rail blanks for daily CE soak-imbuing (since 2006-04-12 15:25; scene 30)
+- knows: railgun bracer specs and Tetsuo Arai: bench-tested a 30 cm parallel forearm railgun with Yaga (~50 J trickle, ~350 J working combat, ~750 J peak rookie output on 15g iron pins), designed a 2 cm positive-rail exit overhang to deposit live positive charge on fired pins, and received two cursed-steel blanks to CE-soak nightly while independent Hachioji smith Tetsuo Arai forges the harness (10-14 days) (since 2006-04-12 15:25; scene 30)
 
 ## Rules
 
@@ -147,7 +149,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - innate technique: Margin Call (Borrowed Time) (since 2006-04-10 08:45; setup)
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
 - knows: Keizo Muro purged library card: saw the purged 1988 index card for Keizo Muro's missing treatise "Prefrontal Boundaries and Self-Consuming Techniques" in the third-floor stacks with Ren; did not pry (since 2006-04-11 15:45; scene 18)
-- location: Tama abandoned bathhouse (en route / Grade 3 routine sweep) (since 2006-04-12 12:55; scene 28)
+- location: Tokyo Jujutsu High courtyard (since 2006-04-12 15:35; scene 30)
 
 ## Takeshi Morimoto
 
@@ -164,4 +166,4 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
 - condition: uninjured (since 2006-04-10 19:17; scene 11)
 - innate technique: Steam Sorcery (Joki Juho) - boils CE internally like a steam engine for explosive physical bursts; poor efficiency drains reserves fast and causes intense hunger (since 2006-04-10 08:45; scene 11)
-- location: Tama abandoned bathhouse (en route / Grade 3 routine sweep) (since 2006-04-12 12:55; scene 28)
+- location: Tokyo Jujutsu High courtyard (since 2006-04-12 15:35; scene 30)
