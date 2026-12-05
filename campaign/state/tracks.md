@@ -1,11 +1,11 @@
 # Off-screen tracks and clocks
 
-**Board clock:** Saturday, April 22, 2006, 09:45 JST.
+**Board clock:** Sunday, April 23, 2006, 16:50 JST.
 
 When time moves, advance every track whose next beat falls at or before the current clock.
 
 ## 1. Campus Schedule & Morimoto's Tag Trace (April 11+, 2006)
-- **Status:** Ren kept Kawasaki private between himself, Yaga, and Morimoto. Across April 20-21, Ren trained post-Black-Flash Output, Control, Physicals, all-day Friday blindfold Perception, and nightly RCT threshold work (Physical 38, Output 38, Control 42, Perception 44; still no RCT). On Friday afternoon April 21, a Tokyo HQ clerk phoned Yaga requesting a Grade 2 field-assessment slot for Ren next week after Geto's Kawaguchi Black Flash filing; at dusk April 21, Morimoto spotted a dark van, the Shinagawa woman carrying a steel case, the heavy-set lookout, and fresh scrubbed barrier residue at Kawasaki Freight Depot's south switching shed. On Saturday morning April 22 at 09:30, Yaga delivered Tetsuo Arai's finished forearm railgun bracer and 30 machined iron pins in his workshop shed; Ren live-tested 5 g and 15 g pins at the grounding post by 09:45 (zero pitting, up to ~Mach 1.9 on 5 g and clean 10 m homing arc into buried slugs; 18x 5 g and 8x 15 g pins left) and now weighs his move on Kawasaki.
+- **Status:** Keeping Kawasaki private between himself, Yaga, and Morimoto, Ren pried three test pins back out of the post (19x 5 g, 10x 15 g), drilled four hours of moving railgun reloads against Yaga's stitched combat cursed corpses Saturday, slept full night (`fresh` pool, still no RCT), and drove south Sunday afternoon with Yaga (three combat cursed corpses in a duffel) and Morimoto (who scouted the yard Saturday night) to Kawasaki Freight Depot's condemned south switching shed—parked behind rusted boxcars at 16:50 ready to drop an 80-meter Curtain and move in.
 - **Clock:**
   - ~~`2006-04-11 08:30`: Homeroom theory and morning dojo drills under Masamichi Yaga (until 12:00).~~ (Done)
   - ~~`2006-04-11 16:00`: Suguru Geto 1-on-1 CE control training with Ren Saito in the rear yard.~~ (Done at 17:03; Gojo later beat Geto 21-18 at basketball before dinner)
@@ -19,7 +19,7 @@ When time moves, advance every track whose next beat falls at or before the curr
   - ~~`2006-04-19 16:30`: Suguru Geto and Ren Saito departed for the abandoned Kawaguchi steel mill (confirmed Semi-Grade 1 curse **Slag-Kiln** with innate furnace/slag technique; currently engaged inside the foundry bay under Curtain).~~ (Done at 17:30; returned to campus 18:23 and healed in Shoko's infirmary at 18:27.)
   - ~~`2006-04-21 (periodic)`: Next distant check by Takeshi Morimoto on Kawasaki Freight Depot.~~ (Done at dusk April 21: spotted dark van, Shinagawa woman carrying steel case, heavy-set lookout, and fresh scrubbed barrier residue at south switching shed; reported to Yaga.)
   - ~~`2006-04-22 morning`: Target forging/fitting completion for Tetsuo Arai in Hachioji to deliver Ren's insulated forearm railgun bracer (soaked blanks tempered cleanly; milling rail grooves and fitting onto cuff and lug Thursday-Friday).~~ (Done at 09:30 April 22: Yaga delivered finished bracer and 30 iron pins in his workshop shed.)
-  - `2006-04-22 to 2006-04-26`: Kawasaki Freight Depot window before Reiji Kujo's crew relocates or moves on the Kansai broker's follow-up job (Arc 1 climax window).
+  - `2006-04-23 16:50`: **ACTIVE NOW** — Ren Saito, Masamichi Yaga, and Takeshi Morimoto positioned outside Kawasaki Freight Depot's condemned south switching shed ahead of moving on Reiji Kujo's crew (Arc 1 climax).
   - `2006-04-27 to 2006-05-03`: Formal Tokyo HQ Grade 2 field-assessment slot requested for Ren Saito following Geto's Kawaguchi Black Flash filing.
 
 ## 2. The Ledger (Reiji Kujo, Hotaru Nishi, Gaku Oda) [GM-ONLY]

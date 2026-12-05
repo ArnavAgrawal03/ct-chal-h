@@ -11,17 +11,18 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 
 ## Gaku Oda
 
-- location: Kawasaki freight-yard safehouse (since 2006-04-10 08:45; setup)
 - status: alive (since 2006-04-10 08:45; setup)
 - knows: Sample 04 confirmed: briefed by Hotaru Nishi at 20:00 April 10 alongside Reiji Kujo; standing watch at Kawasaki Freight Depot while waiting on the Kansai broker payout (since 2006-04-10 20:00; scene 17)
+- location: Kawasaki Freight Depot, south switching shed (rusted steel catwalk above bay doors) (since 2006-04-23 16:45; scene 44)
+- condition: uninjured, standing lookout on rusted catwalk above south switching shed bay doors holding white carpenter's chalk (since 2006-04-23 16:45; scene 44)
 
 ## Hotaru Nishi
 
 - status: alive (since 2006-04-10 08:45; setup)
 - has: faded childhood Polaroid labeled 04 and paper Triage Tags (yellow, white, black) (since 2006-04-10 08:45; setup)
 - knows: Sample 04 confirmed: confirmed Ren Saito's electrified cursed energy trait and voltage resistance firsthand at Shinagawa Substation (since 2006-04-10 18:14; scene 8)
-- location: Kawasaki freight-yard safehouse (since 2006-04-10 20:00; scene 17)
 - condition: delivered steel gear case via dark van to Kawasaki Freight Depot south switching shed at dusk April 21; crew prepping to relocate or execute follow-up order within days (since 2006-04-21 18:30; scene 42)
+- location: Kawasaki Freight Depot, south switching shed (since 2006-04-23 16:45; scene 44)
 
 ## Kento Nanami
 
@@ -38,7 +39,6 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 
 - status: alive (since 2006-04-10 08:45; setup)
 - role: Homeroom teacher and Grade 1 sorcerer (not yet Principal) (since 2006-04-10 08:45; setup)
-- has: folded yellow hospital-triage artisan tag from Shinagawa (sealed in plastic sleeve) (since 2006-04-10 19:31; scene 14)
 - knows: Sendai 1991 and Keizo Muro: Ren told him about Sendai spring 1991, Zero-four, the childhood Polaroid, Muro Maternity Clinic, Dr. Keizo Muro, two infant deaths, and the visitor with a forehead bandage; Yaga kept Muro off HQ logs to protect Ren (does not know about Shoko's locked scan) (since 2006-04-10 19:35; scene 14)
 - knows: Ren Saito's charge separation: watched the end of Ren's drill with Geto from the hall and installed a workshop-built copper-wired cedar grounding post in the rear yard for Ren's discharge practice (since 2006-04-11 17:06; scene 20)
 - knows: Ren Saito's innate technique: Ren told him his innate technique is named Mythic Beast Amber, converts his body into electricity, and proposed permanently sealing part of his CE pool to auto-trigger Cursed Technique Reversal on deactivation (since 2006-04-11 17:07; scene 21)
@@ -48,8 +48,10 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Reiji Kujo's background and rumors: learned from Takeshi Morimoto about Reiji Kujo's 2003 sister tragedy (Zen'in inspection delay), calm temperament, Grade 1 combat instincts, and rumored spoken-wager zone technique; agreed to wait for Ren's weapon while Morimoto checks Kawasaki from a distance every 2-3 days (since 2006-04-14 15:48; scene 34)
 - knows: Ren Saito's Black Flash and Arai schedule: received Suguru Geto's Kawaguchi draft logging Ren's week-two Black Flash and bolt toward Grade 2 credit; took a 17:00 call from Tetsuo Arai confirming the soaked blanks took temper cleanly and the forearm railgun bracer is expected ready Saturday morning April 22 (since 2006-04-19 19:15; scene 41)
 - knows: Kawasaki van sighting and HQ call: received Takeshi Morimoto's Friday evening report (dark van, Shinagawa woman with steel case, heavy-set lookout, fresh barrier residue at Kawasaki south switching shed) and a Friday afternoon HQ clerk call asking about Saito Ren for a Grade 2 assessment next week; picked up Ren's finished forearm railgun bracer from Tetsuo Arai in Hachioji Saturday dawn (since 2006-04-22 09:30; scene 42)
-- location: Tokyo Jujutsu High rear training yard (since 2006-04-22 09:33; scene 43)
 - knows: live railgun performance: watched Ren test-fire Tetsuo Arai's forearm railgun bracer on the cedar grounding post (zero rail pitting, Mach 1.9 5 g penetration, heavy 15 g split, and 10-meter homing arc into embedded slugs) (since 2006-04-22 09:43; scene 43)
+- has: canvas duffel bag holding three stitched combat cursed corpses (folded Shinagawa yellow tag kept back in campus office) (since 2006-04-23 15:45; scene 44)
+- knows: Kawasaki Freight Depot layout: received Takeshi Morimoto's Saturday night scout report and live Sunday overview of Kawasaki Freight Depot's south switching shed (van half-loaded, Reiji Kujo, Shinagawa woman, chalk-handling catwalk lookout, three buried alarm ward stakes along front gravel gate, drainage canal on east wall) (since 2006-04-23 16:50; scene 44)
+- location: Behind north freight boxcars overlooking Kawasaki Freight Depot, south switching yard (since 2006-04-23 16:46; scene 44)
 
 ## Missing Rail Technicians (2)
 
@@ -58,9 +60,9 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 
 ## Reiji Kujo
 
-- location: Kawasaki freight-yard safehouse (since 2006-04-10 08:45; setup)
 - status: alive (since 2006-04-10 08:45; setup)
 - knows: Sample 04 confirmed: briefed by Hotaru Nishi at 20:00 April 10 that Sample 04 (Ren Saito) is confirmed at Tokyo High with electrified CE, voltage resistance, and sharp tactics; halted substation bait traps after learning a traceable yellow tag was dropped inside an auxiliary manager's Curtain and filed confirmation to the Kansai broker (since 2006-04-10 20:00; scene 17)
+- location: Kawasaki Freight Depot, south switching shed (since 2006-04-23 16:45; scene 44)
 
 ## Ren Saito
 
@@ -117,10 +119,11 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Suzu's Nagano workshop goal: learned from Suzu Kadowaki on April 20 that Kyoto clan licensing fees bleed her parents' Nagano barrier workshop dry and she intends to earn Grade 2 pay before turning eighteen to buy the workshop free (since 2006-04-20 08:30; scene 42)
 - condition: uninjured (uniform mended cleanly by Suzu Kadowaki on April 20) (since 2006-04-20 08:30; scene 42)
 - cursed energy trait: electrified cursed energy (post-Black-Flash clarity reinforced by two days of Output/Control/blindfold drills; reliably fires 3-hit ~4 m homing bolts strong enough to shear a damaged Semi-Grade 1 limb; tighter Peripheral Nerve Priming along limb/spinal nerves; nightly RCT attempts reach brief quiet cancellation against the cool inversion hinge before snapping back negative, edge holding slightly longer each night, still no RCT) (since 2006-04-22 09:30; scene 42)
-- location: Tokyo Jujutsu High rear training yard (since 2006-04-22 09:33; scene 43)
-- cursed energy pool: large (85% usable forever after irreversible BV-01 15% seal; working) (since 2006-04-22 09:43; scene 43)
-- has: mended cobalt-trimmed navy uniform, 2006 flip phone, pocket notebook (Nagano sheet 3 ratios), barrier primer and chalk, railgun blueprint, and live-tested cursed-steel forearm railgun bracer (strapped to right forearm; twin 30 cm soaked rails with 2 cm positive overhang, milled outer grappler lug, zero rail pitting) plus belt pouch with eighteen 5 g needles and eight 15 g slugs remaining (since 2006-04-22 09:43; scene 43)
 - knows: live railgun performance: test-fired Tetsuo Arai's forearm railgun bracer at the grounding post (Output 38, Control 42): soaked rails showed zero pitting; 5 g needles hit ~Mach 1.35 working / ~Mach 1.9 peak (~1,050 J, punching through 6-inch cedar, ~1/3 charge stack); 15 g slugs hit ~265 m/s working / ~374 m/s peak (~1/2 charge stack, heavy recoil); embedded pins held live positive charge from the 2 cm overhang and drew a clean 10-meter homing arc (since 2006-04-22 09:43; scene 43)
+- cursed energy pool: large (85% usable forever after irreversible BV-01 15% seal; fresh) (since 2006-04-23 16:45; scene 44)
+- has: mended cobalt-trimmed navy uniform, 2006 flip phone, pocket notebook (Nagano sheet 3 ratios), barrier primer and chalk, railgun blueprint, and live-tested cursed-steel forearm railgun bracer (strapped to right forearm; twin 30 cm soaked rails with 2 cm positive overhang, milled outer grappler lug) plus belt pouch with nineteen 5 g needles and ten 15 g slugs (pried 3 test pins back out of grounding post Saturday) (since 2006-04-22 10:00; scene 44)
+- knows: Kawasaki Freight Depot layout: briefed by Morimoto outside Kawasaki Freight Depot's condemned south switching shed (zero Sunday workers): half-loaded dark van in bay; shaved-head lookout rolling white chalk on catwalk; Shinagawa woman by tailgate; Reiji Kujo in charcoal trench coat with left-jaw scar; three scrubbed ward stakes along front gravel gate; dry rail spurs and north boxcars; drainage canal along east wall (since 2006-04-23 16:50; scene 44)
+- location: Behind north freight boxcars overlooking Kawasaki Freight Depot, south switching yard (since 2006-04-23 16:46; scene 44)
 
 ## Rules
 
@@ -198,8 +201,9 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Shinagawa ambush: inspected the yellow hospital-triage artisan tag and heard Ren's report of the woman in scrubs and her white/black anchor seals (does not know about Sendai 1991); believes a paid crew baited Ota, Meguro, and Shinagawa substations (since 2006-04-10 18:24; scene 11)
 - knows: Sendai 1991 and Keizo Muro: heard Ren's Sendai and Dr. Keizo Muro report in Yaga's office; tasked by Yaga to trace the yellow hospital-stock artisan tag off-book along the Kawasaki-Shinagawa rail corridor (since 2006-04-10 19:35; scene 14)
 - knows: Kawasaki Freight Depot and Reiji Kujo: traced the yellow triage stock to a medical printer near Kawasaki Freight Depot, recognized former coworker Reiji Kujo's handwriting on the delivery slip, and spotted scrubbed residuals plus a heavy-set lookout on the depot dock at noon April 14 (since 2006-04-14 12:00; scene 33)
-- location: Tokyo-Kawasaki corridor (completed April 21 dusk check on Kawasaki Freight Depot) (since 2006-04-21 18:30; scene 42)
 - knows: Kawasaki van sighting: spotted a dark van backing into Kawasaki Freight Depot's south switching shed at dusk April 21, saw the Shinagawa woman carrying a steel case inside with the heavy-set lookout, and read fresh scrubbed barrier residue around the shed yard; reported to Masamichi Yaga (since 2006-04-21 18:30; scene 42)
+- knows: Kawasaki Freight Depot layout: scouted Kawasaki Freight Depot Saturday night April 22 and drove Ren and Yaga to the south switching yard Sunday April 23: confirmed zero Sunday civilians, half-loaded van, Reiji Kujo, Shinagawa woman, shaved-head lookout rolling white chalk on catwalk, three buried ward stakes along front gravel gate, and eastern drainage canal; ready to drop an 80-meter Curtain from behind the north boxcars (since 2006-04-23 16:50; scene 44)
+- location: Behind north freight boxcars overlooking Kawasaki Freight Depot, south switching yard (since 2006-04-23 16:46; scene 44)
 
 ## Yu Haibara
 
