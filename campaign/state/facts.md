@@ -79,6 +79,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - has: dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone; no weapon or cursed tool yet (since 2006-04-10 19:31; scene 14)
 - knows: Dr. Keizo Muro's history: Masamichi Yaga told him Dr. Keizo Muro was a jujutsu physician expelled from Kyoto in the late 1980s for unauthorized nerve experiments on cursed-energy pathways; Yaga is keeping Muro off HQ logs to shield Ren from the elders while Morimoto quietly traces the yellow tag along the Kawasaki-Shinagawa corridor (since 2006-04-10 19:35; scene 14)
 - knows: Gojo's Six Eyes read: Satoru Gojo confirmed zero possession or second soul, read an Edo-era phase grain matching sealed storehouse relics on his electrical trait ("an old stamp on fresh clay"), and noted his shut technique looks like a one-way fuse; Suguru Geto mentioned his own non-sorcerer background and offered to help drill CE control tomorrow after class (since 2006-04-10 19:44; scene 15)
+- knows: binding-vow principles: Suguru Geto and Satoru Gojo explained that self-imposed binding vows price by real cost rather than dramatic wording and move debt rather than erasing physics; surviving a flesh-to-CE technique requires narrowing transformed scope with heavy real trade-offs, pairing with RCT once earned, or checking third-floor library and Kyoto archives, with Shoko nearby for any live test (since 2006-04-10 19:48; scene 16)
 
 ## Rules
 
@@ -92,6 +93,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - abilities: Six Eyes, manual Infinity, Blue; no RCT, no Red, no Hollow Purple, no automatic Infinity yet (since 2006-04-10 08:45; setup)
 - location: Tokyo Jujutsu High second-year lounge (since 2006-04-10 19:23; scene 12)
 - knows: Ren Saito's cursed energy: Six Eyes read Ren up close: 100 percent Ren's own with zero possession, yet his electrical trait carries an Edo-era relic phase grain ("old stamp on fresh clay") and his shut innate technique has a one-way fatal structure (since 2006-04-10 19:44; scene 15)
+- knows: Ren Saito's plans: knows Ren is hunting a lead on his origin and plans to use binding vows on his fatal technique; pointed him to third-floor library and Kyoto vow records and warned him not to test without Shoko nearby (since 2006-04-10 19:48; scene 16)
 
 ## Shoko Ieiri
 
@@ -109,6 +111,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - innate technique: Cursed Spirit Manipulation (since 2006-04-10 08:45; setup)
 - location: Tokyo Jujutsu High second-year lounge (since 2006-04-10 19:23; scene 12)
 - knows: Ren Saito's cursed energy: heard Gojo's Six Eyes read of Ren's Edo-era phase grain and one-way fatal technique structure (zero possession); offered to help Ren train CE fundamentals after class tomorrow (since 2006-04-10 19:44; scene 15)
+- knows: Ren Saito's plans: scheduled 16:00 CE control training tomorrow in the rear yard; knows Ren is hunting a lead on his origin and intends to use binding vows to survive his fatal technique (since 2006-04-10 19:48; scene 16)
 
 ## Suzu Kadowaki
 

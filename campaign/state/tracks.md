@@ -1,6 +1,6 @@
 # Off-screen tracks and clocks
 
-**Board clock:** Monday, April 10, 2006, 19:44 JST.
+**Board clock:** Monday, April 10, 2006, 19:48 JST.
 
 When time moves, advance every track whose next beat falls at or before the current clock.
 
@@ -20,6 +20,7 @@ When time moves, advance every track whose next beat falls at or before the curr
 - **Clock:**
   - ~~`2006-04-10 18:13`: Hotaru Nishi makes first visual/vocal contact with Ren Saito inside the Shinagawa Curtain.~~ (Done; escaped at 18:16 after confirming Sample 04 and dropping one yellow Triage Tag.)
   - `2006-04-10 20:00`: Hotaru Nishi reaches the Kawasaki freight-yard workshop and briefs Reiji Kujo and Gaku Oda on Sample 04's sharp read of Triage Tag and Tokyo High squad response.
+  - `2006-04-11 16:00`: Suguru Geto scheduled CE control training with Ren Saito in the rear yard after classes.
   - `2006-04-20 to 2006-05-15`: Reiji Kujo decides whether to escalate surveillance or arrange a controlled meet/trap at Kawasaki Freight Depot (Arc 1 climax).
 
 ## 3. Kyoto Joint Training & Osaka Black-Market Auction (Arc 2) [GM-ONLY]
