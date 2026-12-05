@@ -13,7 +13,7 @@
 ## Technique and CE Trait
 
 - **Cursed Energy Trait:** Hajime Kashimo's exact **electrified cursed energy** (`campaign/technique.md`). Always active on reinforcement; delivers biting contact shock; natural high resistance to electricity; vulnerable to rapid CE bleed when submerged in water.
-- **Innate Technique:** Strict canon **Mythic Beast Amber (Genju Kohaku)** (`campaign/technique.md`). Known instinctively as a one-shot lethal transformation; never activated. Player plans to eventually research binding vows in play to work around parts of its fatal cost.
+- **Innate Technique:** Strict canon **Mythic Beast Amber (Genju Kohaku)** (`campaign/technique.md`). Known instinctively as a one-shot lethal transformation; never activated. Active vow **BV-01** (`campaign/state/vows.md`) irreversibly seals 15% of Ren's fixed pool strictly for MBA's Cursed Technique Reversal to automate full-body reconstruction once RCT and the reversal circuit are unlocked.
 - **Mastered applications at Turn 1 (late-awakened rookie):**
   - Basic CE reinforcement with electrified contact shock (idle leakage steadied after morning containment drills; still rough under heavy combat strain).
   - Natural electrical resistance.
@@ -30,7 +30,7 @@
 | Perception | 35 | (+1 from reading charge accumulation plate-by-plate between himself and moving targets on April 11) |
 | Learning Rate | 95 | Higuruma-caliber STEM intellect and explosive combat-adaptation upside |
 
-- **Pool:** `large` (winded; drained after 2h morning dojo sparring against Haibara and 1h moving-target charge-separation drill with Geto).
+- **Pool:** `large` (**85% usable forever** due to irreversible **BV-01** 15% seal for MBA Reversal; currently `winded` after 2h morning dojo sparring against Haibara, 1h moving-target drill with Geto, and the immediate reserve drop of sealing 15%).
 - **Grade (on paper):** Grade 3 incoming first-year (late-awakened).
 - **Black Flash count:** 0.
 
@@ -49,3 +49,4 @@
 - 2006-04-11 (10:00-12:00): Two-hour dojo session sparring Yu Haibara's Steam Sorcery (*Jōki Juhō*). Met pressurized bursts with denser contact shocks and clustered positive charge onto Haibara's padded left shoulder, snapping a ~50 cm separated arc during Haibara's post-burst pause (still non-lethal/early stage). Output 31 -> 32, Control 29 -> 30.
 - 2006-04-11 (13:15-15:45): Library binding-vow research with Suzu Kadowaki on the third floor; logged 1894 Kyoto somatic-narrowing case and 1921 Tokyo forged conductive-tool sink case, plus spotted purged 1988 index card for Keizo Muro's missing treatise *"Prefrontal Boundaries and Self-Consuming Techniques"*.
 - 2006-04-11 (16:02-17:06): One-hour moving-target charge-separation drill with Suguru Geto against two Grade 3 runner curses in the rear yard. Took a minor left-rib bruise (scuffing jacket) early while adjusting rhythm, then adopted Geto's pre-sorting method (one-way positive transfer while banking negative charge internally) and loosed his first ~2-meter homing charge-separation bolt onto a dodging runner after four clean landed strikes (Control 30 -> 32, Perception 34 -> 35, pool working -> winded). Asked Geto whether Cursed Technique Reversal could convert MBA's electrical state back into flesh; Geto confirmed the theory holds if Ren clears three hurdles (RCT/CTR unlock, positive energy shredding pure CE on a circuit slip, and keeping the brain intact with leftover CE). Afterward, Masamichi Yaga installed a workshop-built copper-wired cedar grounding post in the rear yard for Ren's discharge practice.
+- 2006-04-11 (17:11-17:13): Swore irreversible self-imposed binding vow **BV-01** in front of Masamichi Yaga, permanently sealing 15% of his fixed innate CE pool (85% usable forever) strictly for Mythic Beast Amber's Cursed Technique Reversal in exchange for ~4x-5x circuit efficiency and an automatic full-body deactivation Reversal trigger once he unlocks RCT and grasps the reversal pathway. Yaga told him to keep the vow off paper away from the Higher-Ups.
