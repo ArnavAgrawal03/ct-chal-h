@@ -1,42 +1,50 @@
 # Player character
 
-## Identity (pending Session 0)
+## Identity
 
-- **Name:** TBD in Session 0 (`campaign/character-creation.md`)
-- **Pronouns:** TBD in Session 0
-- **Age:** 15 (born early 1991 in Sendai; late-awakened in March 2006)
+- **Name:** Ren Saito (Japanese order: Saito Ren)
+- **Pronouns:** he/him
+- **Age:** 15 (born early 1991 in Sendai; raised in Yokohama; late-awakened March 18, 2006)
 - **Role:** First-year student, Tokyo Jujutsu High (Class of 2006)
-- **Appearance and demeanor:** TBD in Session 0
-- **Upbringing:** Raised as an ordinary non-sorcerer teenager until a sudden electrical/cursed shock in March 2006 awakened their cursed energy and drew Masamichi Yaga to recruit them.
+- **Appearance and demeanor:** Regular, lean, athletic 15-year-old Japanese boy with neat short dark hair, steady dark-brown eyes, and a calm, analytical bearing. Wears the standard dark navy Tokyo Jujutsu High uniform jacket customized with cobalt-blue trim along the collar and cuffs, dark trousers, and sturdy dark trainers.
+- **Upbringing:** Born in Sendai in early 1991 before his family moved to Yokohama for his father's civil engineering work; knows Sendai only as a line on his birth certificate. Grew up an ordinary non-sorcerer teenager with Higuruma-caliber STEM intellect (physics, mathematics, electronics tinkering) paired with strong all-around athletics and years of practical mixed martial arts training at a neighborhood Yokohama gym (boxing/kickboxing, clinch work, takedown defense).
+- **Awakening (March 18, 2006):** Walking home from his MMA gym during a late-winter squall, a stray curse lurking near a downed Yokohama utility pole knocked him into a live 6,600-volt feeder line on flooded underpass steps. Instead of killing him, the jolt blew open his insulated cursed energy pathways, knocked out every streetlight down two blocks with blue-white static, and let him beat the scorched curse apart bare-handed. Masamichi Yaga scouted him the next morning; Ren enrolled to understand the real physics of this world before it killed him.
 
 ## Technique and CE Trait
 
 - **Cursed Energy Trait:** Hajime Kashimo's exact **electrified cursed energy** (`campaign/technique.md`). Always active on reinforcement; delivers biting contact shock; natural high resistance to electricity; vulnerable to rapid CE bleed when submerged in water.
 - **Innate Technique:** Strict canon **Mythic Beast Amber (Genju Kohaku)** (`campaign/technique.md`). Known instinctively as a one-shot lethal transformation; never activated. Player plans to eventually research binding vows in play to work around parts of its fatal cost.
 - **Mastered applications at Turn 1 (late-awakened rookie):**
-  - Basic CE reinforcement with rough electrified contact shock (output leaks slightly when keyed up).
+  - Basic CE reinforcement with electrified contact shock (idle leakage steadied after morning containment drills; still rough under heavy combat strain).
   - Natural electrical resistance.
-  - **Not yet learned:** Deliberate charge separation / sure-hit lightning discharge, conductive weapon return-bolt, underwater CE leak suppression, saltwater electrolysis, Hollow Wicker Basket / Simple Domain, RCT, Domain Expansion.
+  - **Experimental / early progress:** After sparring Haibara's Steam Sorcery on April 11, landed his first intentional ~50 cm separated arc onto a moving sparring opponent after clustering strikes on one shoulder and catching a brief recovery pause; still short-range, weak (stung/scratched pad), and far from combat-speed sure-hit lightning.
+  - **Not yet learned:** True charge separation / sure-hit lightning discharge, conductive weapon return-bolt, underwater CE leak suppression, saltwater electrolysis, Hollow Wicker Basket / Simple Domain, RCT, Domain Expansion.
 
-## Benchmarks (hidden; anchored to `campaign/canon/power-benchmarks.md`, finalized in Session 0)
+## Benchmarks (hidden; anchored to `campaign/canon/power-benchmarks.md`)
 
 | Stat | Value | Anchor / Notes |
 |---|---|---|
-| Physical | TBD (26-38) | Set in Session 0 based on ordinary teen background |
-| Output | TBD (26-34) | Raw jagged surge from electrical trait; Grade 3 rookie band |
-| Control | TBD (22-30) | Explicitly rough on Day 1 (awakened weeks ago; static leaks) |
-| Perception | TBD (26-34) | Sharp raw instincts and static-tingle awareness |
-| Learning Rate | TBD (90-95) | Explosive combat-adaptation and study upside |
+| Physical | 36 | Strong teen athlete with seasoned MMA striking, clinch, and footwork; high rookie band |
+| Output | 32 | (+1 from pushing denser current against Haibara's Steam Sorcery in April 11 morning dojo spar) |
+| Control | 30 | (+1 from clustering charge on a moving target and firing first ~50 cm spar arc on April 11) |
+| Perception | 34 | (+1 from reading positive-charge density across canvas and Haibara's forearm pad) |
+| Learning Rate | 95 | Higuruma-caliber STEM intellect and explosive combat-adaptation upside |
 
-- **Pool:** `large` (fresh).
+- **Pool:** `large` (working; spent energy in 2h morning dojo sparring against Haibara, recovered slightly over lunch and library study).
 - **Grade (on paper):** Grade 3 incoming first-year (late-awakened).
 - **Black Flash count:** 0.
 
 ## Equipment and injuries
 
-- **Equipment:** Standard dark navy Tokyo Jujutsu High uniform (custom trim TBD in Session 0), 2006 folding flip phone (prone to static glitches when keyed up), starter conductive Grade 4 weapon or bare-handed choice TBD in Session 0.
-- **Injuries:** None (fresh).
+- **Equipment:** Dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone (prone to static glitches when keyed up), pocket notebook containing transcribed notes from the third-floor library's 1894 Kyoto somatic-vow log and 1921 Tokyo conductive cursed-tool log. Strictly bare-handed for now; intentionally declined starter tools from Yaga's rack because he wants to forge his own weapon or earn a rare cursed tool. (Bagged yellow Shinagawa tag left with Yaga and Morimoto for tracing.)
+- **Injuries:** None (fresh/healed).
 
 ## Progression log
 
-- 2006-04-10: Pre-Session 0 template initialized.
+- 2006-04-10: Session 0 finalized. Ren Saito enters Tokyo Jujutsu High (Class of 2006) as a late-awakened Grade 3 rookie.
+- 2006-04-10 (09:00-09:08): Five-minute light-contact spar with Yu Haibara. Contact shock consistently bit through peer guard; clinch pressure exposed rookie CE leakage/output drop. Felt first faint electrostatic cling on repeated strike points (early intuitive cue toward future charge separation).
+- 2006-04-10 (09:08-11:45): 2.5 hours of Yaga-coached containment drills and early polarity-cling testing on canvas cursed-corpse dummies. Control 25 -> 27, Perception 32 -> 33. Quieted idle cuff-static and triggered a clumsy, hand's-width (~10 cm) arc onto a stationary dummy after repeated strikes (early cue only, nowhere near sure-hit lightning).
+- 2006-04-10 (13:50-16:45): Nearly three hours of afternoon dojo localization drills refining charge clustering on the dummy and testing cling on Haibara's forearm pad. Control 27 -> 28, Perception 33 -> 34. Sharpened the stationary arc to roughly 30 cm with a clean snap, still strictly non-combat and far from sure-hit lightning.
+- 2006-04-10 (18:10-18:16): First live mission at Shinagawa Railway Substation. Caught live high-voltage cables bare-handed to shield Nanami and technicians, deduced and destroyed Hotaru Nishi's White/Black anchor link, drove her off while snatching a dropped yellow tag, and pushed strike-CE synchronization to the razor's edge (missed Black Flash by a hair, rolled 0.0827 vs 0.08) to land a clean concentrated jaw-breaker saving Haibara before Nanami decapitated the Semi-Grade 2 Breaker-Leech. Control 28 -> 29, Output 30 -> 31.
+- 2006-04-11 (10:00-12:00): Two-hour dojo session sparring Yu Haibara's Steam Sorcery (*Jōki Juhō*). Met pressurized bursts with denser contact shocks and clustered positive charge onto Haibara's padded left shoulder, snapping a ~50 cm separated arc during Haibara's post-burst pause (still non-lethal/early stage). Output 31 -> 32, Control 29 -> 30.
+- 2006-04-11 (13:15-15:45): Library binding-vow research with Suzu Kadowaki on the third floor; logged 1894 Kyoto somatic-narrowing case and 1921 Tokyo forged conductive-tool sink case, plus spotted purged 1988 index card for Keizo Muro's missing treatise *"Prefrontal Boundaries and Self-Consuming Techniques"*.

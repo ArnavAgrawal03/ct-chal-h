@@ -2,7 +2,7 @@
 
 ## Tokyo Jujutsu High (Class of 2006 & Staff)
 
-- **Player Character (15):** Late-awakened first-year; electrified CE trait + strict Mythic Beast Amber. (`campaign/state/player.md`)
+- **Ren Saito (15):** Late-awakened first-year from Yokohama; STEM prodigy and MMA fighter; electrified CE trait + strict Mythic Beast Amber; bare-handed. (`campaign/state/player.md`)
 - **Kento Nanami (15, turns 16 Jul 3):** First-year classmate. Dry, methodical tactician; technique: *Ratio Technique (7:3)*. (`campaign/characters/kento-nanami.md`)
 - **Yu Haibara (15):** First-year classmate. Warm, sturdy brawler; strong raw reinforcement. (`campaign/characters/yu-haibara.md`)
 - **Suzu Kadowaki (15):** First-year classmate. Thrifty, sharp-tongued Nagano artisan's daughter; technique: *Margin Call*. (`campaign/characters/suzu-kadowaki.md`)

@@ -25,4 +25,4 @@ Sample voice:
 
 ## Log
 
-- 2006-04-10: Stationed at The Ledger's Kawasaki freight-yard workshop on standby for Reiji Kujo and Hotaru Nishi.
+- 2006-04-10: Stationed at The Ledger's Kawasaki freight-yard workshop on standby for Reiji Kujo and Hotaru Nishi. At 20:00, heard Hotaru's debrief on Ren Saito breaking her anchor tags at Shinagawa and took watch over Kawasaki Freight Depot while Reiji waits on the Kansai broker payout.

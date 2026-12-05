@@ -24,4 +24,5 @@ Sample voice:
 
 ## Log
 
-- 2006-04-10: Starting second year at Tokyo Jujutsu High, already assigned infirmary and intake duties alongside regular classes.
+- 2006-04-10 (afternoon): Ran 13:30 intake medicals for Class of 2006, healed Ren Saito's rib bruise with RCT, flagged sharp prefrontal conduction, and demonstrated raw positive energy when Ren asked (explaining the multiplication rule alongside her "fwoo, then hyoi" shorthand).
+- 2006-04-10 (evening): Healed Haibara's forearm/chest and Ren's palms/shin after Shinagawa (19:16-19:19). Ran her deep prefrontal scan on Ren and found a contact-like hairline scar across his prefrontal sulcus. When Ren told her about `"Sendai, spring ninety-one"` and a dead clinic file, she linked the scar to innate-technique placement and an infant imprint, locked the scan in her desk drawer away from HQ elders, and advised him to call his parents tonight.

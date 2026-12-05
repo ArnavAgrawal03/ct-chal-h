@@ -1,12 +1,9 @@
 # Current state
 
-- **Date and time:** Monday, April 10, 2006, 08:45 JST (Pre-Session 0; Scene 1 begins immediately after Session 0).
-- **Location:** Tokyo Jujutsu High courtyard, western Tokyo mountains. Clear spring morning air, cherry petals scattered along the stone steps.
-- **Status:** Awaiting Session 0 character creation (`campaign/character-creation.md`). Once settled, Scene 1 opens directly in the courtyard with Tokyo Class of 2006 (**Kento Nanami**, **Yu Haibara**, **Suzu Kadowaki**), a brief brush with second-years **Satoru Gojo** and **Suguru Geto**, and **Masamichi Yaga** assigning their immediate afternoon-to-evening sweep at the **Shinagawa Railway Substation & Platform Annex** with auxiliary manager **Takeshi Morimoto**.
+- **Date and time:** Tuesday, April 11, 2006, 16:00 JST.
+- **Location:** Tokyo Jujutsu High rear training yard. Sunlit gravel clearing bordered by tall cedars and wooden striking dummies behind the dojo hall.
+- **Status:** Ren completed morning homeroom theory (where Masamichi Yaga quietly stitched a stuffed cursed corpse before class) and two hours of dojo sparring (10:00-12:00) against Yu Haibara's **Steam Sorcery (*Jōki Juhō*)**, pushing denser output to meet Haibara's pressurized ~40-second bursts and snapping his first intentional ~50 cm separated arc onto Haibara's padded shoulder during a post-burst pause (Output 31->32, Control 29->30). After lunch, Ren and Suzu Kadowaki searched the third-floor library stacks (13:15-15:45), transcribing two historical vow frameworks into a pocket notebook (1894 Kyoto somatic scope narrowing below the wrist with combat penalties; 1921 Tokyo personally forged conductive cursed-tool load sharing) and spotting a purged 1988 index card for **Dr. Keizo Muro's** missing Kyoto treatise *"Prefrontal Boundaries and Self-Consuming Techniques"*. Ren arrived in the rear training yard right at 16:00, where **Suguru Geto** (sleeves rolled up, two small curses orbiting his knuckles) just asked what Ren wants to sharpen first: holding his spark steady under grapple pressure or cutting down the setup on his charge-separation arc.
 - **Present:**
-  - Player character (pending Session 0).
-  - **Kento Nanami (15):** Waiting neatly by the courtyard steps, checking his wristwatch.
-  - **Yu Haibara (15):** Grinning, carrying a convenience-store bag of pastries.
-  - **Suzu Kadowaki (15):** Sitting on the low stone wall counting barrier talisman slips with her brass tally counter.
-  - **Satoru Gojo (16) & Suguru Geto (16):** Walking past from the upper steps arguing over skipping a Curtain; **Shoko Ieiri (16)** leaning near the infirmary porch.
-  - **Masamichi Yaga:** Approaching from the main hall with a dispatch clipboard for the first-years.
+  - **Ren Saito (15):** Standing on the gravel in his cobalt-trimmed uniform with his pocket notebook of vow notes, uninjured, CE pool working.
+  - **Suguru Geto (16):** Standing across the clearing with uniform sleeves rolled to his forearms and two tiny wispy curses circling his right hand, ready to train Ren 1-on-1.
+  - *(Around campus: **Kento Nanami**, **Yu Haibara**, and **Suzu Kadowaki** in afternoon drills/dorms; **Masamichi Yaga** in his office; **Shoko Ieiri** in the infirmary. Off-campus along the Tokyo-Kawasaki rail corridor: **Takeshi Morimoto**, tracing the yellow tag.)*

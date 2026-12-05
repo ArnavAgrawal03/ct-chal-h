@@ -28,4 +28,7 @@ Sample voice:
 
 ## Log
 
-- 2006-04-10: Enrolled as a Tokyo Jujutsu High first-year alongside Kento Nanami, Yu Haibara, and the player character.
+- 2006-04-10 (morning): Enrolled in Class of 2006 alongside Nanami, Haibara, and Ren Saito. Warned Ren to keep stray static off her paper wards, briefed the class on Margin Call's speed burst and freeze debt, told Ren to keep his lethal technique off and offered to check library binding-vow texts later, diagnosed his clinch leakage after his spar with Haibara, drilled Margin Call cover rolls, pointed Ren to the library's third-floor stacks over lunch, and completed 13:30 medical intake with Shoko Ieiri.
+- 2006-04-10 (afternoon): Waterproofed her paper wards, ran baton drills, and rode with Morimoto to Shinagawa Railway Substation (18:05).
+- 2006-04-10 (evening): Covered rear flank under the 18:10 Curtain, spotted the woman in scrubs (Hotaru Nishi), used a 2-second Margin Call burst and freeze to haul both freed technicians up the stairs, identified Hotaru's tags as artisan anchor slips, helped drive Hotaru onto the rail tracks, and distracted the Breaker-Leech's eyes so Ren and Nanami could save Haibara and finish it. Vented on the drive back about Kyoto clan favoritism and paying off her parents' Nagano workshop fees, checked clear with Shoko, and over dinner thanked Ren for pulling the live voltage off the stairs before she froze.
+- 2006-04-11 (morning/afternoon): Unlocked the third-floor library stacks for Ren after lunch (13:15-15:45), helped pull the 1894 Kyoto somatic-vow log and 1921 Tokyo conductive cursed-tool log, and spotted the purged 1988 Kyoto index card for Keizo Muro's missing treatise without prying.

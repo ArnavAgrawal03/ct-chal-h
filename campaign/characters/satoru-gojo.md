@@ -27,4 +27,4 @@ Sample voice:
 
 ## Log
 
-- 2006-04-10: Starting second year at Tokyo Jujutsu High alongside Suguru Geto and Shoko Ieiri under Masamichi Yaga.
+- 2006-04-10: Starting second year at Tokyo Jujutsu High alongside Suguru Geto and Shoko Ieiri under Masamichi Yaga. Crossed paths with the first-years in the courtyard, remarked that Ren Saito's electrical spark read strangely antique to his Six Eyes, and got punched on the head by Yaga for skipping a Curtain in Shinjuku. That evening (19:40-19:44), played MomoTetsu with Geto in the second-year lounge when Ren visited; inspected Ren up close with his Six Eyes and told him there is zero possession, yet his electrical trait has an Edo-era storehouse relic phase grain ("old stamp on fresh clay") and his shut technique reads like a one-way fuse. Explained binding-vow physics to Ren (vows move the bill rather than erasing physics; suggested shrinking the transformed zone with real restrictions, pairing with RCT once learned, or checking third-floor library and Kyoto archives, and warned him never to test without Shoko nearby).
