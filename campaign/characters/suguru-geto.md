@@ -28,4 +28,4 @@ Sample voice:
 
 ## Log
 
-- 2006-04-10: Starting second year at Tokyo Jujutsu High alongside Satoru Gojo and Shoko Ieiri. Introduced himself and Gojo to Ren Saito in the courtyard and wished the first-years luck on their Shinagawa dispatch. That evening (19:40), paused his MomoTetsu game with Gojo in the second-year lounge to welcome Ren in and check that Shoko patched him up.
+- 2006-04-10: Starting second year at Tokyo Jujutsu High alongside Satoru Gojo and Shoko Ieiri. Introduced himself and Gojo to Ren Saito in the courtyard and wished the first-years luck on their Shinagawa dispatch. That evening (19:40-19:44), welcomed Ren into the second-year lounge, heard Gojo's Six Eyes read of Ren's Edo-era phase grain and fatal one-way technique structure, mentioned his own non-sorcerer family background, and offered to help Ren drill CE fundamentals tomorrow after class.

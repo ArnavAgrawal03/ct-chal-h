@@ -1,10 +1,10 @@
 # Current state
 
-- **Date and time:** Monday, April 10, 2006, 19:40 JST.
+- **Date and time:** Monday, April 10, 2006, 19:44 JST.
 - **Location:** Tokyo Jujutsu High second-year lounge. Tatami room with a CRT television, game console, low table, and floor cushions.
-- **Status:** Ren gave Masamichi Yaga the bagged yellow tag and reported the Shinagawa intruder's `"Sendai, spring ninety-one"` clue alongside his mother's account of Muro Maternity Clinic, Dr. Keizo Muro, and the visitor with a forehead bandage (keeping Shoko's locked scan private). Yaga recognized Keizo Muro as a jujutsu physician expelled from Kyoto in the late 1980s for unauthorized nerve experiments on cursed-energy pathways, ordered Muro's name kept out of official HQ logs to keep the elders off Ren, told Ren not to leave campus alone for now, and tasked Takeshi Morimoto with quietly tracing the hospital-stock artisan tag along the Kawasaki-Shinagawa corridor. Ren then went to the second-year lounge, where Satoru Gojo (sunglasses pushed up, Six Eyes noticing Ren's tighter static) and Suguru Geto paused their MomoTetsu game to greet him.
+- **Status:** Ren confirmed Shoko patched him up, sat down with Satoru Gojo and Suguru Geto, and asked Gojo about his morning remark. Studying Ren directly with the Six Eyes, Gojo confirmed Ren's cursed energy is entirely his own (zero possession, zero second soul), yet his electrical trait carries an Edo-era phase grain like sealed relics in the Gojo clan storehouse ("an old stamp on fresh clay"), and his unactivated innate technique reads like a one-way fuse that destroys the user. Geto mentioned coming from a non-sorcerer family himself, offered to help Ren drill CE fundamentals tomorrow after class, and Gojo asked if Ren has figured out what caused the stamp or is still hunting.
 - **Present:**
-  - **Ren Saito (15):** Standing in the lounge doorway, uninjured, CE pool working.
-  - **Satoru Gojo (16):** Sprawled on a floor cushion with round sunglasses pushed up into his white hair, controller in hand, asking whether Ren wants a tip or came to ask about his morning remark.
-  - **Suguru Geto (16):** Cross-legged by the low table with a paused controller and noodle cup, inviting Ren in.
-  - *(In Yaga's office: **Masamichi Yaga** and **Takeshi Morimoto** examining the yellow tag and substation map. In the infirmary: **Shoko Ieiri**. In the dorms: **Kento Nanami**, **Yu Haibara**, and **Suzu Kadowaki**.)*
+  - **Ren Saito (15):** Seated on a floor cushion beside the low table with a canned green tea Geto slid over, uninjured, CE pool working.
+  - **Satoru Gojo (16):** Seated cross-legged across the table with sunglasses back over his nose, controller in hand, waiting on Ren's answer.
+  - **Suguru Geto (16):** Cross-legged beside Gojo, watching Ren steadily.
+  - *(In Yaga's office: **Masamichi Yaga** and **Takeshi Morimoto**. In the infirmary: **Shoko Ieiri**. In the dorms: **Kento Nanami**, **Yu Haibara**, and **Suzu Kadowaki**.)*
