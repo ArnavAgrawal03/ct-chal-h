@@ -38,10 +38,10 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - role: Homeroom teacher and Grade 1 sorcerer (not yet Principal) (since 2006-04-10 08:45; setup)
 - has: folded yellow hospital-triage artisan tag from Shinagawa (sealed in plastic sleeve) (since 2006-04-10 19:31; scene 14)
 - knows: Sendai 1991 and Keizo Muro: Ren told him about Sendai spring 1991, Zero-four, the childhood Polaroid, Muro Maternity Clinic, Dr. Keizo Muro, two infant deaths, and the visitor with a forehead bandage; Yaga kept Muro off HQ logs to protect Ren (does not know about Shoko's locked scan) (since 2006-04-10 19:35; scene 14)
-- location: Tokyo Jujutsu High rear training yard (since 2006-04-11 17:05; scene 20)
 - knows: Ren Saito's charge separation: watched the end of Ren's drill with Geto from the hall and installed a workshop-built copper-wired cedar grounding post in the rear yard for Ren's discharge practice (since 2006-04-11 17:06; scene 20)
 - knows: Ren Saito's innate technique: Ren told him his innate technique is named Mythic Beast Amber, converts his body into electricity, and proposed permanently sealing part of his CE pool to auto-trigger Cursed Technique Reversal on deactivation (since 2006-04-11 17:07; scene 21)
 - knows: Ren Saito's BV-01 vow: witnessed Ren Saito swear BV-01 (irreversible 15% CE pool seal strictly for MBA Reversal) in the rear yard; told Ren to keep the vow off paper away from the Higher-Ups (since 2006-04-11 17:13; scene 23)
+- location: Tokyo Jujutsu High workshop shed (since 2006-04-11 17:14; scene 24)
 
 ## Missing Rail Technicians (2)
 
@@ -79,11 +79,9 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Dr. Keizo Muro's history: Masamichi Yaga told him Dr. Keizo Muro was a jujutsu physician expelled from Kyoto in the late 1980s for unauthorized nerve experiments on cursed-energy pathways; Yaga is keeping Muro off HQ logs to shield Ren from the elders while Morimoto quietly traces the yellow tag along the Kawasaki-Shinagawa corridor (since 2006-04-10 19:35; scene 14)
 - knows: Gojo's Six Eyes read: Satoru Gojo confirmed zero possession or second soul, read an Edo-era phase grain matching sealed storehouse relics on his electrical trait ("an old stamp on fresh clay"), and noted his shut technique looks like a one-way fuse; Suguru Geto mentioned his own non-sorcerer background and offered to help drill CE control tomorrow after class (since 2006-04-10 19:44; scene 15)
 - knows: binding-vow principles: Suguru Geto and Satoru Gojo explained that self-imposed binding vows price by real cost rather than dramatic wording and move debt rather than erasing physics; surviving a flesh-to-CE technique requires narrowing transformed scope with heavy real trade-offs, pairing with RCT once earned, or checking third-floor library and Kyoto archives, with Shoko nearby for any live test (since 2006-04-10 19:48; scene 16)
-- location: Tokyo Jujutsu High rear training yard (since 2006-04-11 16:00; scene 18)
 - has: dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone, pocket notebook with third-floor library binding-vow notes; no weapon or cursed tool yet (since 2006-04-11 15:45; scene 18)
 - knows: Haibara's Steam Sorcery: sparred Yu Haibara using Steam Sorcery (Joki Juho) in the dojo: explosive physical speed and power bursts lasting ~40 seconds before poor efficiency drains him and leaves him hungry (since 2006-04-11 11:00; scene 18)
 - knows: library binding-vow cases and Muro monograph: found two historical vow leads in the third-floor library with Suzu (1894 Kyoto somatic narrowing below one wrist with combat penalty; 1921 Tokyo personally forged conductive cursed-tool load sharing) plus a purged 1988 index card for Keizo Muro's missing treatise "Prefrontal Boundaries and Self-Consuming Techniques" (since 2006-04-11 15:45; scene 18)
-- condition: minor bruise on left ribs (from Grade 3 runner tail slap during rear-yard drill) (since 2006-04-11 16:25; scene 20)
 - cursed energy trait: electrified cursed energy (pre-sorts polarity mid-combo like a one-way gate; unlocked early homing charge-separation discharge up to ~2 meters on a dodging target after 4-5 clean landed strikes, blasting a smoking divot into a Grade 3 curse's shell; still short-to-mid range and far below limb-shearing lethality) (since 2006-04-11 17:00; scene 20)
 - knows: Geto's charge-separation coaching: learned from Suguru Geto to split polarity before impact (depositing positive charge on contact while banking negative charge internally) instead of pausing afterward (since 2006-04-11 17:00; scene 20)
 - knows: Geto's CTR analysis: Suguru Geto confirmed Cursed Technique Reversal on MBA makes theoretical sense if death is a conversion consequence, but flagged three hurdles: learning RCT/CTR first, avoiding raw positive energy tearing through CE-converted flesh on a circuit slip, and keeping the brain intact with enough leftover CE to switch before running dry (since 2006-04-11 17:02; scene 20)
@@ -92,6 +90,9 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: pre-RCT vow pricing: Masamichi Yaga confirmed front-loading an irreversible CE-pool seal before unlocking RCT yields stronger efficiency (~3x-5x inside MBA's Reversal circuit) plus automatic deactivation triggering once RCT is earned, without linear 20-for-1 odds arbitrage: 10% covers partial rebuilds (tight for full body), while 20-25% can cover full-body Reversal. (since 2006-04-11 17:11; scene 22)
 - vow: BV-01 (MBA Reversal Seal): irreversibly sealed 15% of fixed CE pool (leaving 85% usable forever, zero unlock clause) strictly for Mythic Beast Amber's Cursed Technique Reversal; once RCT and the reversal circuit are learned, automatically flips to positive energy on Lapse deactivation at ~4x-5x circuit efficiency to reconstruct full body without manual focus (since 2006-04-11 17:12; scene 23)
 - cursed energy pool: large (85% usable forever after irreversible BV-01 15% seal; currently winded) (since 2006-04-11 17:12; scene 23)
+- location: Tokyo Jujutsu High infirmary (since 2006-04-11 17:17; scene 24)
+- condition: uninjured (since 2006-04-11 17:18; scene 24)
+- knows: Shoko's RCT physiology: Shoko Ieiri explained she learned positive energy by feel rather than formula, noted it heals living flesh/bone/organs and converts CE straight into blood while tearing apart pure-CE structures on contact, and offered to let Ren feel steady positive energy against his palm before dinner (since 2006-04-11 17:19; scene 24)
 
 ## Rules
 
@@ -118,6 +119,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Ren Saito's prefrontal scar: deep scan revealed a razor-clean contact-like hairline scar across Ren's prefrontal cursed-energy sulcus; no idea what caused it (since 2006-04-10 19:20; scene 11)
 - knows: Sendai 1991 clue: Ren told her the woman at Shinagawa said "Sendai, spring ninety-one" and mentioned a dead clinic file; Shoko linked it to his prefrontal scar as an infant imprint and locked his scan in her desk drawer away from Headquarters (since 2006-04-10 19:23; scene 12)
 - location: Tokyo Jujutsu High infirmary (since 2006-04-11 16:00; scene 18)
+- knows: Ren Saito's reserve gap: felt a clean walled-off slice missing from Ren Saito's cursed energy reserves while healing his bruised ribs and asked if he swore a binding vow and what his parents said about Sendai (since 2006-04-11 17:18; scene 24)
 
 ## Suguru Geto
 
