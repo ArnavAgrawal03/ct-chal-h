@@ -96,6 +96,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - location: Tokyo Jujutsu High lower cursed-tool annex (since 2006-04-12 13:15; scene 28)
 - cursed energy pool: large (85% usable forever after irreversible BV-01 15% seal; working) (since 2006-04-12 12:00; scene 28)
 - knows: lower cursed-tool annex and smiths: Masamichi Yaga unlocked the lower cursed-tool annex and opened the school stock ledger (warning Grade 2+ tools carry clan or Higher-Up strings) plus the independent metallurgy, soak-forging, and non-clan smith ledger (since 2006-04-12 13:20; scene 28)
+- knows: Yaga's cursed-tool assessment: Masamichi Yaga ruled out instant weapon-summoning without a storage technique/curse, endorsed either an articulated conductive chain/rod or forearm electromagnetic coil bracers launching iron pins charged on launch (needs CE-soaked cursed-steel alloy), and offered drafting paper, annex copper-iron blanks, and an independent Hachioji smith off clan books (since 2006-04-12 13:23; scene 29)
 
 ## Rules
 
@@ -104,6 +105,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - Mythic Beast Amber Reversal: theoretically possible to reverse flesh-to-CE back into flesh via Cursed Technique Reversal once RCT is unlocked, but untested and faces three real hurdles: unlocking RCT/CTR, preventing raw positive energy from destroying CE-converted flesh on a circuit slip, and keeping the brain intact with remaining CE to execute the switch (since 2006-04-11 17:02; scene 20)
 - Binding Vows and Unlearned RCT: A binding vow weighs real risk and irreversible sacrifice, so permanently and irreversibly sealing a substantial fraction of a fixed CE pool exclusively for MBA Reversal can buy an automatic deactivation trigger once RCT and CTR are known. However, a vow cannot conjure unlearned RCT from zero skill: until the user can generate positive energy, the sealed reserve cannot convert into positive energy on its own. (since 2006-04-11 17:09; scene 21)
 - Expected-Value Binding Vows: Front-loading an irreversible CE-pool seal pre-RCT strictly for MBA Reversal earns ~4x-5x efficiency inside that circuit plus automatic deactivation triggering once RCT and the reversal circuit are learned, without linear 1/p odds arbitrage: 10% covers partial rebuilds (tight for full body), 15% gives reliable full-body automatic Reversal headroom (only strained by extreme catastrophic structural loss), and 20% adds extra safety margin. (since 2006-04-11 17:12; scene 23)
+- Cursed-Tool Weapon Physics: Instant weapon-summoning needs a storage technique or storage curse (sealing talismans take a beat and burn paper). Articulated conductive chain/rods can lock rigid under electrified CE within fixed mass. Forearm electromagnetic coil bracers can fire iron pins charged on launch at Output-scaled speed (pre-charged slugs bleed CE fast; small pins hold partial positive charge stacks rather than replacing four full punches). (since 2006-04-12 13:23; scene 29)
 
 ## Satoru Gojo
 

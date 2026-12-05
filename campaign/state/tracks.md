@@ -1,6 +1,6 @@
 # Off-screen tracks and clocks
 
-**Board clock:** Wednesday, April 12, 2006, 13:20 JST.
+**Board clock:** Wednesday, April 12, 2006, 13:23 JST.
 
 When time moves, advance every track whose next beat falls at or before the current clock.
 
