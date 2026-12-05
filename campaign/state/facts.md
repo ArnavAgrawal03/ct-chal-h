@@ -30,7 +30,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - grade: Grade 3 incoming first-year (since 2006-04-10 08:45; setup)
 - innate technique: Ratio Technique (7:3) (since 2006-04-10 08:45; setup)
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
-- location: Tokyo Jujutsu High dormitory vending machines (since 2006-04-11 16:02; scene 19)
+- location: Tokyo Jujutsu High dormitories (since 2006-04-11 16:30; scene 20)
 
 ## Masamichi Yaga
 
@@ -39,7 +39,8 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
 - has: folded yellow hospital-triage artisan tag from Shinagawa (sealed in plastic sleeve) (since 2006-04-10 19:31; scene 14)
 - knows: Sendai 1991 and Keizo Muro: Ren told him about Sendai spring 1991, Zero-four, the childhood Polaroid, Muro Maternity Clinic, Dr. Keizo Muro, two infant deaths, and the visitor with a forehead bandage; Yaga kept Muro off HQ logs to protect Ren (does not know about Shoko's locked scan) (since 2006-04-10 19:35; scene 14)
-- location: Masamichi Yaga's office, main hall (since 2006-04-11 16:00; scene 18)
+- location: Tokyo Jujutsu High rear training yard (since 2006-04-11 17:05; scene 20)
+- knows: Ren Saito's charge separation: watched the end of Ren's drill with Geto from the hall and installed a workshop-built copper-wired cedar grounding post in the rear yard for Ren's discharge practice (since 2006-04-11 17:06; scene 20)
 
 ## Missing Rail Technicians (2)
 
@@ -70,7 +71,6 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: unknown woman's paper tags: saw the woman try to slap a yellow tag onto him bare-handed (his electrified forearm check charred it and shocked her knuckles), then watched her slap a white tag onto the steel pillar beside the curse and stick a black tag onto her own left parka sleeve while holding a fresh yellow tag (since 2006-04-10 18:14; scene 8)
 - knows: white and black tag link: frying the white paper tag on the steel pillar simultaneously dissolved the black tag on the woman's parka sleeve; Suzu recognized them as artisan anchor slips (since 2006-04-10 18:15; scene 9)
 - knows: substation bait pattern: Takeshi Morimoto felt a human sorcerer exit his Curtain's western edge onto the tracks and revealed two other minor substations in Ota and Meguro had sudden breaker curses over the last ten days (since 2006-04-10 18:22; scene 10)
-- condition: uninjured (since 2006-04-10 19:19; scene 11)
 - knows: prefrontal sulcus scar: Shoko Ieiri's deep scan found a razor-clean hairline scar across his prefrontal cursed-energy sulcus that looks contact-stamped from outside while his skull was still growing, unlike inherited sorcerer wiring (since 2006-04-10 19:20; scene 11)
 - knows: yellow tag craft: Takeshi Morimoto recognized the yellow tag as hospital triage stock pressed onto artisan binding paper and believes a paid retrieval crew baited Ota, Meguro, and Shinagawa substations (since 2006-04-10 18:24; scene 11)
 - knows: prefrontal technique imprint: Shoko confirmed innate techniques sit in the prefrontal cortex along his exact hairline scar, indicating an external cursed-energy imprint made while he was an infant in spring 1991; Shoko locked the scan in her drawer away from Headquarters (since 2006-04-10 19:23; scene 12)
@@ -79,16 +79,21 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Gojo's Six Eyes read: Satoru Gojo confirmed zero possession or second soul, read an Edo-era phase grain matching sealed storehouse relics on his electrical trait ("an old stamp on fresh clay"), and noted his shut technique looks like a one-way fuse; Suguru Geto mentioned his own non-sorcerer background and offered to help drill CE control tomorrow after class (since 2006-04-10 19:44; scene 15)
 - knows: binding-vow principles: Suguru Geto and Satoru Gojo explained that self-imposed binding vows price by real cost rather than dramatic wording and move debt rather than erasing physics; surviving a flesh-to-CE technique requires narrowing transformed scope with heavy real trade-offs, pairing with RCT once earned, or checking third-floor library and Kyoto archives, with Shoko nearby for any live test (since 2006-04-10 19:48; scene 16)
 - location: Tokyo Jujutsu High rear training yard (since 2006-04-11 16:00; scene 18)
-- cursed energy pool: large (working) (since 2006-04-11 12:00; scene 18)
-- cursed energy trait: electrified cursed energy (tamed idle static; denser output against heavy guards; triggered first ~50 cm separated arc onto moving sparring partner Haibara after clustering hits and catching a brief pause, still non-lethal and far from combat-speed sure-hit lightning) (since 2006-04-11 12:00; scene 18)
 - has: dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone, pocket notebook with third-floor library binding-vow notes; no weapon or cursed tool yet (since 2006-04-11 15:45; scene 18)
 - knows: Haibara's Steam Sorcery: sparred Yu Haibara using Steam Sorcery (Joki Juho) in the dojo: explosive physical speed and power bursts lasting ~40 seconds before poor efficiency drains him and leaves him hungry (since 2006-04-11 11:00; scene 18)
 - knows: library binding-vow cases and Muro monograph: found two historical vow leads in the third-floor library with Suzu (1894 Kyoto somatic narrowing below one wrist with combat penalty; 1921 Tokyo personally forged conductive cursed-tool load sharing) plus a purged 1988 index card for Keizo Muro's missing treatise "Prefrontal Boundaries and Self-Consuming Techniques" (since 2006-04-11 15:45; scene 18)
+- condition: minor bruise on left ribs (from Grade 3 runner tail slap during rear-yard drill) (since 2006-04-11 16:25; scene 20)
+- cursed energy pool: large (winded) (since 2006-04-11 17:00; scene 20)
+- cursed energy trait: electrified cursed energy (pre-sorts polarity mid-combo like a one-way gate; unlocked early homing charge-separation discharge up to ~2 meters on a dodging target after 4-5 clean landed strikes, blasting a smoking divot into a Grade 3 curse's shell; still short-to-mid range and far below limb-shearing lethality) (since 2006-04-11 17:00; scene 20)
+- knows: Geto's charge-separation coaching: learned from Suguru Geto to split polarity before impact (depositing positive charge on contact while banking negative charge internally) instead of pausing afterward (since 2006-04-11 17:00; scene 20)
+- knows: Geto's CTR analysis: Suguru Geto confirmed Cursed Technique Reversal on MBA makes theoretical sense if death is a conversion consequence, but flagged three hurdles: learning RCT/CTR first, avoiding raw positive energy tearing through CE-converted flesh on a circuit slip, and keeping the brain intact with enough leftover CE to switch before running dry (since 2006-04-11 17:02; scene 20)
+- knows: Yaga's copper grounding post: Masamichi Yaga built a copper-wired cedar striking post grounded into the rear yard dirt so Ren can test electrical arcs safely; Morimoto has not called back yet on the yellow tag (since 2006-04-11 17:06; scene 20)
 
 ## Rules
 
 - Mythic Beast Amber: Strict canon one-shot lethal transformation; flesh crumbles and user dies when it ends unless earned binding-vow workarounds are developed in play (since 2006-04-10 08:45; setup)
 - Electrified CE Trait: Exact Hajime Kashimo trait always active on reinforcement; charge-separation sure-hit lightning and underwater CE suppression must be trained from rookie start (since 2006-04-10 08:45; setup)
+- Mythic Beast Amber Reversal: theoretically possible to reverse flesh-to-CE back into flesh via Cursed Technique Reversal once RCT is unlocked, but untested and faces three real hurdles: unlocking RCT/CTR, preventing raw positive energy from destroying CE-converted flesh on a circuit slip, and keeping the brain intact with remaining CE to execute the switch (since 2006-04-11 17:02; scene 20)
 
 ## Satoru Gojo
 
@@ -115,8 +120,10 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - innate technique: Cursed Spirit Manipulation (since 2006-04-10 08:45; setup)
 - knows: Ren Saito's cursed energy: heard Gojo's Six Eyes read of Ren's Edo-era phase grain and one-way fatal technique structure (zero possession); offered to help Ren train CE fundamentals after class tomorrow (since 2006-04-10 19:44; scene 15)
 - knows: Ren Saito's plans: scheduled 16:00 CE control training tomorrow in the rear yard; knows Ren is hunting a lead on his origin and intends to use binding vows to survive his fatal technique (since 2006-04-10 19:48; scene 16)
-- location: Tokyo Jujutsu High rear training yard (since 2006-04-11 16:00; scene 18)
 - knows: Ren Saito's training progress: heard from Masamichi Yaga about Ren's clinch CE leakage, his separated arc from morning sparring, and the filed Shinagawa report (unverified Grade 2) (since 2006-04-11 16:00; scene 19)
+- knows: Ren Saito's charge separation: coached Ren Saito for an hour against two Grade 3 runner curses and saw him land his first ~2-meter homing charge-separation bolt on a dodging target after four clean strikes (since 2006-04-11 17:00; scene 20)
+- knows: Ren Saito's CTR hypothesis: Ren asked whether Cursed Technique Reversal could convert MBA's electrical state back into flesh since death is a conversion consequence rather than a condition; Geto confirmed it holds in theory and flagged three hurdles (RCT unlock, positive energy destroying pure CE if the circuit slips, and keeping the brain intact with leftover CE) (since 2006-04-11 17:02; scene 20)
+- location: Tokyo Jujutsu High basketball court (since 2006-04-11 17:03; scene 20)
 
 ## Suzu Kadowaki
 
@@ -143,4 +150,4 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
 - condition: uninjured (since 2006-04-10 19:17; scene 11)
 - innate technique: Steam Sorcery (Joki Juho) - boils CE internally like a steam engine for explosive physical bursts; poor efficiency drains reserves fast and causes intense hunger (since 2006-04-10 08:45; scene 11)
-- location: Tokyo Jujutsu High dormitory vending machines (since 2006-04-11 16:02; scene 19)
+- location: Tokyo Jujutsu High dormitories (since 2006-04-11 16:30; scene 20)

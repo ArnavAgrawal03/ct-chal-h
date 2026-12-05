@@ -1,14 +1,14 @@
 # Off-screen tracks and clocks
 
-**Board clock:** Tuesday, April 11, 2006, 16:02 JST.
+**Board clock:** Tuesday, April 11, 2006, 17:06 JST.
 
 When time moves, advance every track whose next beat falls at or before the current clock.
 
 ## 1. Campus Schedule & Morimoto's Tag Trace (April 11+, 2006)
-- **Status:** Shinagawa sweep completed April 10 (Breaker-Leech exorcised, both rail technicians rescued). Masamichi Yaga filed Shinagawa as an unverified Grade 2 and unidentified trespasser to shield Ren from the elders while Takeshi Morimoto quietly traces the hospital-stock artisan yellow tag along the Kawasaki-Shinagawa rail corridor. Ren is in the rear training yard starting his CE control session with Suguru Geto.
+- **Status:** Shinagawa sweep completed April 10 (Breaker-Leech exorcised, both rail technicians rescued). Masamichi Yaga filed Shinagawa as an unverified Grade 2 and unidentified trespasser to shield Ren from the elders while Takeshi Morimoto quietly traces the hospital-stock artisan yellow tag along the Kawasaki-Shinagawa rail corridor. Ren finished his 1-hour charge-separation drill with Suguru Geto (unlocking an early ~2-meter homing bolt off 4-5 hits) and Yaga just installed a custom copper-wired cedar grounding post in the rear yard for Ren's future discharge practice.
 - **Clock:**
   - ~~`2006-04-11 08:30`: Homeroom theory and morning dojo drills under Masamichi Yaga (until 12:00).~~ (Done)
-  - `2006-04-11 16:00`: Suguru Geto 1-on-1 CE control training with Ren Saito in the rear yard (in progress; owes Gojo a basketball rematch to 21 before dinner).
+  - ~~`2006-04-11 16:00`: Suguru Geto 1-on-1 CE control training with Ren Saito in the rear yard.~~ (Done at 17:03; Geto headed to play basketball with Gojo before dinner)
   - `2006-04-11 evening (after dinner)`: Suguru Geto catches a late train to Chiba to subdue and absorb a Grade 2 curse nesting under a highway overpass for his stock.
   - `2006-04-14`: Expected earliest callback from Takeshi Morimoto on his off-book trace of the hospital-stock artisan yellow tag near Kawasaki.
 
