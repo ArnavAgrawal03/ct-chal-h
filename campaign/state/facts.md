@@ -93,6 +93,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - location: Tokyo Jujutsu High infirmary (since 2006-04-11 17:17; scene 24)
 - condition: uninjured (since 2006-04-11 17:18; scene 24)
 - knows: Shoko's RCT physiology: Shoko Ieiri explained she learned positive energy by feel rather than formula, noted it heals living flesh/bone/organs and converts CE straight into blood while tearing apart pure-CE structures on contact, and offered to let Ren feel steady positive energy against his palm before dinner (since 2006-04-11 17:19; scene 24)
+- knows: positive-energy sensory baseline: felt Shoko Ieiri cycle negative energy into steady positive energy palm-to-palm for 15 minutes; logged the smooth, static-flattening feel of positive energy as a sensory reference while his own two inversion attempts stayed negative and sparked (since 2006-04-11 17:35; scene 25)
 
 ## Rules
 
@@ -120,6 +121,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Sendai 1991 clue: Ren told her the woman at Shinagawa said "Sendai, spring ninety-one" and mentioned a dead clinic file; Shoko linked it to his prefrontal scar as an infant imprint and locked his scan in her desk drawer away from Headquarters (since 2006-04-10 19:23; scene 12)
 - location: Tokyo Jujutsu High infirmary (since 2006-04-11 16:00; scene 18)
 - knows: Ren Saito's reserve gap: felt a clean walled-off slice missing from Ren Saito's cursed energy reserves while healing his bruised ribs and asked if he swore a binding vow and what his parents said about Sendai (since 2006-04-11 17:18; scene 24)
+- knows: Muro Maternity Clinic (1991): Ren told her what his mother said about Muro Maternity Clinic in Sendai, Dr. Keizo Muro, two newborn deaths, his fever after a checkup, and the visitor with a forehead bandage; she noted it in her pocket notebook and kept his scan locked away from HQ elders (does not know BV-01 terms or Muro's Kyoto expulsion) (since 2006-04-11 17:20; scene 25)
 
 ## Suguru Geto
 
