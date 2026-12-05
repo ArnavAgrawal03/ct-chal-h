@@ -108,10 +108,11 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - has: dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone, pocket notebook (including copied Nagano sheet 3 anchor-pin ratios), barrier primer and chalk, forearm railgun blueprint (soaked blanks with Tetsuo Arai in Hachioji, ready ~April 22-26); paid Suzu 400 yen postage and left original Nagano envelope with her for safekeeping (since 2006-04-19 16:25; scene 36)
 - knows: Nagano sheet 3 barrier folds: copied sheet 3 of Suzu's father's Nagano diagrams: a triple-nested cylindrical barrier anchored by 4 outer iron pins can stretch a 30 cm outer tube to ~3x straight internal length without overloading the caster, though if even one outer pin cracks or loses current mid-shot the interior fold snaps shut (since 2006-04-19 16:20; scene 36)
 - knows: Black Flash and the zone: landed his first Black Flash against Slag-Kiln at Kawaguchi steel mill and entered the zone (~120% performance, CE flow effortless) (since 2006-04-19 17:28:12; scene 37)
-- location: Abandoned Kawaguchi steel mill, exterior service road beside sedan (since 2006-04-19 17:31; scene 39)
-- condition: minor molten-slag burn across outer left forearm (sleeve scorched) and searing red-hot chain burn/gash across outer right lower shin/ankle (trouser cuff torn; stings and limps slightly, needs Shoko's RCT) (since 2006-04-19 17:29; scene 39)
 - cursed energy trait: electrified cursed energy (combat zone faded after Kawaguchi fight, permanent Black Flash understanding retained; reliably lands 3-hit ~4-meter homing bolts strong enough to shear a damaged Semi-Grade 1 limb; Peripheral Nerve Priming learned; in-zone RCT attempt felt the cool inversion hinge before snapping back negative, still no RCT) (since 2006-04-19 17:33; scene 39)
 - black flashes: 1 (first Black Flash landed on Slag-Kiln at Kawaguchi steel mill; combat zone faded afterward, lasting CE clarity retained) (since 2006-04-19 17:33; scene 39)
+- location: Tokyo Jujutsu High infirmary (since 2006-04-19 18:26; scene 40)
+- condition: uninjured (left forearm molten-slag burn and right lower shin chain burn/gash healed by Shoko Ieiri's outward RCT; uniform left sleeve scorched and right trouser cuff torn) (since 2006-04-19 18:27; scene 40)
+- knows: Black Flash long-term effects: learned from Suguru Geto on the ride back that the combat zone fades and nobody can trigger Black Flash at will, but the permanent understanding of CE flow stays ("heaven and earth" gap), sharpening baseline control, perception, and future technique/barrier growth; at the infirmary door at 18:30, Geto offered to list him as an observer on the HQ report or log his strike and bolt toward early Grade 2 credit (since 2006-04-19 18:30; scene 40)
 
 ## Rules
 
@@ -131,7 +132,8 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - abilities: Six Eyes, manual Infinity, Blue; no RCT, no Red, no Hollow Purple, no automatic Infinity yet (since 2006-04-10 08:45; setup)
 - knows: Ren Saito's cursed energy: Six Eyes read Ren up close: 100 percent Ren's own with zero possession, yet his electrical trait carries an Edo-era relic phase grain ("old stamp on fresh clay") and his shut innate technique has a one-way fatal structure (since 2006-04-10 19:44; scene 15)
 - knows: Ren Saito's plans: knows Ren is hunting a lead on his origin and plans to use binding vows on his fatal technique; pointed him to third-floor library and Kyoto vow records and warned him not to test without Shoko nearby (since 2006-04-10 19:48; scene 16)
-- location: Tokyo Jujutsu High campus (since 2006-04-14 15:00; scene 33)
+- location: Tokyo Jujutsu High infirmary (since 2006-04-19 18:25; scene 40)
+- knows: Ren Saito's Black Flash: heard from Suguru Geto in the infirmary that Ren landed a Black Flash on week two against a Semi-Grade 1 curse and confirmed with his Six Eyes that Ren's static edge sits noticeably cleaner afterward (since 2006-04-19 18:28; scene 40)
 
 ## Shoko Ieiri
 
@@ -144,6 +146,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Muro Maternity Clinic (1991): Ren told her what his mother said about Muro Maternity Clinic in Sendai, Dr. Keizo Muro, two newborn deaths, his fever after a checkup, and the visitor with a forehead bandage; she noted it in her pocket notebook and kept his scan locked away from HQ elders (does not know BV-01 terms or Muro's Kyoto expulsion) (since 2006-04-11 17:20; scene 25)
 - knows: Ren Saito's brain-current experiment: healed Ren's burst nasal vessel with outward RCT on Tuesday April 18 after he pushed electrified CE into his prefrontal cortex chasing faster neural speed; warned him to keep voltage in peripheral limb nerves rather than his brain (since 2006-04-18 16:35; scene 35)
 - location: Tokyo Jujutsu High infirmary (since 2006-04-19 15:00; scene 35)
+- knows: Ren Saito's Black Flash: healed Ren's left forearm molten-slag burn and right lower shin chain burn/gash with outward RCT after Kawaguchi, noticed his CE pathways running cleaner immediately, and heard from Geto that Ren landed a Black Flash against a Semi-Grade 1 curse (since 2006-04-19 18:28; scene 40)
 
 ## Slag-Kiln
 
@@ -163,8 +166,8 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Ren Saito's charge separation: coached Ren Saito for an hour against two Grade 3 runner curses and saw him land his first ~2-meter homing charge-separation bolt on a dodging target after four clean strikes (since 2006-04-11 17:00; scene 20)
 - knows: Ren Saito's CTR hypothesis: Ren asked whether Cursed Technique Reversal could convert MBA's electrical state back into flesh since death is a conversion consequence rather than a condition; Geto confirmed it holds in theory and flagged three hurdles (RCT unlock, positive energy destroying pure CE if the circuit slips, and keeping the brain intact with leftover CE) (since 2006-04-11 17:02; scene 20)
 - knows: Ren Saito's Black Flash: witnessed Ren Saito land his first Black Flash on his opening strike against Semi-Grade 1 curse Slag-Kiln inside the Kawaguchi steel mill; confirmed Slag-Kiln has an innate technique and warned Ren not to kill it if he wants Geto to absorb it (since 2006-04-19 17:28:12; scene 37)
-- location: Abandoned Kawaguchi steel mill, exterior service road beside sedan (since 2006-04-19 17:31; scene 39)
 - has: absorbed Semi-Grade 1 slag-iron furnace curse Slag-Kiln in Cursed Spirit Manipulation stock (alongside Grade 2 Chiba overpass curse and existing stock) (since 2006-04-19 17:29; scene 39)
+- location: Tokyo Jujutsu High infirmary (since 2006-04-19 18:26; scene 40)
 
 ## Suzu Kadowaki
 
