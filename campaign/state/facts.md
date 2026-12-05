@@ -73,6 +73,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - has: dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone, folded yellow paper tag from Shinagawa sealed in Morimoto's clear plastic sleeve; no weapon or cursed tool yet (since 2006-04-10 18:24; scene 11)
 - knows: prefrontal sulcus scar: Shoko Ieiri's deep scan found a razor-clean hairline scar across his prefrontal cursed-energy sulcus that looks contact-stamped from outside while his skull was still growing, unlike inherited sorcerer wiring (since 2006-04-10 19:20; scene 11)
 - knows: yellow tag craft: Takeshi Morimoto recognized the yellow tag as hospital triage stock pressed onto artisan binding paper and believes a paid retrieval crew baited Ota, Meguro, and Shinagawa substations (since 2006-04-10 18:24; scene 11)
+- knows: prefrontal technique imprint: Shoko confirmed innate techniques sit in the prefrontal cortex along his exact hairline scar, indicating an external cursed-energy imprint made while he was an infant in spring 1991; Shoko locked the scan in her drawer away from Headquarters (since 2006-04-10 19:23; scene 12)
 
 ## Rules
 
@@ -84,8 +85,8 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - status: alive (since 2006-04-10 08:45; setup)
 - grade: Special Grade second-year student (since 2006-04-10 08:45; setup)
 - abilities: Six Eyes, manual Infinity, Blue; no RCT, no Red, no Hollow Purple, no automatic Infinity yet (since 2006-04-10 08:45; setup)
-- location: Tokyo Jujutsu High main hall (since 2006-04-10 08:50; scene 1)
 - knows: Ren Saito's cursed energy: noticed Ren Saito's electrical spark reads strangely antique to his Six Eyes despite his March 2006 awakening (since 2006-04-10 08:50; scene 1)
+- location: Tokyo Jujutsu High second-year lounge (since 2006-04-10 19:23; scene 12)
 
 ## Shoko Ieiri
 
@@ -94,13 +95,14 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - location: Tokyo Jujutsu High infirmary (since 2006-04-10 13:45; scene 4)
 - knows: Ren Saito's baseline scan: noticed unusually sharp, clean-bordered cursed-energy conduction along Ren's prefrontal ridge during routine intake; wants a deep scan after Shinagawa (since 2006-04-10 13:45; scene 4)
 - knows: Ren Saito's prefrontal scar: deep scan revealed a razor-clean contact-like hairline scar across Ren's prefrontal cursed-energy sulcus; no idea what caused it (since 2006-04-10 19:20; scene 11)
+- knows: Sendai 1991 clue: Ren told her the woman at Shinagawa said "Sendai, spring ninety-one" and mentioned a dead clinic file; Shoko linked it to his prefrontal scar as an infant imprint and locked his scan in her desk drawer away from Headquarters (since 2006-04-10 19:23; scene 12)
 
 ## Suguru Geto
 
 - status: alive (since 2006-04-10 08:45; setup)
 - grade: Grade 1 second-year student (Special Grade candidate) (since 2006-04-10 08:45; setup)
 - innate technique: Cursed Spirit Manipulation (since 2006-04-10 08:45; setup)
-- location: Tokyo Jujutsu High main hall (since 2006-04-10 08:50; scene 1)
+- location: Tokyo Jujutsu High second-year lounge (since 2006-04-10 19:23; scene 12)
 
 ## Suzu Kadowaki
 
