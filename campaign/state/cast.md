@@ -4,7 +4,7 @@
 
 - **Ren Saito (15):** Late-awakened first-year from Yokohama; STEM prodigy and MMA fighter; electrified CE trait + strict Mythic Beast Amber; bare-handed. (`campaign/state/player.md`)
 - **Kento Nanami (15, turns 16 Jul 3):** First-year classmate. Dry, methodical tactician; technique: *Ratio Technique (7:3)*. (`campaign/characters/kento-nanami.md`)
-- **Yu Haibara (15):** First-year classmate. Warm, sturdy brawler; strong raw reinforcement. (`campaign/characters/yu-haibara.md`)
+- **Yu Haibara (15):** First-year classmate. Warm, sturdy brawler; strong raw reinforcement; technique: *Steam Sorcery (Joki Juho)*. (`campaign/characters/yu-haibara.md`)
 - **Suzu Kadowaki (15):** First-year classmate. Thrifty, sharp-tongued Nagano artisan's daughter; technique: *Margin Call*. (`campaign/characters/suzu-kadowaki.md`)
 - **Satoru Gojo (16):** Second-year senior. Cocky Six Eyes + Limitless prodigy (pre-RCT, pre-Red, pre-Purple in spring 2006). (`campaign/characters/satoru-gojo.md`)
 - **Suguru Geto (16):** Second-year senior. Warm, idealistic Cursed Spirit Manipulation user; Gojo's best friend and equal. (`campaign/characters/suguru-geto.md`)

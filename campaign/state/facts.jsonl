@@ -192,3 +192,7 @@
 {"entity":"Kento Nanami","field":"location","value":"Tokyo Jujutsu High dojo hall","at":"2006-04-11 16:00","source":"scene 18","real":"2026-12-05"}
 {"entity":"Yu Haibara","field":"location","value":"Tokyo Jujutsu High dojo hall","at":"2006-04-11 16:00","source":"scene 18","real":"2026-12-05"}
 {"entity":"Shoko Ieiri","field":"location","value":"Tokyo Jujutsu High infirmary","at":"2006-04-11 16:00","source":"scene 18","real":"2026-12-05"}
+{"entity":"Satoru Gojo","field":"location","value":"Tokyo Jujutsu High basketball court","at":"2006-04-11 16:02","source":"scene 19","real":"2026-12-05"}
+{"entity":"Yu Haibara","field":"location","value":"Tokyo Jujutsu High dormitory vending machines","at":"2006-04-11 16:02","source":"scene 19","real":"2026-12-05"}
+{"entity":"Kento Nanami","field":"location","value":"Tokyo Jujutsu High dormitory vending machines","at":"2006-04-11 16:02","source":"scene 19","real":"2026-12-05"}
+{"entity":"Suguru Geto","field":"knows: Ren Saito's training progress","value":"heard from Masamichi Yaga about Ren's clinch CE leakage, his separated arc from morning sparring, and the filed Shinagawa report (unverified Grade 2)","at":"2006-04-11 16:00","source":"scene 19","real":"2026-12-05"}

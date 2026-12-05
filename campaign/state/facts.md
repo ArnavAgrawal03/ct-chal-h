@@ -30,7 +30,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - grade: Grade 3 incoming first-year (since 2006-04-10 08:45; setup)
 - innate technique: Ratio Technique (7:3) (since 2006-04-10 08:45; setup)
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
-- location: Tokyo Jujutsu High dojo hall (since 2006-04-11 16:00; scene 18)
+- location: Tokyo Jujutsu High dormitory vending machines (since 2006-04-11 16:02; scene 19)
 
 ## Masamichi Yaga
 
@@ -97,7 +97,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - abilities: Six Eyes, manual Infinity, Blue; no RCT, no Red, no Hollow Purple, no automatic Infinity yet (since 2006-04-10 08:45; setup)
 - knows: Ren Saito's cursed energy: Six Eyes read Ren up close: 100 percent Ren's own with zero possession, yet his electrical trait carries an Edo-era relic phase grain ("old stamp on fresh clay") and his shut innate technique has a one-way fatal structure (since 2006-04-10 19:44; scene 15)
 - knows: Ren Saito's plans: knows Ren is hunting a lead on his origin and plans to use binding vows on his fatal technique; pointed him to third-floor library and Kyoto vow records and warned him not to test without Shoko nearby (since 2006-04-10 19:48; scene 16)
-- location: Tokyo Jujutsu High courtyard (since 2006-04-11 08:25; scene 17)
+- location: Tokyo Jujutsu High basketball court (since 2006-04-11 16:02; scene 19)
 
 ## Shoko Ieiri
 
@@ -116,6 +116,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Ren Saito's cursed energy: heard Gojo's Six Eyes read of Ren's Edo-era phase grain and one-way fatal technique structure (zero possession); offered to help Ren train CE fundamentals after class tomorrow (since 2006-04-10 19:44; scene 15)
 - knows: Ren Saito's plans: scheduled 16:00 CE control training tomorrow in the rear yard; knows Ren is hunting a lead on his origin and intends to use binding vows to survive his fatal technique (since 2006-04-10 19:48; scene 16)
 - location: Tokyo Jujutsu High rear training yard (since 2006-04-11 16:00; scene 18)
+- knows: Ren Saito's training progress: heard from Masamichi Yaga about Ren's clinch CE leakage, his separated arc from morning sparring, and the filed Shinagawa report (unverified Grade 2) (since 2006-04-11 16:00; scene 19)
 
 ## Suzu Kadowaki
 
@@ -142,4 +143,4 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
 - condition: uninjured (since 2006-04-10 19:17; scene 11)
 - innate technique: Steam Sorcery (Joki Juho) - boils CE internally like a steam engine for explosive physical bursts; poor efficiency drains reserves fast and causes intense hunger (since 2006-04-10 08:45; scene 11)
-- location: Tokyo Jujutsu High dojo hall (since 2006-04-11 16:00; scene 18)
+- location: Tokyo Jujutsu High dormitory vending machines (since 2006-04-11 16:02; scene 19)
