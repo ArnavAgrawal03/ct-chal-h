@@ -45,6 +45,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Ren Saito's forearm railgun: worked beside Ren for two hours bench-testing his 30 cm 4-part forearm railgun (~50/350/750 J on 15 g iron pins) with a 2 cm positive-rail exit overhang; gave Ren two cursed-steel blanks to soak for a few nights before running them to Hachioji smith Tetsuo Arai (10-14 days total) (since 2006-04-12 15:25; scene 30)
 - location: Masamichi Yaga's office, Tokyo Jujutsu High (since 2006-04-14 15:40; scene 33)
 - knows: Kawasaki Freight Depot and Reiji Kujo: briefed by Takeshi Morimoto alongside Ren Saito that the Shinagawa yellow tag traces to ex-HQ auxiliary manager Reiji Kujo and at least three curse users operating out of Kawasaki Freight Depot's south switching shed; keeping elders out of the loop for now (since 2006-04-14 15:44; scene 33)
+- knows: Reiji Kujo's background and rumors: learned from Takeshi Morimoto about Reiji Kujo's 2003 sister tragedy (Zen'in inspection delay), calm temperament, Grade 1 combat instincts, and rumored spoken-wager zone technique; agreed to wait for Ren's weapon while Morimoto checks Kawasaki from a distance every 2-3 days (since 2006-04-14 15:48; scene 34)
 
 ## Missing Rail Technicians (2)
 
@@ -106,6 +107,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: externalized barrier stakes: read third-floor barrier manuals confirming that anchoring barrier rules onto physical stakes or casing runes creates a breakable weak point in exchange for packing stronger conditions or interior geometry into a compact shell (since 2006-04-14 15:00; scene 33)
 - knows: Kawasaki Freight Depot and Reiji Kujo: Takeshi Morimoto traced the Shinagawa yellow tag to a medical printer near Kawasaki Freight Depot, recognized ex-HQ auxiliary manager Reiji Kujo's handwriting (left HQ 3 years ago after his sister died waiting on a late dispatch), and spotted scrubbed residuals plus a heavy-set lookout on the depot dock at noon April 14 (since 2006-04-14 15:44; scene 33)
 - knows: Geto's mission response: Suguru Geto declined bringing a Grade 3 first-year onto a Grade 1 dispatch (too lethal and HQ will not sign off), but offered to check an observer slot for a high Grade 2 in an abandoned Kawaguchi steel mill next week or spar with a heavier curse in the yard next week (since 2006-04-13 17:00; scene 33)
+- knows: Reiji Kujo's background and rumors: Morimoto knew Reiji Kujo in 2003 before HQ elders delayed backup for a Zen'in inspection and Reiji's sister died; Reiji is calm, holds a grudge against elders rather than students, has Grade 1 combat instincts, and rumors say his innate technique opens a spoken-wager zone where breaking your word drops half your CE output; Morimoto will check Kawasaki every 2-3 days from a distance while Ren waits for his railgun (since 2006-04-14 15:48; scene 34)
 
 ## Rules
 

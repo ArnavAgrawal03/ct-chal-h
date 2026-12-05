@@ -1,6 +1,6 @@
 # Off-screen tracks and clocks
 
-**Board clock:** Friday, April 14, 2006, 15:45 JST.
+**Board clock:** Friday, April 14, 2006, 15:48 JST.
 
 When time moves, advance every track whose next beat falls at or before the current clock.
 
@@ -15,6 +15,7 @@ When time moves, advance every track whose next beat falls at or before the curr
   - ~~`2006-04-12 evening`: Masamichi Yaga contacts independent Hachioji smith Tetsuo Arai off-books to arrange forging Ren's forearm railgun bracer (with an extra outer mounting lug for a future removable grappler spool); Ren begins nightly CE soak-imbuing on his two cursed-steel rail blanks; Suzu plans to write her father in Nagano for copies of pre-war nested-barrier folding diagrams.~~ (Done: Arai accepted off clan books, started cuff/lug April 13; Ren completed Nights 1-2 of 3 CE-soaking; Suzu mailed letter April 12)
   - ~~`2006-04-14`: Expected earliest callback from Takeshi Morimoto on his off-book trace of the hospital-stock artisan yellow tag near Kawasaki (also Shoko Ieiri's Friday lymphatic anatomy medical exam).~~ (Done at 15:40: Shoko finished her exam; Morimoto traced the tag to Reiji Kujo at Kawasaki Freight Depot)
   - `2006-04-15 morning`: Masamichi Yaga drives Ren's two CE-soaked cursed-steel blanks (after Night 3 soak tonight) to Tetsuo Arai in Hachioji to mill the rail grooves.
+  - `2006-04-16 to 2006-04-26 (periodic)`: Takeshi Morimoto checks Kawasaki Freight Depot from a distance every 2-3 days to alert Yaga immediately if Reiji Kujo's crew begins moving out before Ren's forearm railgun is ready.
   - `2006-04-17 to 2006-04-19`: Expected mail arrival from Suzu Kadowaki's father in Nagano with copied pre-war nested-barrier shell diagrams (plus Suguru Geto checking an observer slot for a high Grade 2 in an abandoned Kawaguchi steel mill next week).
   - `2006-04-22 to 2006-04-26`: Target forging/fitting window for Tetsuo Arai to complete Ren's insulated forearm railgun bracer once the cursed-steel blanks are milled.
 
