@@ -21,7 +21,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - has: faded childhood Polaroid labeled 04 and paper Triage Tags (yellow, white, black) (since 2006-04-10 08:45; setup)
 - knows: Sample 04 confirmed: confirmed Ren Saito's electrified cursed energy trait and voltage resistance firsthand at Shinagawa Substation (since 2006-04-10 18:14; scene 8)
 - location: Kawasaki freight-yard safehouse (since 2006-04-10 20:00; scene 17)
-- condition: recovered from shoulder spasm; briefed Reiji Kujo and Gaku Oda on Sample 04 confirmation and dropped yellow tag (since 2006-04-10 20:00; scene 17)
+- condition: delivered steel gear case via dark van to Kawasaki Freight Depot south switching shed at dusk April 21; crew prepping to relocate or execute follow-up order within days (since 2006-04-21 18:30; scene 42)
 
 ## Kento Nanami
 
@@ -31,8 +31,8 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - innate technique: Ratio Technique (7:3) (since 2006-04-10 08:45; setup)
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
 - knows: Ren Saito's forearm railgun: saw Ren's forearm railgun blueprint (5 g pins, positive-rail overhang, future barrier extension and grappler mode) and cursed-steel blanks in the courtyard (since 2006-04-12 15:36; scene 31)
-- location: Tokyo Jujutsu High cafeteria (since 2006-04-19 18:45; scene 41)
 - knows: Ren Saito's Black Flash: heard from Satoru Gojo in the cafeteria that Ren landed a Black Flash against a Semi-Grade 1 curse in Kawaguchi (since 2006-04-19 18:47; scene 41)
+- location: Tokyo Jujutsu High campus (since 2006-04-22 09:00; scene 42)
 
 ## Masamichi Yaga
 
@@ -46,8 +46,9 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Ren Saito's forearm railgun: worked beside Ren for two hours bench-testing his 30 cm 4-part forearm railgun (~50/350/750 J on 15 g iron pins) with a 2 cm positive-rail exit overhang; gave Ren two cursed-steel blanks to soak for a few nights before running them to Hachioji smith Tetsuo Arai (10-14 days total) (since 2006-04-12 15:25; scene 30)
 - knows: Kawasaki Freight Depot and Reiji Kujo: briefed by Takeshi Morimoto alongside Ren Saito that the Shinagawa yellow tag traces to ex-HQ auxiliary manager Reiji Kujo and at least three curse users operating out of Kawasaki Freight Depot's south switching shed; keeping elders out of the loop for now (since 2006-04-14 15:44; scene 33)
 - knows: Reiji Kujo's background and rumors: learned from Takeshi Morimoto about Reiji Kujo's 2003 sister tragedy (Zen'in inspection delay), calm temperament, Grade 1 combat instincts, and rumored spoken-wager zone technique; agreed to wait for Ren's weapon while Morimoto checks Kawasaki from a distance every 2-3 days (since 2006-04-14 15:48; scene 34)
-- location: Tokyo Jujutsu High corridor outside the cafeteria (since 2006-04-19 19:16; scene 41)
 - knows: Ren Saito's Black Flash and Arai schedule: received Suguru Geto's Kawaguchi draft logging Ren's week-two Black Flash and bolt toward Grade 2 credit; took a 17:00 call from Tetsuo Arai confirming the soaked blanks took temper cleanly and the forearm railgun bracer is expected ready Saturday morning April 22 (since 2006-04-19 19:15; scene 41)
+- location: Masamichi Yaga's workshop shed (since 2006-04-22 09:30; scene 42)
+- knows: Kawasaki van sighting and HQ call: received Takeshi Morimoto's Friday evening report (dark van, Shinagawa woman with steel case, heavy-set lookout, fresh barrier residue at Kawasaki south switching shed) and a Friday afternoon HQ clerk call asking about Saito Ren for a Grade 2 assessment next week; picked up Ren's finished forearm railgun bracer from Tetsuo Arai in Hachioji Saturday dawn (since 2006-04-22 09:30; scene 42)
 
 ## Missing Rail Technicians (2)
 
@@ -105,17 +106,19 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Kawasaki Freight Depot and Reiji Kujo: Takeshi Morimoto traced the Shinagawa yellow tag to a medical printer near Kawasaki Freight Depot, recognized ex-HQ auxiliary manager Reiji Kujo's handwriting (left HQ 3 years ago after his sister died waiting on a late dispatch), and spotted scrubbed residuals plus a heavy-set lookout on the depot dock at noon April 14 (since 2006-04-14 15:44; scene 33)
 - knows: Geto's mission response: Suguru Geto declined bringing a Grade 3 first-year onto a Grade 1 dispatch (too lethal and HQ will not sign off), but offered to check an observer slot for a high Grade 2 in an abandoned Kawaguchi steel mill next week or spar with a heavier curse in the yard next week (since 2006-04-13 17:00; scene 33)
 - knows: Reiji Kujo's background and rumors: Morimoto knew Reiji Kujo in 2003 before HQ elders delayed backup for a Zen'in inspection and Reiji's sister died; Reiji is calm, holds a grudge against elders rather than students, has Grade 1 combat instincts, and rumors say his innate technique opens a spoken-wager zone where breaking your word drops half your CE output; Morimoto will check Kawasaki every 2-3 days from a distance while Ren waits for his railgun (since 2006-04-14 15:48; scene 34)
-- cursed energy pool: large (85% usable forever after irreversible BV-01 15% seal; working) (since 2006-04-19 15:15; scene 35)
 - knows: Kawaguchi mission and Nagano diagrams: Suzu Kadowaki received 6 hand-inked pre-war Nagano nested-barrier shell diagrams from her father (sheet 3 shows outer anchor pins bending interior distance; Ren owes 400 yen postage); Suguru Geto cleared an observer slip for an abandoned Kawaguchi steel mill mission (high Grade 2 / possible Semi-Grade 1) leaving at 16:30 today; Yaga passed word Tuesday that Morimoto checked Kawasaki twice with no movement (since 2006-04-19 15:15; scene 35)
 - knows: Nagano sheet 3 barrier folds: copied sheet 3 of Suzu's father's Nagano diagrams: a triple-nested cylindrical barrier anchored by 4 outer iron pins can stretch a 30 cm outer tube to ~3x straight internal length without overloading the caster, though if even one outer pin cracks or loses current mid-shot the interior fold snaps shut (since 2006-04-19 16:20; scene 36)
 - knows: Black Flash and the zone: landed his first Black Flash against Slag-Kiln at Kawaguchi steel mill and entered the zone (~120% performance, CE flow effortless) (since 2006-04-19 17:28:12; scene 37)
-- cursed energy trait: electrified cursed energy (combat zone faded after Kawaguchi fight, permanent Black Flash understanding retained; reliably lands 3-hit ~4-meter homing bolts strong enough to shear a damaged Semi-Grade 1 limb; Peripheral Nerve Priming learned; in-zone RCT attempt felt the cool inversion hinge before snapping back negative, still no RCT) (since 2006-04-19 17:33; scene 39)
 - black flashes: 1 (first Black Flash landed on Slag-Kiln at Kawaguchi steel mill; combat zone faded afterward, lasting CE clarity retained) (since 2006-04-19 17:33; scene 39)
-- condition: uninjured (left forearm molten-slag burn and right lower shin chain burn/gash healed by Shoko Ieiri's outward RCT; uniform left sleeve scorched and right trouser cuff torn) (since 2006-04-19 18:27; scene 40)
 - knows: Black Flash long-term effects: learned from Suguru Geto on the ride back that the combat zone fades and nobody can trigger Black Flash at will, but the permanent understanding of CE flow stays ("heaven and earth" gap), sharpening baseline control, perception, and future technique/barrier growth; at the infirmary door at 18:30, Geto offered to list him as an observer on the HQ report or log his strike and bolt toward early Grade 2 credit (since 2006-04-19 18:30; scene 40)
-- location: Tokyo Jujutsu High corridor outside the cafeteria (since 2006-04-19 19:16; scene 41)
-- has: clean dark training clothes (scorched cobalt-trimmed navy uniform jacket and torn trousers left in dorm room for Suzu to mend), 2006 folding flip phone, pocket notebook (including copied Nagano sheet 3 anchor-pin ratios), barrier primer and chalk, forearm railgun blueprint (Tetsuo Arai called Yaga confirming soaked blanks took temper cleanly; bracer expected ready Saturday morning April 22) (since 2006-04-19 19:18; scene 41)
 - knows: HQ Black Flash filing and Arai delivery: asked Suguru Geto to log his Kawaguchi opening Black Flash and bolt toward Grade 2 credit; Masamichi Yaga warned HQ clerks in Tokyo and Kyoto will pull his file once it lands and confirmed Tetsuo Arai expects his forearm railgun bracer ready Saturday morning April 22 (since 2006-04-19 19:19; scene 41)
+- location: Masamichi Yaga's workshop shed (since 2006-04-22 09:30; scene 42)
+- cursed energy pool: large (85% usable forever after irreversible BV-01 15% seal; fresh) (since 2006-04-22 09:30; scene 42)
+- has: mended cobalt-trimmed navy uniform (repaired by Suzu Kadowaki), 2006 flip phone, pocket notebook (Nagano sheet 3 ratios), barrier primer and chalk, railgun blueprint, and finished cursed-steel forearm railgun bracer (right forearm insulated leather cuff, twin 30 cm soaked rails with 2 cm positive-rail overhang, milled outer grappler mounting lug) plus belt pouch with twenty 5 g and ten 15 g iron armature pins (since 2006-04-22 09:30; scene 42)
+- cursed energy trait: electrified cursed energy (post-Black-Flash clarity deepened by two days of Output/Control/blindfold drills; reliably fires 3-hit ~4 m homing bolts strong enough to shear a damaged Semi-Grade 1 limb; tighter Peripheral Nerve Priming along limb/spinal nerves; nightly RCT holds clean 2-second silent cancellation on demand at the cool inversion hinge, still no RCT) (since 2006-04-22 09:30; scene 42)
+- knows: Kawasaki van sighting and HQ Grade 2 assessment: learned from Masamichi Yaga on Saturday April 22 that Takeshi Morimoto spotted a dark van, the Shinagawa woman carrying a steel case, the heavy-set lookout, and fresh scrubbed barrier residue at Kawasaki Freight Depot's south switching shed Friday dusk (likely prepping a move or meet within days), and that a Tokyo HQ clerk phoned Friday asking about Saito Ren and requesting a formal Grade 2 field assessment next week (since 2006-04-22 09:30; scene 42)
+- knows: Suzu's Nagano workshop goal: learned from Suzu Kadowaki on April 20 that Kyoto clan licensing fees bleed her parents' Nagano barrier workshop dry and she intends to earn Grade 2 pay before turning eighteen to buy the workshop free (since 2006-04-20 08:30; scene 42)
+- condition: uninjured (uniform mended cleanly by Suzu Kadowaki on April 20) (since 2006-04-20 08:30; scene 42)
 
 ## Rules
 
@@ -182,8 +185,8 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
 - knows: Keizo Muro purged library card: saw the purged 1988 index card for Keizo Muro's missing treatise "Prefrontal Boundaries and Self-Consuming Techniques" in the third-floor stacks with Ren; did not pry (since 2006-04-11 15:45; scene 18)
 - knows: Ren Saito's forearm railgun: saw Ren's forearm railgun blueprint and cursed-steel blanks; offered to ask her father in Nagano to copy pre-war nested-barrier shell diagrams in exchange for splitting postage and helping her reach Grade 2 (since 2006-04-12 15:36; scene 31)
-- location: Tokyo Jujutsu High cafeteria (since 2006-04-19 18:45; scene 41)
 - knows: Ren Saito's Black Flash: heard from Satoru Gojo in the cafeteria that Ren landed a Black Flash against a Semi-Grade 1 curse in Kawaguchi (since 2006-04-19 18:47; scene 41)
+- location: Tokyo Jujutsu High campus (since 2006-04-22 09:00; scene 42)
 
 ## Takeshi Morimoto
 
@@ -192,7 +195,8 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Shinagawa ambush: inspected the yellow hospital-triage artisan tag and heard Ren's report of the woman in scrubs and her white/black anchor seals (does not know about Sendai 1991); believes a paid crew baited Ota, Meguro, and Shinagawa substations (since 2006-04-10 18:24; scene 11)
 - knows: Sendai 1991 and Keizo Muro: heard Ren's Sendai and Dr. Keizo Muro report in Yaga's office; tasked by Yaga to trace the yellow hospital-stock artisan tag off-book along the Kawasaki-Shinagawa rail corridor (since 2006-04-10 19:35; scene 14)
 - knows: Kawasaki Freight Depot and Reiji Kujo: traced the yellow triage stock to a medical printer near Kawasaki Freight Depot, recognized former coworker Reiji Kujo's handwriting on the delivery slip, and spotted scrubbed residuals plus a heavy-set lookout on the depot dock at noon April 14 (since 2006-04-14 12:00; scene 33)
-- location: Tokyo-Kawasaki corridor (periodic distant checks on Kawasaki Freight Depot; checked April 16 and 18, no movement) (since 2006-04-18 14:00; scene 35)
+- location: Tokyo-Kawasaki corridor (completed April 21 dusk check on Kawasaki Freight Depot) (since 2006-04-21 18:30; scene 42)
+- knows: Kawasaki van sighting: spotted a dark van backing into Kawasaki Freight Depot's south switching shed at dusk April 21, saw the Shinagawa woman carrying a steel case inside with the heavy-set lookout, and read fresh scrubbed barrier residue around the shed yard; reported to Masamichi Yaga (since 2006-04-21 18:30; scene 42)
 
 ## Yu Haibara
 
@@ -202,5 +206,5 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - condition: uninjured (since 2006-04-10 19:17; scene 11)
 - innate technique: Steam Sorcery (Joki Juho) - boils CE internally like a steam engine for explosive physical bursts; poor efficiency drains reserves fast and causes intense hunger (since 2006-04-10 08:45; scene 11)
 - knows: Ren Saito's forearm railgun: saw Ren's forearm railgun blueprint (5 g pins, positive-rail overhang, future barrier extension and grappler mode) and cursed-steel blanks in the courtyard (since 2006-04-12 15:36; scene 31)
-- location: Tokyo Jujutsu High cafeteria (since 2006-04-19 18:45; scene 41)
 - knows: Ren Saito's Black Flash: heard from Satoru Gojo in the cafeteria that Ren landed a Black Flash against a Semi-Grade 1 curse in Kawaguchi (since 2006-04-19 18:47; scene 41)
+- location: Tokyo Jujutsu High campus (since 2006-04-22 09:00; scene 42)

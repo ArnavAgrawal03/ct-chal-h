@@ -29,3 +29,4 @@ Sample voice:
 ## Log
 
 - 2006-04-10 (20:00): Returned to the Kawasaki freight-yard safehouse and briefed Reiji Kujo and Gaku Oda on confirming Sample 04 (Ren Saito) live, voltage-resistant, and sharp enough to break her White/Black anchor tags, noting she dropped one yellow tag inside an auxiliary manager's Curtain.
+- 2006-04-21 (18:30): Arrived at Kawasaki Freight Depot's south switching shed in a dark van carrying a steel case of fresh triage stock and ward supplies alongside Gaku Oda, preparing to relocate within 4-5 days once the Kansai broker's next courier clears.

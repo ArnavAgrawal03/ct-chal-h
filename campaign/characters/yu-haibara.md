@@ -39,3 +39,4 @@ Sample voice:
 - 2006-04-13 to 2006-04-14: Pushed hard in yard sprints and dojo drills alongside Ren, Nanami, and Suzu; overcommitted recklessly on a Steam Sorcery lunge Thursday morning until Suzu yanked him clear with a 1-second Margin Call.
 - 2006-04-16: Threw rubber training balls from shifting angles alongside Suzu during Ren's all-day blindfolded CE-perception drill in the courtyard.
 - 2006-04-19 (18:45-19:15): Ate dinner in the cafeteria with Nanami, Suzu, and Ren; fired up competitively on hearing from Gojo that Ren landed a week-two Black Flash against a Semi-Grade 1 curse, challenging Ren to full-speed sparring on the dojo mats tomorrow morning so Ren does not pull two grades ahead before May.
+- 2006-04-20 to 2006-04-21: Sparred Ren full-speed with disciplined Steam Sorcery bursts on Thursday and threw shifting-angle feints during Ren's Friday all-day blindfolded CE-perception drills.
