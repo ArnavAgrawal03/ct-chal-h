@@ -30,13 +30,13 @@
 | Perception | 35 | (+1 from reading charge accumulation plate-by-plate between himself and moving targets on April 11) |
 | Learning Rate | 95 | Higuruma-caliber STEM intellect and explosive combat-adaptation upside |
 
-- **Pool:** `large` (**85% usable forever** due to irreversible **BV-01** 15% seal for MBA Reversal; currently `running low` after 2h morning Haibara spar, 1h Geto drill, BV-01 cut, and 1h45m solo evening grounding-post drills).
+- **Pool:** `large` (**85% usable forever** due to irreversible **BV-01** 15% seal for MBA Reversal; `fresh` after full night's sleep on April 11-12).
 - **Grade (on paper):** Grade 3 incoming first-year (late-awakened).
 - **Black Flash count:** 0.
 
 ## Equipment and injuries
 
-- **Equipment:** Dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone (prone to static glitches when keyed up), pocket notebook containing transcribed notes from the third-floor library's 1894 Kyoto somatic-vow log and 1921 Tokyo conductive cursed-tool log. Strictly bare-handed for now; intentionally declined starter tools from Yaga's rack because he wants to forge his own weapon or earn a rare cursed tool. (Bagged yellow Shinagawa tag left with Yaga and Morimoto for tracing.)
+- **Equipment:** Dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone (prone to static glitches when keyed up), pocket notebook (transcribed 1894 Kyoto somatic-vow log, 1921 Tokyo conductive cursed-tool log, Shoko positive-energy sensory notes, grounding-post drill observations, and coded BV-01 entry), barrier primer and chalk. Strictly bare-handed for now; intentionally declined starter tools from Yaga's rack because he wants to forge his own weapon or earn a rare cursed tool. (Bagged yellow Shinagawa tag left with Yaga and Morimoto for tracing.)
 - **Injuries:** None (left-rib bruise healed by Shoko Ieiri's outward RCT at 17:18 on April 11).
 
 ## Progression log
@@ -53,3 +53,4 @@
 - 2006-04-11 (17:13-17:19): Walked to the infirmary, where Shoko Ieiri healed his bruised left ribs with outward RCT, sensed the walled-off gap in his reserves from BV-01, explained that she learned positive energy by feel and that it heals living tissue and converts CE into blood while dissolving pure-CE structures on contact, and offered to let him feel steady positive energy against his palm while asking about the vow and his parents' call.
 - 2006-04-11 (17:19-17:36): Told Shoko what his mother said about Muro Maternity Clinic, Dr. Keizo Muro, the two newborn deaths, his fever, and the visitor with a forehead bandage while keeping BV-01 private. Spent 15 minutes palm-to-palm feeling Shoko cycle negative energy into steady positive energy to log a clear sensory baseline for RCT; two attempts to invert his own CE stayed negative and sparked on her fingertips.
 - 2006-04-11 (17:36-20:45): Walked out with Shoko before her smoke break, then ran 35 minutes of pure physical conditioning (hill sprints, pull-ups, footwork) in the dorm courtyard with Haibara, Nanami, and Suzu. Showered, changed into training clothes, ate dinner in the cafeteria (glimpsing Geto leave campus at ~19:00 for Chiba), and spent 1h45m drilling solo polarity isolation and charge separation on Yaga's copper-wired cedar grounding post. Cut stray leakage into the grounded wire and tightened his stationary post arc to ~3 meters off 3-4 clean strikes before hitting `running low` right against BV-01's sealed 15% wall (Control 32 -> 33).
+- 2006-04-11 20:45 to 2006-04-12 08:20: Logged Shoko's positive-energy feel, grounding-post notes, and a coded BV-01 note in his pocket notebook, slept a full night (usable 85% pool restored to `fresh`), ate breakfast with classmates, and met Yaga in the courtyard for Wednesday's Curtain/barrier morning block and afternoon options (Tama Grade 3 bathhouse sweep or campus training/tool ledger).

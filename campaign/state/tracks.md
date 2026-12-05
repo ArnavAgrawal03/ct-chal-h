@@ -1,15 +1,16 @@
 # Off-screen tracks and clocks
 
-**Board clock:** Tuesday, April 11, 2006, 20:45 JST.
+**Board clock:** Wednesday, April 12, 2006, 08:20 JST.
 
 When time moves, advance every track whose next beat falls at or before the current clock.
 
 ## 1. Campus Schedule & Morimoto's Tag Trace (April 11+, 2006)
-- **Status:** Shinagawa sweep completed April 10 (Breaker-Leech exorcised, both rail technicians rescued). Masamichi Yaga filed Shinagawa as an unverified Grade 2 and unidentified trespasser to shield Ren from the elders while Takeshi Morimoto quietly traces the hospital-stock artisan yellow tag along the Kawasaki-Shinagawa rail corridor. On April 11, Ren swore irreversible binding vow BV-01 (sealing 15% of his pool strictly for MBA's Reversal), logged a positive-energy sensory baseline with Shoko Ieiri, trained physicals with his classmates, and drilled solo charge separation on Yaga's grounding post until hitting `running low` (~3-meter stationary arc off 3-4 clean strikes, Control 33). Suguru Geto departed campus around 19:00 for Chiba.
+- **Status:** Shinagawa sweep completed April 10 (Breaker-Leech exorcised, both rail technicians rescued). Masamichi Yaga filed Shinagawa as an unverified Grade 2 and unidentified trespasser to shield Ren from the elders while Takeshi Morimoto quietly traces the hospital-stock artisan yellow tag along the Kawasaki-Shinagawa rail corridor. Suguru Geto returned overnight from Chiba after absorbing the Grade 2 highway-overpass curse for his stock. On Wednesday morning (April 12), Yaga briefed Class of 2006 on morning Curtain/barrier basics and dojo drills, plus an afternoon choice between a routine Grade 3 Tama bathhouse sweep or campus training/tool-ledger research.
 - **Clock:**
   - ~~`2006-04-11 08:30`: Homeroom theory and morning dojo drills under Masamichi Yaga (until 12:00).~~ (Done)
-  - ~~`2006-04-11 16:00`: Suguru Geto 1-on-1 CE control training with Ren Saito in the rear yard.~~ (Done at 17:03; Geto headed to play basketball with Gojo before dinner)
-  - `2006-04-11 19:00`: Suguru Geto departed campus for Chiba to subdue and absorb a Grade 2 curse nesting under a highway overpass for his stock (in progress off-screen; expected back late tonight/early Wednesday).
+  - ~~`2006-04-11 16:00`: Suguru Geto 1-on-1 CE control training with Ren Saito in the rear yard.~~ (Done at 17:03; Gojo later beat Geto 21-18 at basketball before dinner)
+  - ~~`2006-04-11 19:00`: Suguru Geto departed campus for Chiba to subdue and absorb a Grade 2 curse nesting under a highway overpass for his stock.~~ (Done; absorbed curse and returned overnight)
+  - `2006-04-12 08:30`: Morning Curtain geometry and barrier layering under Masamichi Yaga, followed by dojo drills and optional afternoon Tama Grade 3 bathhouse sweep or campus tool-ledger/training block.
   - `2006-04-14`: Expected earliest callback from Takeshi Morimoto on his off-book trace of the hospital-stock artisan yellow tag near Kawasaki (also Shoko Ieiri's Friday lymphatic anatomy medical exam).
 
 ## 2. The Ledger (Reiji Kujo, Hotaru Nishi, Gaku Oda) [GM-ONLY]
