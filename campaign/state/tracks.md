@@ -1,21 +1,21 @@
 # Off-screen tracks and clocks
 
-**Board clock:** Wednesday, April 12, 2006, 21:35 JST.
+**Board clock:** Friday, April 14, 2006, 15:45 JST.
 
 When time moves, advance every track whose next beat falls at or before the current clock.
 
 ## 1. Campus Schedule & Morimoto's Tag Trace (April 11+, 2006)
-- **Status:** Shinagawa sweep completed April 10 (Breaker-Leech exorcised, both rail technicians rescued). Masamichi Yaga filed Shinagawa as an unverified Grade 2 and unidentified trespasser to shield Ren from the elders while Takeshi Morimoto quietly traces the hospital-stock artisan yellow tag along the Kawasaki-Shinagawa rail corridor. Suguru Geto returned overnight from Chiba after absorbing the Grade 2 highway-overpass curse for his stock. On Wednesday (April 12), Nanami, Haibara, and Suzu cleared the routine Grade 3 Tama bathhouse curse ahead of schedule (returned 15:35), while Ren bench-tested his forearm railgun bracer design with Yaga and took two cursed-steel rail blanks to CE-soak nightly ahead of commissioning Hachioji smith Tetsuo Arai.
+- **Status:** Shinagawa sweep completed April 10. Across April 13-14, Ren trained physicals with Class of 2006 and Output/Control with Suguru Geto (Physical 37, Output 35, Control 35), completed Night 2 of 3 cursed-steel blank soaking, and read third-floor barrier manuals on externalizing barrier rules onto physical stakes/runes. On Friday April 14, Shoko Ieiri finished her lymphatic anatomy exam, and **Takeshi Morimoto** returned with his off-book trace: the Shinagawa yellow tag traces to a medical printer near **Kawasaki Freight Depot** and ex-HQ auxiliary manager **Reiji Kujo** (at least three curse users operating out of the south switching shed, with a lookout on the dock). Yaga and Morimoto are briefing Ren in Yaga's office while keeping the elders out of the loop.
 - **Clock:**
   - ~~`2006-04-11 08:30`: Homeroom theory and morning dojo drills under Masamichi Yaga (until 12:00).~~ (Done)
   - ~~`2006-04-11 16:00`: Suguru Geto 1-on-1 CE control training with Ren Saito in the rear yard.~~ (Done at 17:03; Gojo later beat Geto 21-18 at basketball before dinner)
   - ~~`2006-04-11 19:00`: Suguru Geto departed campus for Chiba to subdue and absorb a Grade 2 curse nesting under a highway overpass for his stock.~~ (Done; absorbed curse and returned overnight)
   - ~~`2006-04-12 08:30`: Morning Curtain geometry and barrier layering under Masamichi Yaga, followed by dojo drills until noon.~~ (Done)
   - ~~`2006-04-12 12:55-15:35`: Kento Nanami, Yu Haibara, and Suzu Kadowaki out with an auxiliary manager on a routine Grade 3 sweep at an abandoned bathhouse in Tama.~~ (Done; cleared at 14:45 and returned to campus at 15:35)
-  - ~~`2006-04-12 evening`: Masamichi Yaga contacts independent Hachioji smith Tetsuo Arai off-books to arrange forging Ren's forearm railgun bracer (with an extra outer mounting lug for a future removable grappler spool); Ren begins nightly CE soak-imbuing on his two cursed-steel rail blanks; Suzu plans to write her father in Nagano for copies of pre-war nested-barrier folding diagrams.~~ (Done: Arai accepted off clan books, starts cuff/lug April 13; Ren completed Night 1 of 3 CE-soaking; Suzu mailing letter tonight)
-  - `2006-04-14`: Expected earliest callback from Takeshi Morimoto on his off-book trace of the hospital-stock artisan yellow tag near Kawasaki (also Shoko Ieiri's Friday lymphatic anatomy medical exam).
-  - `2006-04-15 morning`: Masamichi Yaga drives Ren's two CE-soaked cursed-steel blanks (after 3 soak nights: Wed/Thu/Fri) to Tetsuo Arai in Hachioji to mill the rail grooves.
-  - `2006-04-17 to 2006-04-19`: Expected mail arrival from Suzu Kadowaki's father in Nagano with copied pre-war nested-barrier shell diagrams.
+  - ~~`2006-04-12 evening`: Masamichi Yaga contacts independent Hachioji smith Tetsuo Arai off-books to arrange forging Ren's forearm railgun bracer (with an extra outer mounting lug for a future removable grappler spool); Ren begins nightly CE soak-imbuing on his two cursed-steel rail blanks; Suzu plans to write her father in Nagano for copies of pre-war nested-barrier folding diagrams.~~ (Done: Arai accepted off clan books, started cuff/lug April 13; Ren completed Nights 1-2 of 3 CE-soaking; Suzu mailed letter April 12)
+  - ~~`2006-04-14`: Expected earliest callback from Takeshi Morimoto on his off-book trace of the hospital-stock artisan yellow tag near Kawasaki (also Shoko Ieiri's Friday lymphatic anatomy medical exam).~~ (Done at 15:40: Shoko finished her exam; Morimoto traced the tag to Reiji Kujo at Kawasaki Freight Depot)
+  - `2006-04-15 morning`: Masamichi Yaga drives Ren's two CE-soaked cursed-steel blanks (after Night 3 soak tonight) to Tetsuo Arai in Hachioji to mill the rail grooves.
+  - `2006-04-17 to 2006-04-19`: Expected mail arrival from Suzu Kadowaki's father in Nagano with copied pre-war nested-barrier shell diagrams (plus Suguru Geto checking an observer slot for a high Grade 2 in an abandoned Kawaguchi steel mill next week).
   - `2006-04-22 to 2006-04-26`: Target forging/fitting window for Tetsuo Arai to complete Ren's insulated forearm railgun bracer once the cursed-steel blanks are milled.
 
 ## 2. The Ledger (Reiji Kujo, Hotaru Nishi, Gaku Oda) [GM-ONLY]

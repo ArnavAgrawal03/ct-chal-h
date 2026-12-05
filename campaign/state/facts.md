@@ -31,7 +31,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - innate technique: Ratio Technique (7:3) (since 2006-04-10 08:45; setup)
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
 - knows: Ren Saito's forearm railgun: saw Ren's forearm railgun blueprint (5 g pins, positive-rail overhang, future barrier extension and grappler mode) and cursed-steel blanks in the courtyard (since 2006-04-12 15:36; scene 31)
-- location: Tokyo Jujutsu High dormitories (since 2006-04-12 20:00; scene 32)
+- location: Tokyo Jujutsu High campus (since 2006-04-14 15:00; scene 33)
 
 ## Masamichi Yaga
 
@@ -43,7 +43,8 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Ren Saito's innate technique: Ren told him his innate technique is named Mythic Beast Amber, converts his body into electricity, and proposed permanently sealing part of his CE pool to auto-trigger Cursed Technique Reversal on deactivation (since 2006-04-11 17:07; scene 21)
 - knows: Ren Saito's BV-01 vow: witnessed Ren Saito swear BV-01 (irreversible 15% CE pool seal strictly for MBA Reversal) in the rear yard; told Ren to keep the vow off paper away from the Higher-Ups (since 2006-04-11 17:13; scene 23)
 - knows: Ren Saito's forearm railgun: worked beside Ren for two hours bench-testing his 30 cm 4-part forearm railgun (~50/350/750 J on 15 g iron pins) with a 2 cm positive-rail exit overhang; gave Ren two cursed-steel blanks to soak for a few nights before running them to Hachioji smith Tetsuo Arai (10-14 days total) (since 2006-04-12 15:25; scene 30)
-- location: Tokyo Jujutsu High staff quarters / workshop (since 2006-04-12 19:35; scene 32)
+- location: Masamichi Yaga's office, Tokyo Jujutsu High (since 2006-04-14 15:40; scene 33)
+- knows: Kawasaki Freight Depot and Reiji Kujo: briefed by Takeshi Morimoto alongside Ren Saito that the Shinagawa yellow tag traces to ex-HQ auxiliary manager Reiji Kujo and at least three curse users operating out of Kawasaki Freight Depot's south switching shed; keeping elders out of the loop for now (since 2006-04-14 15:44; scene 33)
 
 ## Missing Rail Technicians (2)
 
@@ -92,16 +93,19 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - condition: uninjured (since 2006-04-11 17:18; scene 24)
 - knows: Shoko's RCT physiology: Shoko Ieiri explained she learned positive energy by feel rather than formula, noted it heals living flesh/bone/organs and converts CE straight into blood while tearing apart pure-CE structures on contact, and offered to let Ren feel steady positive energy against his palm before dinner (since 2006-04-11 17:19; scene 24)
 - knows: positive-energy sensory baseline: felt Shoko Ieiri cycle negative energy into steady positive energy palm-to-palm for 15 minutes; logged the smooth, static-flattening feel of positive energy as a sensory reference while his own two inversion attempts stayed negative and sparked (since 2006-04-11 17:35; scene 25)
-- cursed energy trait: electrified cursed energy (pre-sorts polarity mid-combo; after grounded-post control drills, isolates enough positive charge in 3-4 clean strikes on a stationary grounded post to crack a tight ~3-meter arc without sideways leakage; live moving combat still takes 4-5 strikes at rookie output) (since 2006-04-11 20:45; scene 26)
 - knows: Wednesday schedule: morning Curtain geometry and barrier layering followed by dojo work until noon; afternoon choice between routine Grade 3 Tama bathhouse sweep with squad or campus training, library, or checking the school tool ledger for forging a weapon (since 2006-04-12 08:20; scene 27)
 - knows: lower cursed-tool annex and smiths: Masamichi Yaga unlocked the lower cursed-tool annex and opened the school stock ledger (warning Grade 2+ tools carry clan or Higher-Up strings) plus the independent metallurgy, soak-forging, and non-clan smith ledger (since 2006-04-12 13:20; scene 28)
 - knows: Yaga's cursed-tool assessment: Masamichi Yaga ruled out instant weapon-summoning without a storage technique/curse, endorsed either an articulated conductive chain/rod or forearm electromagnetic coil bracers launching iron pins charged on launch (needs CE-soaked cursed-steel alloy), and offered drafting paper, annex copper-iron blanks, and an independent Hachioji smith off clan books (since 2006-04-12 13:23; scene 29)
 - knows: railgun bracer specs and Tetsuo Arai: bench-tested a 30 cm parallel forearm railgun with Yaga (~50 J trickle, ~350 J working combat, ~750 J peak rookie output on 15g iron pins), designed a 2 cm positive-rail exit overhang to deposit live positive charge on fired pins, and received two cursed-steel blanks to CE-soak nightly while independent Hachioji smith Tetsuo Arai forges the harness (10-14 days) (since 2006-04-12 15:25; scene 30)
 - knows: Nagano barrier diagrams and grappler lug: Suzu Kadowaki offered to ask her father in Nagano to copy pre-war nested-barrier shell diagrams for researching space-stretching rail channels; Masamichi Yaga will have Tetsuo Arai mill a mounting lug onto the bracer housing for a removable grappler spool later (since 2006-04-12 15:38; scene 31)
-- location: Tokyo Jujutsu High boys' dormitory, Ren's room (since 2006-04-12 19:30; scene 32)
-- cursed energy pool: large (85% usable forever after irreversible BV-01 15% seal; running low) (since 2006-04-12 21:30; scene 32)
-- has: dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone, pocket notebook, barrier primer and chalk, forearm railgun blueprint, and two 30 cm cursed-steel rail blanks (Night 1 of 3 CE-soaking complete: right positive-biased, left negative-biased) (since 2006-04-12 20:45; scene 32)
 - knows: Arai schedule and RCT flicker: Masamichi Yaga confirmed Hachioji smith Tetsuo Arai took the bracer job off clan books (starting cuff and grappler lug tomorrow; blanks delivered Saturday morning April 15 after 3 soak nights); Suzu mailed her father in Nagano for nested-barrier diagrams (~5 days post); 45 min RCT practice popped desk bulb and produced one split-second quiet cancellation flicker in right wrist (still no RCT) (since 2006-04-12 21:35; scene 32)
+- location: Masamichi Yaga's office, Tokyo Jujutsu High (since 2006-04-14 15:40; scene 33)
+- cursed energy pool: large (85% usable forever after irreversible BV-01 15% seal; working) (since 2006-04-14 15:45; scene 33)
+- cursed energy trait: electrified cursed energy (pre-sorts polarity under heavy combat pressure; after two days drilling Output and Control against Geto's armored Grade 2 curses, tags moving targets in 3-4 clean strikes for ~3-meter homing bolts that crack Semi-Grade 2 shells) (since 2006-04-14 15:00; scene 33)
+- has: dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone, pocket notebook, barrier primer and chalk, forearm railgun blueprint, and two 30 cm cursed-steel rail blanks (Night 2 of 3 CE-soaking complete; ready for Night 3 tonight before Saturday April 15 delivery to Tetsuo Arai) (since 2006-04-13 21:00; scene 33)
+- knows: externalized barrier stakes: read third-floor barrier manuals confirming that anchoring barrier rules onto physical stakes or casing runes creates a breakable weak point in exchange for packing stronger conditions or interior geometry into a compact shell (since 2006-04-14 15:00; scene 33)
+- knows: Kawasaki Freight Depot and Reiji Kujo: Takeshi Morimoto traced the Shinagawa yellow tag to a medical printer near Kawasaki Freight Depot, recognized ex-HQ auxiliary manager Reiji Kujo's handwriting (left HQ 3 years ago after his sister died waiting on a late dispatch), and spotted scrubbed residuals plus a heavy-set lookout on the depot dock at noon April 14 (since 2006-04-14 15:44; scene 33)
+- knows: Geto's mission response: Suguru Geto declined bringing a Grade 3 first-year onto a Grade 1 dispatch (too lethal and HQ will not sign off), but offered to check an observer slot for a high Grade 2 in an abandoned Kawaguchi steel mill next week or spar with a heavier curse in the yard next week (since 2006-04-13 17:00; scene 33)
 
 ## Rules
 
@@ -120,7 +124,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - abilities: Six Eyes, manual Infinity, Blue; no RCT, no Red, no Hollow Purple, no automatic Infinity yet (since 2006-04-10 08:45; setup)
 - knows: Ren Saito's cursed energy: Six Eyes read Ren up close: 100 percent Ren's own with zero possession, yet his electrical trait carries an Edo-era relic phase grain ("old stamp on fresh clay") and his shut innate technique has a one-way fatal structure (since 2006-04-10 19:44; scene 15)
 - knows: Ren Saito's plans: knows Ren is hunting a lead on his origin and plans to use binding vows on his fatal technique; pointed him to third-floor library and Kyoto vow records and warned him not to test without Shoko nearby (since 2006-04-10 19:48; scene 16)
-- location: Tokyo Jujutsu High dormitories (since 2006-04-12 20:00; scene 32)
+- location: Tokyo Jujutsu High campus (since 2006-04-14 15:00; scene 33)
 
 ## Shoko Ieiri
 
@@ -131,7 +135,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Sendai 1991 clue: Ren told her the woman at Shinagawa said "Sendai, spring ninety-one" and mentioned a dead clinic file; Shoko linked it to his prefrontal scar as an infant imprint and locked his scan in her desk drawer away from Headquarters (since 2006-04-10 19:23; scene 12)
 - knows: Ren Saito's reserve gap: felt a clean walled-off slice missing from Ren Saito's cursed energy reserves while healing his bruised ribs and asked if he swore a binding vow and what his parents said about Sendai (since 2006-04-11 17:18; scene 24)
 - knows: Muro Maternity Clinic (1991): Ren told her what his mother said about Muro Maternity Clinic in Sendai, Dr. Keizo Muro, two newborn deaths, his fever after a checkup, and the visitor with a forehead bandage; she noted it in her pocket notebook and kept his scan locked away from HQ elders (does not know BV-01 terms or Muro's Kyoto expulsion) (since 2006-04-11 17:20; scene 25)
-- location: Tokyo Jujutsu High dormitories (since 2006-04-12 20:00; scene 32)
+- location: Tokyo Jujutsu High main hall (since 2006-04-14 15:30; scene 33)
 
 ## Suguru Geto
 
@@ -143,7 +147,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Ren Saito's training progress: heard from Masamichi Yaga about Ren's clinch CE leakage, his separated arc from morning sparring, and the filed Shinagawa report (unverified Grade 2) (since 2006-04-11 16:00; scene 19)
 - knows: Ren Saito's charge separation: coached Ren Saito for an hour against two Grade 3 runner curses and saw him land his first ~2-meter homing charge-separation bolt on a dodging target after four clean strikes (since 2006-04-11 17:00; scene 20)
 - knows: Ren Saito's CTR hypothesis: Ren asked whether Cursed Technique Reversal could convert MBA's electrical state back into flesh since death is a conversion consequence rather than a condition; Geto confirmed it holds in theory and flagged three hurdles (RCT unlock, positive energy destroying pure CE if the circuit slips, and keeping the brain intact with leftover CE) (since 2006-04-11 17:02; scene 20)
-- location: Tokyo Jujutsu High dormitories (since 2006-04-12 20:00; scene 32)
+- location: Tokyo Jujutsu High campus (since 2006-04-14 15:30; scene 33)
 
 ## Suzu Kadowaki
 
@@ -154,7 +158,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
 - knows: Keizo Muro purged library card: saw the purged 1988 index card for Keizo Muro's missing treatise "Prefrontal Boundaries and Self-Consuming Techniques" in the third-floor stacks with Ren; did not pry (since 2006-04-11 15:45; scene 18)
 - knows: Ren Saito's forearm railgun: saw Ren's forearm railgun blueprint and cursed-steel blanks; offered to ask her father in Nagano to copy pre-war nested-barrier shell diagrams in exchange for splitting postage and helping her reach Grade 2 (since 2006-04-12 15:36; scene 31)
-- location: Tokyo Jujutsu High dormitories (since 2006-04-12 20:00; scene 32)
+- location: Tokyo Jujutsu High campus (since 2006-04-14 15:00; scene 33)
 
 ## Takeshi Morimoto
 
@@ -162,7 +166,8 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - role: Auxiliary manager and retired Grade 2 sorcerer (since 2006-04-10 08:45; setup)
 - knows: Shinagawa ambush: inspected the yellow hospital-triage artisan tag and heard Ren's report of the woman in scrubs and her white/black anchor seals (does not know about Sendai 1991); believes a paid crew baited Ota, Meguro, and Shinagawa substations (since 2006-04-10 18:24; scene 11)
 - knows: Sendai 1991 and Keizo Muro: heard Ren's Sendai and Dr. Keizo Muro report in Yaga's office; tasked by Yaga to trace the yellow hospital-stock artisan tag off-book along the Kawasaki-Shinagawa rail corridor (since 2006-04-10 19:35; scene 14)
-- location: Tokyo-Kawasaki rail corridor (tracing yellow hospital-triage tag off-book) (since 2006-04-11 08:00; scene 17)
+- location: Masamichi Yaga's office, Tokyo Jujutsu High (since 2006-04-14 15:40; scene 33)
+- knows: Kawasaki Freight Depot and Reiji Kujo: traced the yellow triage stock to a medical printer near Kawasaki Freight Depot, recognized former coworker Reiji Kujo's handwriting on the delivery slip, and spotted scrubbed residuals plus a heavy-set lookout on the depot dock at noon April 14 (since 2006-04-14 12:00; scene 33)
 
 ## Yu Haibara
 
@@ -172,4 +177,4 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - condition: uninjured (since 2006-04-10 19:17; scene 11)
 - innate technique: Steam Sorcery (Joki Juho) - boils CE internally like a steam engine for explosive physical bursts; poor efficiency drains reserves fast and causes intense hunger (since 2006-04-10 08:45; scene 11)
 - knows: Ren Saito's forearm railgun: saw Ren's forearm railgun blueprint (5 g pins, positive-rail overhang, future barrier extension and grappler mode) and cursed-steel blanks in the courtyard (since 2006-04-12 15:36; scene 31)
-- location: Tokyo Jujutsu High dormitories (since 2006-04-12 20:00; scene 32)
+- location: Tokyo Jujutsu High campus (since 2006-04-14 15:00; scene 33)
