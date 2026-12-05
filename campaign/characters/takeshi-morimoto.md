@@ -24,4 +24,4 @@ Sample voice:
 
 ## Log
 
-- 2006-04-10: Drove Class of 2006 to Shinagawa Railway Substation (17:15-18:05), dropped the Curtain at 18:10, felt a human sorcerer exit his Curtain onto the rail tracks at 18:16, lowered the Curtain at 18:19, called EMTs for the two rescued workers, and inspected the yellow artisan hospital tag Ren recovered. Drove the class back to campus (18:25-19:15) and laid out the Ota, Meguro, and Shinagawa substation pattern on a Tokyo rail map in Yaga's office ahead of Ren's debrief.
+- 2006-04-10: Drove Class of 2006 to Shinagawa Railway Substation (17:15-18:05), dropped the Curtain at 18:10, felt a human sorcerer exit his Curtain onto the rail tracks at 18:16, lowered the Curtain at 18:19, called EMTs for the two rescued workers, and inspected the yellow artisan hospital tag Ren recovered. Drove the class back to campus (18:25-19:15), laid out the Ota, Meguro, and Shinagawa substation pattern in Yaga's office, heard Ren's Sendai / Dr. Keizo Muro report, and agreed to trace the hospital-stock artisan tag off-book along the Kawasaki-Shinagawa rail corridor despite the risk to his overtime pay and Tachikawa apartment mortgage.

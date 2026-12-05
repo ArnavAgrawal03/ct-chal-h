@@ -26,4 +26,4 @@ Sample voice:
 ## Log
 
 - 2006-04-10 (morning): Punched Gojo for skipping a Curtain in Shinjuku, assigned Class of 2006 the Shinagawa dispatch, refereed Ren's spar with Haibara, and coached 2.5 hours of containment and polarity-cling drills.
-- 2006-04-10 (evening): Received Takeshi Morimoto's Shinagawa report and Ota/Meguro substation logs in his office, mapped the three substations, and asked Ren for the yellow tag and everything the woman in scrubs said.
+- 2006-04-10 (evening): Received Takeshi Morimoto's Shinagawa report and Ota/Meguro substation logs in his office, mapped the three substations, and debriefed Ren Saito. Took the bagged yellow tag, learned about Sendai 1991, Muro Maternity Clinic, Dr. Keizo Muro, and the forehead-bandage visitor; identified Muro as a physician expelled from Kyoto in the late 1980s for nerve experiments, ordered Muro's name kept off official HQ logs to shield Ren from the elders, told Ren not to leave campus alone, and put Morimoto on a quiet off-book trace of the tag.

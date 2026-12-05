@@ -27,4 +27,4 @@ Sample voice:
 
 ## Log
 
-- 2006-04-10: Starting second year at Tokyo Jujutsu High alongside Suguru Geto and Shoko Ieiri under Masamichi Yaga. Crossed paths with the first-years in the courtyard, remarked that Ren Saito's electrical spark read strangely antique to his Six Eyes, and got punched on the head by Yaga for skipping a Curtain in Shinjuku.
+- 2006-04-10: Starting second year at Tokyo Jujutsu High alongside Suguru Geto and Shoko Ieiri under Masamichi Yaga. Crossed paths with the first-years in the courtyard, remarked that Ren Saito's electrical spark read strangely antique to his Six Eyes, and got punched on the head by Yaga for skipping a Curtain in Shinjuku. That evening (19:40), played MomoTetsu with Geto in the second-year lounge when Ren arrived, noting with his Six Eyes that Ren's static tightened up after Shinagawa.

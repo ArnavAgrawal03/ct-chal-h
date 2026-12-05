@@ -28,4 +28,4 @@ Sample voice:
 
 ## Log
 
-- 2006-04-10: Starting second year at Tokyo Jujutsu High alongside Satoru Gojo and Shoko Ieiri. Introduced himself and Gojo to Ren Saito in the courtyard and wished the first-years luck on their Shinagawa dispatch.
+- 2006-04-10: Starting second year at Tokyo Jujutsu High alongside Satoru Gojo and Shoko Ieiri. Introduced himself and Gojo to Ren Saito in the courtyard and wished the first-years luck on their Shinagawa dispatch. That evening (19:40), paused his MomoTetsu game with Gojo in the second-year lounge to welcome Ren in and check that Shoko patched him up.
