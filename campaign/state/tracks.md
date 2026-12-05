@@ -1,16 +1,17 @@
 # Off-screen tracks and clocks
 
-**Board clock:** Wednesday, April 12, 2006, 08:20 JST.
+**Board clock:** Wednesday, April 12, 2006, 13:20 JST.
 
 When time moves, advance every track whose next beat falls at or before the current clock.
 
 ## 1. Campus Schedule & Morimoto's Tag Trace (April 11+, 2006)
-- **Status:** Shinagawa sweep completed April 10 (Breaker-Leech exorcised, both rail technicians rescued). Masamichi Yaga filed Shinagawa as an unverified Grade 2 and unidentified trespasser to shield Ren from the elders while Takeshi Morimoto quietly traces the hospital-stock artisan yellow tag along the Kawasaki-Shinagawa rail corridor. Suguru Geto returned overnight from Chiba after absorbing the Grade 2 highway-overpass curse for his stock. On Wednesday morning (April 12), Yaga briefed Class of 2006 on morning Curtain/barrier basics and dojo drills, plus an afternoon choice between a routine Grade 3 Tama bathhouse sweep or campus training/tool-ledger research.
+- **Status:** Shinagawa sweep completed April 10 (Breaker-Leech exorcised, both rail technicians rescued). Masamichi Yaga filed Shinagawa as an unverified Grade 2 and unidentified trespasser to shield Ren from the elders while Takeshi Morimoto quietly traces the hospital-stock artisan yellow tag along the Kawasaki-Shinagawa rail corridor. Suguru Geto returned overnight from Chiba after absorbing the Grade 2 highway-overpass curse for his stock. On Wednesday (April 12), Class of 2006 completed morning Curtain/barrier basics and dojo sparring; Nanami, Haibara, and Suzu departed at 12:55 for a routine Grade 3 bathhouse sweep in Tama while Ren stayed on campus to review the lower cursed-tool annex ledgers with Yaga.
 - **Clock:**
   - ~~`2006-04-11 08:30`: Homeroom theory and morning dojo drills under Masamichi Yaga (until 12:00).~~ (Done)
   - ~~`2006-04-11 16:00`: Suguru Geto 1-on-1 CE control training with Ren Saito in the rear yard.~~ (Done at 17:03; Gojo later beat Geto 21-18 at basketball before dinner)
   - ~~`2006-04-11 19:00`: Suguru Geto departed campus for Chiba to subdue and absorb a Grade 2 curse nesting under a highway overpass for his stock.~~ (Done; absorbed curse and returned overnight)
-  - `2006-04-12 08:30`: Morning Curtain geometry and barrier layering under Masamichi Yaga, followed by dojo drills and optional afternoon Tama Grade 3 bathhouse sweep or campus tool-ledger/training block.
+  - ~~`2006-04-12 08:30`: Morning Curtain geometry and barrier layering under Masamichi Yaga, followed by dojo drills until noon.~~ (Done)
+  - `2006-04-12 12:55-15:30`: Kento Nanami, Yu Haibara, and Suzu Kadowaki out with an auxiliary manager on a routine Grade 3 sweep at an abandoned bathhouse in Tama (in progress off-screen; expected back mid-afternoon).
   - `2006-04-14`: Expected earliest callback from Takeshi Morimoto on his off-book trace of the hospital-stock artisan yellow tag near Kawasaki (also Shoko Ieiri's Friday lymphatic anatomy medical exam).
 
 ## 2. The Ledger (Reiji Kujo, Hotaru Nishi, Gaku Oda) [GM-ONLY]

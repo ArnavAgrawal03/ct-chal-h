@@ -251,3 +251,13 @@
 {"entity":"Satoru Gojo","field":"location","value":"Tokyo Jujutsu High cafeteria","at":"2006-04-12 08:00","source":"scene 27","real":"2026-12-05"}
 {"entity":"Shoko Ieiri","field":"location","value":"Tokyo Jujutsu High cafeteria","at":"2006-04-12 08:00","source":"scene 27","real":"2026-12-05"}
 {"entity":"Ren Saito","field":"knows: Wednesday schedule","value":"morning Curtain geometry and barrier layering followed by dojo work until noon; afternoon choice between routine Grade 3 Tama bathhouse sweep with squad or campus training, library, or checking the school tool ledger for forging a weapon","at":"2006-04-12 08:20","source":"scene 27","real":"2026-12-05"}
+{"entity":"Ren Saito","field":"location","value":"Tokyo Jujutsu High lower cursed-tool annex","at":"2006-04-12 13:15","source":"scene 28","real":"2026-12-05"}
+{"entity":"Ren Saito","field":"cursed energy pool","value":"large (85% usable forever after irreversible BV-01 15% seal; working)","at":"2006-04-12 12:00","source":"scene 28","real":"2026-12-05"}
+{"entity":"Ren Saito","field":"knows: lower cursed-tool annex and smiths","value":"Masamichi Yaga unlocked the lower cursed-tool annex and opened the school stock ledger (warning Grade 2+ tools carry clan or Higher-Up strings) plus the independent metallurgy, soak-forging, and non-clan smith ledger","at":"2006-04-12 13:20","source":"scene 28","real":"2026-12-05"}
+{"entity":"Masamichi Yaga","field":"location","value":"Tokyo Jujutsu High lower cursed-tool annex","at":"2006-04-12 13:15","source":"scene 28","real":"2026-12-05"}
+{"entity":"Kento Nanami","field":"location","value":"Tama abandoned bathhouse (en route / Grade 3 routine sweep)","at":"2006-04-12 12:55","source":"scene 28","real":"2026-12-05"}
+{"entity":"Yu Haibara","field":"location","value":"Tama abandoned bathhouse (en route / Grade 3 routine sweep)","at":"2006-04-12 12:55","source":"scene 28","real":"2026-12-05"}
+{"entity":"Suzu Kadowaki","field":"location","value":"Tama abandoned bathhouse (en route / Grade 3 routine sweep)","at":"2006-04-12 12:55","source":"scene 28","real":"2026-12-05"}
+{"entity":"Shoko Ieiri","field":"location","value":"Tokyo Jujutsu High infirmary","at":"2006-04-12 13:00","source":"scene 28","real":"2026-12-05"}
+{"entity":"Satoru Gojo","field":"location","value":"Tokyo Jujutsu High campus","at":"2006-04-12 13:00","source":"scene 28","real":"2026-12-05"}
+{"entity":"Suguru Geto","field":"location","value":"Tokyo Jujutsu High campus","at":"2006-04-12 13:00","source":"scene 28","real":"2026-12-05"}

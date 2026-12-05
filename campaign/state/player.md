@@ -25,12 +25,12 @@
 | Stat | Value | Anchor / Notes |
 |---|---|---|
 | Physical | 36 | Strong teen athlete with seasoned MMA striking, clinch, and footwork; high rookie band |
-| Output | 32 | (+1 from pushing denser current against Haibara's Steam Sorcery in April 11 morning dojo spar) |
+| Output | 33 | (+1 from driving denser current to meet Nanami's wrapped blunt cleaver during April 12 morning dojo sparring) |
 | Control | 33 | (+1 from 1h45m of solo evening polarity-isolation drills on Yaga's copper-wired cedar grounding post on April 11) |
-| Perception | 35 | (+1 from reading charge accumulation plate-by-plate between himself and moving targets on April 11) |
+| Perception | 36 | (+1 from tracing Curtain shell tension lines in morning barrier class and reading Nanami's 7:3 angles and Suzu's Margin Call burst windows on April 12) |
 | Learning Rate | 95 | Higuruma-caliber STEM intellect and explosive combat-adaptation upside |
 
-- **Pool:** `large` (**85% usable forever** due to irreversible **BV-01** 15% seal for MBA Reversal; `fresh` after full night's sleep on April 11-12).
+- **Pool:** `large` (**85% usable forever** due to irreversible **BV-01** 15% seal for MBA Reversal; `working` after 2h morning barrier layering and 1.5h dojo sparring).
 - **Grade (on paper):** Grade 3 incoming first-year (late-awakened).
 - **Black Flash count:** 0.
 
@@ -54,3 +54,4 @@
 - 2006-04-11 (17:19-17:36): Told Shoko what his mother said about Muro Maternity Clinic, Dr. Keizo Muro, the two newborn deaths, his fever, and the visitor with a forehead bandage while keeping BV-01 private. Spent 15 minutes palm-to-palm feeling Shoko cycle negative energy into steady positive energy to log a clear sensory baseline for RCT; two attempts to invert his own CE stayed negative and sparked on her fingertips.
 - 2006-04-11 (17:36-20:45): Walked out with Shoko before her smoke break, then ran 35 minutes of pure physical conditioning (hill sprints, pull-ups, footwork) in the dorm courtyard with Haibara, Nanami, and Suzu. Showered, changed into training clothes, ate dinner in the cafeteria (glimpsing Geto leave campus at ~19:00 for Chiba), and spent 1h45m drilling solo polarity isolation and charge separation on Yaga's copper-wired cedar grounding post. Cut stray leakage into the grounded wire and tightened his stationary post arc to ~3 meters off 3-4 clean strikes before hitting `running low` right against BV-01's sealed 15% wall (Control 32 -> 33).
 - 2006-04-11 20:45 to 2006-04-12 08:20: Logged Shoko's positive-energy feel, grounding-post notes, and a coded BV-01 note in his pocket notebook, slept a full night (usable 85% pool restored to `fresh`), ate breakfast with classmates, and met Yaga in the courtyard for Wednesday's Curtain/barrier morning block and afternoon options (Tama Grade 3 bathhouse sweep or campus training/tool ledger).
+- 2006-04-12 (08:30-13:20): Completed 2 hours of Curtain geometry and barrier layering under Yaga and 1.5 hours of dojo sparring against Suzu's Margin Call timing and Nanami's wrapped blunt cleaver reach (Output 32 -> 33, Perception 35 -> 36, pool fresh -> working). Stayed on campus while Nanami, Haibara, and Suzu departed at 12:55 for the Tama Grade 3 bathhouse sweep, then met Yaga in the lower cursed-tool annex to inspect the school stock ledger and independent non-clan metallurgy/soak-forging registry.
