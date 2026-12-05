@@ -31,6 +31,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - innate technique: Ratio Technique (7:3) (since 2006-04-10 08:45; setup)
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
 - location: Tokyo Jujutsu High courtyard (since 2006-04-12 15:35; scene 30)
+- knows: Ren Saito's forearm railgun: saw Ren's forearm railgun blueprint (5 g pins, positive-rail overhang, future barrier extension and grappler mode) and cursed-steel blanks in the courtyard (since 2006-04-12 15:36; scene 31)
 
 ## Masamichi Yaga
 
@@ -41,8 +42,8 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Ren Saito's charge separation: watched the end of Ren's drill with Geto from the hall and installed a workshop-built copper-wired cedar grounding post in the rear yard for Ren's discharge practice (since 2006-04-11 17:06; scene 20)
 - knows: Ren Saito's innate technique: Ren told him his innate technique is named Mythic Beast Amber, converts his body into electricity, and proposed permanently sealing part of his CE pool to auto-trigger Cursed Technique Reversal on deactivation (since 2006-04-11 17:07; scene 21)
 - knows: Ren Saito's BV-01 vow: witnessed Ren Saito swear BV-01 (irreversible 15% CE pool seal strictly for MBA Reversal) in the rear yard; told Ren to keep the vow off paper away from the Higher-Ups (since 2006-04-11 17:13; scene 23)
-- location: Tokyo Jujutsu High courtyard (since 2006-04-12 15:35; scene 30)
 - knows: Ren Saito's forearm railgun: worked beside Ren for two hours bench-testing his 30 cm 4-part forearm railgun (~50/350/750 J on 15 g iron pins) with a 2 cm positive-rail exit overhang; gave Ren two cursed-steel blanks to soak for a few nights before running them to Hachioji smith Tetsuo Arai (10-14 days total) (since 2006-04-12 15:25; scene 30)
+- location: Tokyo Jujutsu High workshop shed (since 2006-04-12 15:37; scene 31)
 
 ## Missing Rail Technicians (2)
 
@@ -99,6 +100,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - cursed energy pool: large (85% usable forever after irreversible BV-01 15% seal; winded) (since 2006-04-12 15:25; scene 30)
 - has: dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone, pocket notebook (vow notes, RCT feel, grounding post, railgun joule tests, coded BV-01), barrier primer and chalk, forearm railgun blueprint, and two 30 cm cursed-steel rail blanks for daily CE soak-imbuing (since 2006-04-12 15:25; scene 30)
 - knows: railgun bracer specs and Tetsuo Arai: bench-tested a 30 cm parallel forearm railgun with Yaga (~50 J trickle, ~350 J working combat, ~750 J peak rookie output on 15g iron pins), designed a 2 cm positive-rail exit overhang to deposit live positive charge on fired pins, and received two cursed-steel blanks to CE-soak nightly while independent Hachioji smith Tetsuo Arai forges the harness (10-14 days) (since 2006-04-12 15:25; scene 30)
+- knows: Nagano barrier diagrams and grappler lug: Suzu Kadowaki offered to ask her father in Nagano to copy pre-war nested-barrier shell diagrams for researching space-stretching rail channels; Masamichi Yaga will have Tetsuo Arai mill a mounting lug onto the bracer housing for a removable grappler spool later (since 2006-04-12 15:38; scene 31)
 
 ## Rules
 
@@ -108,6 +110,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - Binding Vows and Unlearned RCT: A binding vow weighs real risk and irreversible sacrifice, so permanently and irreversibly sealing a substantial fraction of a fixed CE pool exclusively for MBA Reversal can buy an automatic deactivation trigger once RCT and CTR are known. However, a vow cannot conjure unlearned RCT from zero skill: until the user can generate positive energy, the sealed reserve cannot convert into positive energy on its own. (since 2006-04-11 17:09; scene 21)
 - Expected-Value Binding Vows: Front-loading an irreversible CE-pool seal pre-RCT strictly for MBA Reversal earns ~4x-5x efficiency inside that circuit plus automatic deactivation triggering once RCT and the reversal circuit are learned, without linear 1/p odds arbitrage: 10% covers partial rebuilds (tight for full body), 15% gives reliable full-body automatic Reversal headroom (only strained by extreme catastrophic structural loss), and 20% adds extra safety margin. (since 2006-04-11 17:12; scene 23)
 - Cursed-Tool Weapon Physics: Instant weapon-summoning needs a storage technique or storage curse (sealing talismans take a beat and burn paper). Articulated conductive chain/rods can lock rigid under electrified CE within fixed mass. Forearm electromagnetic coil bracers can fire iron pins charged on launch at Output-scaled speed (pre-charged slugs bleed CE fast; small pins hold partial positive charge stacks rather than replacing four full punches). (since 2006-04-12 13:23; scene 29)
+- Railgun Upgrades (Barrier & Grappler): Interior space-stretching barrier engravings inside a compact railgun require advanced layered barrier craft far past Grade 3 Curtains (long-term research goal). Firing a barbed grappler anchor on braided wire off the same rails works at low-to-medium output via a removable spool clipped to a housing lug (full output risks snapping cable or dislocating the shoulder; mobility requires heavy practice). (since 2006-04-12 15:37; scene 31)
 
 ## Satoru Gojo
 
@@ -150,6 +153,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
 - knows: Keizo Muro purged library card: saw the purged 1988 index card for Keizo Muro's missing treatise "Prefrontal Boundaries and Self-Consuming Techniques" in the third-floor stacks with Ren; did not pry (since 2006-04-11 15:45; scene 18)
 - location: Tokyo Jujutsu High courtyard (since 2006-04-12 15:35; scene 30)
+- knows: Ren Saito's forearm railgun: saw Ren's forearm railgun blueprint and cursed-steel blanks; offered to ask her father in Nagano to copy pre-war nested-barrier shell diagrams in exchange for splitting postage and helping her reach Grade 2 (since 2006-04-12 15:36; scene 31)
 
 ## Takeshi Morimoto
 
@@ -167,3 +171,4 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - condition: uninjured (since 2006-04-10 19:17; scene 11)
 - innate technique: Steam Sorcery (Joki Juho) - boils CE internally like a steam engine for explosive physical bursts; poor efficiency drains reserves fast and causes intense hunger (since 2006-04-10 08:45; scene 11)
 - location: Tokyo Jujutsu High courtyard (since 2006-04-12 15:35; scene 30)
+- knows: Ren Saito's forearm railgun: saw Ren's forearm railgun blueprint (5 g pins, positive-rail overhang, future barrier extension and grappler mode) and cursed-steel blanks in the courtyard (since 2006-04-12 15:36; scene 31)

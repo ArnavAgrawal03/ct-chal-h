@@ -1,6 +1,6 @@
 # Off-screen tracks and clocks
 
-**Board clock:** Wednesday, April 12, 2006, 15:35 JST.
+**Board clock:** Wednesday, April 12, 2006, 15:38 JST.
 
 When time moves, advance every track whose next beat falls at or before the current clock.
 
@@ -12,7 +12,7 @@ When time moves, advance every track whose next beat falls at or before the curr
   - ~~`2006-04-11 19:00`: Suguru Geto departed campus for Chiba to subdue and absorb a Grade 2 curse nesting under a highway overpass for his stock.~~ (Done; absorbed curse and returned overnight)
   - ~~`2006-04-12 08:30`: Morning Curtain geometry and barrier layering under Masamichi Yaga, followed by dojo drills until noon.~~ (Done)
   - ~~`2006-04-12 12:55-15:35`: Kento Nanami, Yu Haibara, and Suzu Kadowaki out with an auxiliary manager on a routine Grade 3 sweep at an abandoned bathhouse in Tama.~~ (Done; cleared at 14:45 and returned to campus at 15:35)
-  - `2006-04-12 evening`: Masamichi Yaga contacts independent Hachioji smith Tetsuo Arai off-books to arrange forging Ren's forearm railgun bracer; Ren begins nightly CE soak-imbuing on his two cursed-steel rail blanks.
+  - `2006-04-12 evening`: Masamichi Yaga contacts independent Hachioji smith Tetsuo Arai off-books to arrange forging Ren's forearm railgun bracer (with an extra outer mounting lug for a future removable grappler spool); Ren begins nightly CE soak-imbuing on his two cursed-steel rail blanks; Suzu plans to write her father in Nagano for copies of pre-war nested-barrier folding diagrams.
   - `2006-04-14`: Expected earliest callback from Takeshi Morimoto on his off-book trace of the hospital-stock artisan yellow tag near Kawasaki (also Shoko Ieiri's Friday lymphatic anatomy medical exam).
   - `2006-04-22 to 2006-04-26`: Target forging/fitting window for Tetsuo Arai to complete Ren's insulated forearm railgun bracer once the cursed-steel blanks are soaked.
 
