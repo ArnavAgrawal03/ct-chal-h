@@ -36,11 +36,11 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 
 - status: alive (since 2006-04-10 08:45; setup)
 - role: Homeroom teacher and Grade 1 sorcerer (not yet Principal) (since 2006-04-10 08:45; setup)
-- knows: Ren Saito's innate technique: Ren told the class it stays inactive unless he plans to die, though he has ideas on fixing that (since 2006-04-10 09:08; scene 3)
 - has: folded yellow hospital-triage artisan tag from Shinagawa (sealed in plastic sleeve) (since 2006-04-10 19:31; scene 14)
 - knows: Sendai 1991 and Keizo Muro: Ren told him about Sendai spring 1991, Zero-four, the childhood Polaroid, Muro Maternity Clinic, Dr. Keizo Muro, two infant deaths, and the visitor with a forehead bandage; Yaga kept Muro off HQ logs to protect Ren (does not know about Shoko's locked scan) (since 2006-04-10 19:35; scene 14)
 - location: Tokyo Jujutsu High rear training yard (since 2006-04-11 17:05; scene 20)
 - knows: Ren Saito's charge separation: watched the end of Ren's drill with Geto from the hall and installed a workshop-built copper-wired cedar grounding post in the rear yard for Ren's discharge practice (since 2006-04-11 17:06; scene 20)
+- knows: Ren Saito's innate technique: Ren told him his innate technique is named Mythic Beast Amber, converts his body into electricity, and proposed permanently sealing part of his CE pool to auto-trigger Cursed Technique Reversal on deactivation (since 2006-04-11 17:07; scene 21)
 
 ## Missing Rail Technicians (2)
 
@@ -88,12 +88,14 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Geto's charge-separation coaching: learned from Suguru Geto to split polarity before impact (depositing positive charge on contact while banking negative charge internally) instead of pausing afterward (since 2006-04-11 17:00; scene 20)
 - knows: Geto's CTR analysis: Suguru Geto confirmed Cursed Technique Reversal on MBA makes theoretical sense if death is a conversion consequence, but flagged three hurdles: learning RCT/CTR first, avoiding raw positive energy tearing through CE-converted flesh on a circuit slip, and keeping the brain intact with enough leftover CE to switch before running dry (since 2006-04-11 17:02; scene 20)
 - knows: Yaga's copper grounding post: Masamichi Yaga built a copper-wired cedar striking post grounded into the rear yard dirt so Ren can test electrical arcs safely; Morimoto has not called back yet on the yellow tag (since 2006-04-11 17:06; scene 20)
+- knows: Yaga's binding-vow analysis: Masamichi Yaga confirmed irreversible risk counts as heavy collateral and permanently sealing a substantial share of his pool (a third to half for full-body reconstruction) could buy an automatic deactivation Reversal trigger once RCT is unlocked, but warned a vow cannot create unlearned positive energy from zero and advised against betting his life on an untested full-body switch (since 2006-04-11 17:09; scene 21)
 
 ## Rules
 
 - Mythic Beast Amber: Strict canon one-shot lethal transformation; flesh crumbles and user dies when it ends unless earned binding-vow workarounds are developed in play (since 2006-04-10 08:45; setup)
 - Electrified CE Trait: Exact Hajime Kashimo trait always active on reinforcement; charge-separation sure-hit lightning and underwater CE suppression must be trained from rookie start (since 2006-04-10 08:45; setup)
 - Mythic Beast Amber Reversal: theoretically possible to reverse flesh-to-CE back into flesh via Cursed Technique Reversal once RCT is unlocked, but untested and faces three real hurdles: unlocking RCT/CTR, preventing raw positive energy from destroying CE-converted flesh on a circuit slip, and keeping the brain intact with remaining CE to execute the switch (since 2006-04-11 17:02; scene 20)
+- Binding Vows and Unlearned RCT: A binding vow weighs real risk and irreversible sacrifice, so permanently and irreversibly sealing a substantial fraction of a fixed CE pool exclusively for MBA Reversal can buy an automatic deactivation trigger once RCT and CTR are known. However, a vow cannot conjure unlearned RCT from zero skill: until the user can generate positive energy, the sealed reserve cannot convert into positive energy on its own. (since 2006-04-11 17:09; scene 21)
 
 ## Satoru Gojo
 
