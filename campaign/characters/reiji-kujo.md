@@ -28,3 +28,5 @@ Sample voice:
 ## Log
 
 - 2006-04-10: Operating out of a Kawasaki freight-yard safehouse with Hotaru Nishi and Gaku Oda; sent Hotaru to verify electrical anomalies near Tokyo's rail substations. At 20:00, received Hotaru's confirmation of Sample 04 (Ren Saito) at Tokyo Jujutsu High; halted outer substation bait traps after learning she dropped a traceable yellow tag inside an auxiliary manager's Curtain, filed confirmation to the Kansai broker, and placed Fuse on watch at Kawasaki Freight Depot.
+- 2006-04-21 (18:30): Laid quiet defensive ward stakes and scrubbed residuals around Kawasaki Freight Depot's south switching shed yard as Hotaru delivered fresh gear by van, preparing to pull out of Kawasaki within 4-5 days unless intercepted first.
+- 2006-04-23 (16:50): Supervising final van loading inside Kawasaki Freight Depot's condemned south switching shed with Hotaru Nishi while Gaku Oda stands catwalk watch; stepped briefly into the open bay doorway in his charcoal trench coat to scan the rail spur before turning back inside.

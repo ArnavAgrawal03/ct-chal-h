@@ -26,3 +26,5 @@ Sample voice:
 ## Log
 
 - 2006-04-10: Stationed at The Ledger's Kawasaki freight-yard workshop on standby for Reiji Kujo and Hotaru Nishi. At 20:00, heard Hotaru's debrief on Ren Saito breaking her anchor tags at Shinagawa and took watch over Kawasaki Freight Depot while Reiji waits on the Kansai broker payout.
+- 2006-04-21 (18:30): Helped Hotaru Nishi unload a steel case from a dark van into Kawasaki Freight Depot's south switching shed and held perimeter lookout while Reiji scrubbed yard ward residuals.
+- 2006-04-23 (16:50): Standing afternoon lookout along the rusted steel catwalk above Kawasaki Freight Depot's south switching shed bay doors, rolling a stick of white carpenter's chalk between his knuckles.
