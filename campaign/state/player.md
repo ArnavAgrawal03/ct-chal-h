@@ -30,7 +30,7 @@
 | Perception | 34 | (+1 from reading positive-charge density across canvas and Haibara's forearm pad) |
 | Learning Rate | 95 | Higuruma-caliber STEM intellect and explosive combat-adaptation upside |
 
-- **Pool:** `large` (working).
+- **Pool:** `large` (fresh; restored by a full night's sleep on April 10-11).
 - **Grade (on paper):** Grade 3 incoming first-year (late-awakened).
 - **Black Flash count:** 0.
 

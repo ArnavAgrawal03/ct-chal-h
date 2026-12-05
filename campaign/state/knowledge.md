@@ -35,7 +35,7 @@ Track who knows what, especially secrets about the 1991 Sendai Calibration Trial
 ## The Ledger (Reiji Kujo, Hotaru Nishi, Gaku Oda) know [GM-ONLY]
 
 - Hired via an Osaka underworld broker to confirm and locate a newly awakened teenager listed in leaked 1991 medical sheets as `Calibration Sample 04` (electric CE profile, born early 1991 in Sendai, later photographed in their childhood neighborhood).
-- Hotaru Nishi infiltrated the Shinagawa Substation Curtain on April 10, 2006 with the faded childhood Polaroid labeled `04` and confirmed Ren Saito's electrified CE trait and natural voltage resistance firsthand during combat.
+- Hotaru Nishi infiltrated the Shinagawa Substation Curtain on April 10, 2006 with the faded childhood Polaroid labeled `04`, confirmed Ren Saito's electrified CE trait and voltage resistance firsthand, and briefed Reiji Kujo and Gaku Oda in Kawasaki at 20:00 that night. Reiji halted outer substation bait traps because Hotaru dropped a traceable yellow tag inside an auxiliary manager's Curtain, filed confirmation with the Kansai broker, and prepared Kawasaki Freight Depot in case Tokyo High traces them.
 - **They do NOT know:** Kenjaku's involvement, Hajime Kashimo's name, or the true lethality of Mythic Beast Amber.
 
 ## Dr. Keizo Muro knows [GM-ONLY]

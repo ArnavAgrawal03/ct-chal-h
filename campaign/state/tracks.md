@@ -1,27 +1,22 @@
 # Off-screen tracks and clocks
 
-**Board clock:** Monday, April 10, 2006, 19:48 JST.
+**Board clock:** Tuesday, April 11, 2006, 08:25 JST.
 
 When time moves, advance every track whose next beat falls at or before the current clock.
 
-## 1. Shinagawa Railway Substation ("Live Wire" Opening Sweep)
-- **Status:** COMPLETED (18:16 exorcism, 18:19 Curtain lowered). The Semi-Grade 2 **Breaker-Leech** was exorcised by joint squad effort; both rail technicians were rescued alive and are awaiting EMTs on the service road. Ren recovered one dropped yellow Triage Tag; Haibara has a bandaged forearm claw gash and Ren has blistered palms and a bruised shin needing Shoko Ieiri's checkup back on campus (plus Shoko's promised deep prefrontal scan).
-- **Hidden reality (GM-only):** Hotaru Nishi escaped cleanly across the rail tracks with confirmation of Sample 04's live electrical signature and voltage resistance, plus the `04` Polaroid, heading back to Kawasaki to report to Reiji Kujo.
+## 1. Campus Schedule & Morimoto's Tag Trace (April 11+, 2006)
+- **Status:** Shinagawa sweep completed April 10 (Breaker-Leech exorcised, both rail technicians rescued). Masamichi Yaga filed Shinagawa as an unverified Grade 2 and unidentified trespasser to shield Ren from the elders while Takeshi Morimoto quietly traces the hospital-stock artisan yellow tag along the Kawasaki-Shinagawa rail corridor.
 - **Clock:**
-  - ~~`2006-04-10 08:50`: Masamichi Yaga briefs the first-years in the courtyard and assigns evening dispatch with Takeshi Morimoto.~~ (Done)
-  - ~~`2006-04-10 09:00`: Morning fundamentals in the Tokyo Jujutsu High dojo hall.~~ (Done, 09:00-11:45)
-  - ~~`2006-04-10 13:30`: Routine intake medical check with Shoko Ieiri in the infirmary.~~ (Done, 13:30-13:45)
-  - ~~`2006-04-10 17:15`: Takeshi Morimoto drives the four first-years to Shinagawa in light spring rain.~~ (Done, arrived 18:05)
-  - ~~`2006-04-10 18:10`: Curtain drops over Shinagawa Substation & Platform Annex; Hotaru Nishi slips inside the outer platform edge right before the Curtain closes.~~ (Done)
-  - ~~`2006-04-10 18:16`: Breaker-Leech exorcised; Hotaru Nishi exits Curtain onto rail tracks; technicians extracted.~~ (Done)
+  - `2006-04-11 08:30`: Homeroom theory and morning dojo drills under Masamichi Yaga (until 12:00).
+  - `2006-04-11 16:00`: Suguru Geto scheduled CE control training with Ren Saito in the rear yard after classes.
+  - `2006-04-14`: Expected earliest callback from Takeshi Morimoto on his off-book trace of the hospital-stock artisan yellow tag near Kawasaki.
 
 ## 2. The Ledger (Reiji Kujo, Hotaru Nishi, Gaku Oda) [GM-ONLY]
-- **Status:** Operating out of a Kawasaki freight-yard workshop on a Kansai broker verification contract for `Calibration Sample 04`. Hotaru Nishi confirmed Ren Saito's electrified CE trait and sharp tactical mind firsthand at Shinagawa Substation and is retreating back to Kawasaki with her report; meanwhile, Takeshi Morimoto has spotted the pattern of baited breaker curses across Ota, Meguro, and Shinagawa substations.
+- **Status:** Operating out of their Kawasaki freight-yard workshop. Hotaru Nishi returned at 20:00 on April 10 and briefed Reiji Kujo and Gaku Oda: Sample 04 (Ren Saito) is confirmed live at Tokyo Jujutsu High with electrified CE, voltage resistance, and sharp tactical instincts (he destroyed her White/Black anchor tags in seconds). Because Hotaru dropped a traceable yellow tag inside an auxiliary manager's Curtain, Reiji halted all outer substation bait traps immediately, sent confirmation to the Kansai broker to collect their first payout for Hotaru's brother's dialysis, and put Gaku Oda on watch at Kawasaki Freight Depot in case Tokyo traces the tag.
 - **Clock:**
   - ~~`2006-04-10 18:13`: Hotaru Nishi makes first visual/vocal contact with Ren Saito inside the Shinagawa Curtain.~~ (Done; escaped at 18:16 after confirming Sample 04 and dropping one yellow Triage Tag.)
-  - `2006-04-10 20:00`: Hotaru Nishi reaches the Kawasaki freight-yard workshop and briefs Reiji Kujo and Gaku Oda on Sample 04's sharp read of Triage Tag and Tokyo High squad response.
-  - `2006-04-11 16:00`: Suguru Geto scheduled CE control training with Ren Saito in the rear yard after classes.
-  - `2006-04-20 to 2006-05-15`: Reiji Kujo decides whether to escalate surveillance or arrange a controlled meet/trap at Kawasaki Freight Depot (Arc 1 climax).
+  - ~~`2006-04-10 20:00`: Hotaru Nishi reaches the Kawasaki freight-yard workshop and briefs Reiji Kujo and Gaku Oda on Sample 04's sharp read of Triage Tag and Tokyo High squad response.~~ (Done; Reiji halts substation baiting and prepares Kawasaki Freight Depot.)
+  - `2006-04-20 to 2006-05-15`: Depending on Morimoto's trace and the Kansai broker's follow-up order, Reiji Kujo either arranges a controlled meet/trap at Kawasaki Freight Depot or faces Tokyo High investigators (Arc 1 climax).
 
 ## 3. Kyoto Joint Training & Osaka Black-Market Auction (Arc 2) [GM-ONLY]
 - **Status:** Scheduled summer joint camp between Tokyo and Kyoto students in mid-June 2006; in parallel, Osaka brokers are cataloging leaked pages of Dr. Keizo Muro's 1991 Sendai archive AND a stolen relay map of Tengen's secondary outer barriers.
