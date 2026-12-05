@@ -104,11 +104,12 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Kawasaki Freight Depot and Reiji Kujo: Takeshi Morimoto traced the Shinagawa yellow tag to a medical printer near Kawasaki Freight Depot, recognized ex-HQ auxiliary manager Reiji Kujo's handwriting (left HQ 3 years ago after his sister died waiting on a late dispatch), and spotted scrubbed residuals plus a heavy-set lookout on the depot dock at noon April 14 (since 2006-04-14 15:44; scene 33)
 - knows: Geto's mission response: Suguru Geto declined bringing a Grade 3 first-year onto a Grade 1 dispatch (too lethal and HQ will not sign off), but offered to check an observer slot for a high Grade 2 in an abandoned Kawaguchi steel mill next week or spar with a heavier curse in the yard next week (since 2006-04-13 17:00; scene 33)
 - knows: Reiji Kujo's background and rumors: Morimoto knew Reiji Kujo in 2003 before HQ elders delayed backup for a Zen'in inspection and Reiji's sister died; Reiji is calm, holds a grudge against elders rather than students, has Grade 1 combat instincts, and rumors say his innate technique opens a spoken-wager zone where breaking your word drops half your CE output; Morimoto will check Kawasaki every 2-3 days from a distance while Ren waits for his railgun (since 2006-04-14 15:48; scene 34)
-- location: Tokyo Jujutsu High courtyard (since 2006-04-19 15:15; scene 35)
 - cursed energy pool: large (85% usable forever after irreversible BV-01 15% seal; working) (since 2006-04-19 15:15; scene 35)
 - cursed energy trait: electrified cursed energy (tags moving targets in 3 clean strikes for ~4-meter homing bolts that pit Grade 2 armor; unlocked Peripheral Nerve Priming for sharper limb reflex/sprint burst without overloading brain; nightly RCT threshold holds quiet half-second cancellation on demand, still no RCT) (since 2006-04-19 15:00; scene 35)
-- has: dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone, pocket notebook, barrier primer and chalk, forearm railgun blueprint (soaked blanks delivered Saturday April 15 to Tetsuo Arai in Hachioji, ready ~April 22-26), and access to Suzu's father's 6 hand-inked Nagano nested-barrier shell diagrams (owes Suzu 400 yen postage) (since 2006-04-19 15:15; scene 35)
 - knows: Kawaguchi mission and Nagano diagrams: Suzu Kadowaki received 6 hand-inked pre-war Nagano nested-barrier shell diagrams from her father (sheet 3 shows outer anchor pins bending interior distance; Ren owes 400 yen postage); Suguru Geto cleared an observer slip for an abandoned Kawaguchi steel mill mission (high Grade 2 / possible Semi-Grade 1) leaving at 16:30 today; Yaga passed word Tuesday that Morimoto checked Kawasaki twice with no movement (since 2006-04-19 15:15; scene 35)
+- location: Abandoned Kawaguchi steel mill, main foundry bay (since 2006-04-19 17:26; scene 36)
+- has: dark navy Tokyo Jujutsu High uniform with cobalt-blue collar and cuff trim, 2006 folding flip phone, pocket notebook (including copied Nagano sheet 3 anchor-pin ratios), barrier primer and chalk, forearm railgun blueprint (soaked blanks with Tetsuo Arai in Hachioji, ready ~April 22-26); paid Suzu 400 yen postage and left original Nagano envelope with her for safekeeping (since 2006-04-19 16:25; scene 36)
+- knows: Nagano sheet 3 barrier folds: copied sheet 3 of Suzu's father's Nagano diagrams: a triple-nested cylindrical barrier anchored by 4 outer iron pins can stretch a 30 cm outer tube to ~3x straight internal length without overloading the caster, though if even one outer pin cracks or loses current mid-shot the interior fold snaps shut (since 2006-04-19 16:20; scene 36)
 
 ## Rules
 
@@ -142,6 +143,13 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Ren Saito's brain-current experiment: healed Ren's burst nasal vessel with outward RCT on Tuesday April 18 after he pushed electrified CE into his prefrontal cortex chasing faster neural speed; warned him to keep voltage in peripheral limb nerves rather than his brain (since 2006-04-18 16:35; scene 35)
 - location: Tokyo Jujutsu High infirmary (since 2006-04-19 15:00; scene 35)
 
+## Slag-Kiln
+
+- location: Abandoned Kawaguchi steel mill, main foundry bay (since 2006-04-19 17:28; scene 36)
+- grade: High Grade 2 / borderline Semi-Grade 1 cursed spirit (since 2006-04-19 17:28; scene 36)
+- status: alive (since 2006-04-19 17:28; scene 36)
+- condition: uninjured (8-foot slag-iron carapace with glowing ember seams, anvil-shaped right arm, hooked scrap chains on left shoulder) (since 2006-04-19 17:28; scene 36)
+
 ## Suguru Geto
 
 - status: alive (since 2006-04-10 08:45; setup)
@@ -152,7 +160,7 @@ Generated from facts.jsonl by the facts tool: the current value of every recorde
 - knows: Ren Saito's training progress: heard from Masamichi Yaga about Ren's clinch CE leakage, his separated arc from morning sparring, and the filed Shinagawa report (unverified Grade 2) (since 2006-04-11 16:00; scene 19)
 - knows: Ren Saito's charge separation: coached Ren Saito for an hour against two Grade 3 runner curses and saw him land his first ~2-meter homing charge-separation bolt on a dodging target after four clean strikes (since 2006-04-11 17:00; scene 20)
 - knows: Ren Saito's CTR hypothesis: Ren asked whether Cursed Technique Reversal could convert MBA's electrical state back into flesh since death is a conversion consequence rather than a condition; Geto confirmed it holds in theory and flagged three hurdles (RCT unlock, positive energy destroying pure CE if the circuit slips, and keeping the brain intact with leftover CE) (since 2006-04-11 17:02; scene 20)
-- location: Tokyo Jujutsu High courtyard (since 2006-04-19 15:15; scene 35)
+- location: Abandoned Kawaguchi steel mill, main foundry bay (since 2006-04-19 17:26; scene 36)
 
 ## Suzu Kadowaki
 

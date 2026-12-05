@@ -1,6 +1,6 @@
 # Off-screen tracks and clocks
 
-**Board clock:** Wednesday, April 19, 2006, 15:15 JST.
+**Board clock:** Wednesday, April 19, 2006, 17:28 JST.
 
 When time moves, advance every track whose next beat falls at or before the current clock.
 
@@ -16,7 +16,7 @@ When time moves, advance every track whose next beat falls at or before the curr
   - ~~`2006-04-14`: Takeshi Morimoto Kawasaki trace callback & Shoko Ieiri's Friday lymphatic anatomy exam.~~ (Done)
   - ~~`2006-04-15 morning`: Masamichi Yaga drives Ren's two CE-soaked cursed-steel blanks (after 3 soak nights) to Tetsuo Arai in Hachioji to mill the rail grooves.~~ (Done)
   - ~~`2006-04-17 to 2006-04-19`: Mail arrival from Suzu Kadowaki's father in Nagano with copied pre-war nested-barrier shell diagrams + Suguru Geto Kawaguchi observer slot.~~ (Done April 19 at 15:15: 6 Nagano diagrams arrived; Kawaguchi slip cleared for 16:30 today)
-  - `2006-04-19 16:30`: Suguru Geto departs for the abandoned Kawaguchi steel mill (active high Grade 2 / possible Semi-Grade 1 curse) with an approved observer slot for Ren Saito.
+  - `2006-04-19 16:30`: Suguru Geto and Ren Saito departed for the abandoned Kawaguchi steel mill (active high Grade 2 / borderline Semi-Grade 1 curse **Slag-Kiln**; currently engaged inside the foundry bay under Curtain).
   - `2006-04-21 (periodic)`: Next distant check by Takeshi Morimoto on Kawasaki Freight Depot (checked April 16 & 18; Reiji Kujo's crew still holding put).
   - `2006-04-22 to 2006-04-26`: Target forging/fitting window for Tetsuo Arai to complete Ren's insulated forearm railgun bracer.
 
